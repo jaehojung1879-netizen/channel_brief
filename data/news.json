@@ -1,20 +1,32 @@
 {
-  "updated_at": "2026-11-28T12:28:38.371593+09:00",
+  "updated_at": "2026-11-29T11:33:34.614377+09:00",
   "headline": {
-    "id": "56e65519c36b",
-    "title": "ATM도 영업점도 줄이는데…은행권, 특화점포에 힘주는 이유",
-    "source": "오피니언뉴스",
-    "summary": "ATM도 영업점도 줄이는데…은행권, 특화점포에 힘주는 이유 오피니언뉴스",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBsbEhNNkZWU0NxUnlUWjhkanpWV2NrMWZjTVZrSXRGeC00cS1Pb1J2NGsyanMyLWNGM00xYWxiaGZCUWJfdHRRNzVKRDAwek5nVEJPRkoyRUhnZmVValVEUDlTTHExT2ZVOGxMU0VQRVctdw?oc=5",
-    "published": "2026-11-27T13:32:42+09:00",
+    "id": "93908e02ad75",
+    "title": "[단독] “성장성 항목 빼라” 금융위 지침에도 우리은행 영업점 재편 이어져...",
+    "source": "뉴스퀘스트",
+    "summary": "[단독] “성장성 항목 빼라” 금융위 지침에도 우리은행 영업점 재편 이어져... 뉴스퀘스트",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5kaFNzQ1ZlNDZTNHZfb3pFVGZiWG04cTVyVDlGUEQtcW9qWUxjaDFlazljQ3dLZW41R1dTQU5ITUY4V2Q3SWpXVXNPOFluVWhldGJpdjVObzRZRERmS0xiTkkzUVFubXFGUzFNd1BqRQ?oc=5",
+    "published": "2026-11-27T11:26:40+09:00",
     "query": "은행 점포",
     "engine": "google",
-    "rank": 2,
-    "_score": 24.0,
+    "rank": 3,
+    "_score": 21.0,
     "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
   },
   "categories": {
     "branch_news": [
+      {
+        "id": "1a82f9f6ed4f",
+        "title": "은행 점포·ATM 줄어드는 오프라인 금융망…지역·계층별 접근성 격차 우려",
+        "source": "데일리한국",
+        "summary": "은행 점포·ATM 줄어드는 오프라인 금융망…지역·계층별 접근성 격차 우려 데일리한국",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9rakx6UW9JWXV0aUdzb1BoZXQ4ZjE5YUZuSVVXc0pEb2xoc0NvSHdDNWp1TEY2cDRDN2V6dzhDLVFxeFppRHNaZWZZZE1Zc1I1WEhCLWlIeUlPdDhSdVVQRG1fRVl0LXRVUXVqcnM5WdIBc0FVX3lxTE9ZVEdadFVfWHVlZkM4MEphNWx5YXhpQnBScDRpT3lvRTFxNVJveW9UbFpBSC1fNXNRbW1kZENtX05BRlVtR2hjVUN3aXVHVjFUWWh0anlpSXZob2NzTDdTb3BYRmx2TTJnZVVCcXdyOFp0OWc?oc=5",
+        "published": "2026-11-28T14:00:00+09:00",
+        "query": "은행 점포",
+        "engine": "google",
+        "rank": 5,
+        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+      },
       {
         "id": "ee273621b211",
         "title": "모바일 고객 잡으려 다시 문 여는 은행…‘쓸모’ 생긴 점포들",
@@ -24,7 +36,7 @@
         "published": "2026-11-28T07:00:03+09:00",
         "query": "은행 점포",
         "engine": "google",
-        "rank": 1,
+        "rank": 6,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
@@ -36,19 +48,19 @@
         "published": "2026-11-27T14:48:24+09:00",
         "query": "은행 점포",
         "engine": "google",
-        "rank": 6,
+        "rank": 7,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
-        "id": "93908e02ad75",
-        "title": "[단독] “성장성 항목 빼라” 금융위 지침에도 우리은행 영업점 재편 이어져...",
-        "source": "뉴스퀘스트",
-        "summary": "[단독] “성장성 항목 빼라” 금융위 지침에도 우리은행 영업점 재편 이어져... 뉴스퀘스트",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5kaFNzQ1ZlNDZTNHZfb3pFVGZiWG04cTVyVDlGUEQtcW9qWUxjaDFlazljQ3dLZW41R1dTQU5ITUY4V2Q3SWpXVXNPOFluVWhldGJpdjVObzRZRERmS0xiTkkzUVFubXFGUzFNd1BqRQ?oc=5",
-        "published": "2026-11-27T11:26:40+09:00",
+        "id": "56e65519c36b",
+        "title": "ATM도 영업점도 줄이는데…은행권, 특화점포에 힘주는 이유",
+        "source": "오피니언뉴스",
+        "summary": "ATM도 영업점도 줄이는데…은행권, 특화점포에 힘주는 이유 오피니언뉴스",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBsbEhNNkZWU0NxUnlUWjhkanpWV2NrMWZjTVZrSXRGeC00cS1Pb1J2NGsyanMyLWNGM00xYWxiaGZCUWJfdHRRNzVKRDAwek5nVEJPRkoyRUhnZmVValVEUDlTTHExT2ZVOGxMU0VQRVctdw?oc=5",
+        "published": "2026-11-27T13:32:42+09:00",
         "query": "은행 점포",
         "engine": "google",
-        "rank": 5,
+        "rank": 1,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
@@ -60,7 +72,7 @@
         "published": "2026-11-25T16:37:33+09:00",
         "query": "은행 점포",
         "engine": "google",
-        "rank": 9,
+        "rank": 10,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
@@ -72,7 +84,7 @@
         "published": "2026-11-25T14:33:00+09:00",
         "query": "은행 점포",
         "engine": "google",
-        "rank": 3,
+        "rank": 2,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
@@ -84,7 +96,7 @@
         "published": "2026-11-25T07:00:00+09:00",
         "query": "은행 점포",
         "engine": "google",
-        "rank": 8,
+        "rank": 9,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
@@ -98,44 +110,9 @@
         "engine": "google",
         "rank": 4,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-      },
-      {
-        "id": "292a2161c49c",
-        "title": "가입은 앱으로, 해지는 영업점에서…공정위, 은행 불공정약관 73개 시정 요청",
-        "source": "우리경제신문",
-        "summary": "가입은 앱으로, 해지는 영업점에서…공정위, 은행 불공정약관 73개 시정 요청 우리경제신문",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBKdDdrbEUxWDJQRy0yNHZxMkVDaW5PbE55dDMyWDZ2N0xhb3o2NFhGeVhpbFhlczUtWG1zby05V2ZCSmJOckFFZHdraV92Z2JST1ExbHJEVVA?oc=5",
-        "published": "2026-11-23T16:59:56+09:00",
-        "query": "은행 영업점",
-        "engine": "google",
-        "rank": 12,
-        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-      },
-      {
-        "id": "b14f2b8009f6",
-        "title": "IBK기업은행, 점포 850곳 지원 10년 성과 전시",
-        "source": "센트럴경제",
-        "summary": "IBK기업은행, 점포 850곳 지원 10년 성과 전시 센트럴경제",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5OcXU4UVRUbDkwZkF4M1QzekhRWU5VODNEYldLZ1dCbkZxbTFjY1lJYnR1eWFqMnNRczFnVjZ3dFZUOVpRQzRlRlMtR3lIWGNVSzMxM1dRYnlXdEk0dDlZTENZWVl5QdIBakFVX3lxTE5ZV2ptc3VNc1NwcmxmWW52OXY1ZVkxY2xlYXZIX01FTnVSUUtKMHdFcU56WWphNEUzQi0ybnFaSjFWWDFoTXNhRjZVS004YUtjNFVxT3RTRUJvY2lxYTRNNHVzOVJsUDRGVUE?oc=5",
-        "published": "2026-11-23T15:37:59+09:00",
-        "query": "은행 점포",
-        "engine": "google",
-        "rank": 10,
-        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       }
     ],
     "policy_news": [
-      {
-        "id": "93908e02ad75",
-        "title": "[단독] “성장성 항목 빼라” 금융위 지침에도 우리은행 영업점 재편 이어져...",
-        "source": "뉴스퀘스트",
-        "summary": "[단독] “성장성 항목 빼라” 금융위 지침에도 우리은행 영업점 재편 이어져... 뉴스퀘스트",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5kaFNzQ1ZlNDZTNHZfb3pFVGZiWG04cTVyVDlGUEQtcW9qWUxjaDFlazljQ3dLZW41R1dTQU5ITUY4V2Q3SWpXVXNPOFluVWhldGJpdjVObzRZRERmS0xiTkkzUVFubXFGUzFNd1BqRQ?oc=5",
-        "published": "2026-11-27T11:26:40+09:00",
-        "query": "금융위 영업점",
-        "engine": "google",
-        "rank": 1
-      },
       {
         "id": "c7bef04a47fc",
         "title": "은행 문 30분 늦게 연다는데…'주말 점포·공동 ATM'으로 불편 줄어들까",
@@ -145,7 +122,7 @@
         "published": "2026-11-25T07:00:00+09:00",
         "query": "금감원 점포",
         "engine": "google",
-        "rank": 6
+        "rank": 3
       }
     ],
     "shinhan_news": [
@@ -158,7 +135,7 @@
         "published": "2026-11-27T21:19:47+09:00",
         "query": "신한은행 점포",
         "engine": "google",
-        "rank": 1,
+        "rank": 2,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
@@ -170,7 +147,7 @@
         "published": "2026-11-27T16:06:00+09:00",
         "query": "신한은행 영업점",
         "engine": "google",
-        "rank": 1,
+        "rank": 2,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
@@ -194,7 +171,7 @@
         "published": "2026-11-23T20:23:39+09:00",
         "query": "신한은행 점포",
         "engine": "google",
-        "rank": 8,
+        "rank": 11,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       }
     ]
