@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-11-29T11:35:22.699472+09:00",
+  "updated_at": "2026-11-30T11:56:30.300551+09:00",
   "items": [
+    {
+      "id": "4c1e0ea7e754",
+      "title": "순찰 한 번 더 돕시다… 원스톱 정보시스템 구축이 절실하다",
+      "source": "한국아파트신문",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Pc196ejZRTXphS3laV0RFZGtMVFRtU25iemMyRzVKM0pEcEJqQ0ZUS01rekVzemx6d1dENkJDWWFzODFSdTZRQXZuMmVnSVM3Z1BXZTVoTEhDam1UdkhGYmlYTlBXeGdV?oc=5",
+      "published": "2026-11-30T07:56:36+09:00",
+      "date": "2026-11-30",
+      "query": "국토교통부 고시"
+    },
+    {
+      "id": "6774fcdac817",
+      "title": "더 안전하고 편리한 공항,국민의 의견을 듣는다",
+      "source": "뉴스파이어",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9DSWMyNlBpT0RvVE8wd1RacWRxd18ySWt5NF9VSExhUWhBbF9UUVVFVDJhS0RMWHNuNDAya3FXQzBRbmE4a285THRkVy1WZ1ZzeEZWSEIzZ3lYRXVreGtrcldzUThhRTY1NHUxa05tRQ?oc=5",
+      "published": "2026-11-30T06:05:41+09:00",
+      "date": "2026-11-30",
+      "query": "국토교통부 고시"
+    },
     {
       "id": "248129438bb6",
       "title": "무안공항, 179명 참사 23개월…활주로 끝 240m 안전구역 의무화",
@@ -8,15 +26,6 @@
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1jY2ZJUk55djdqWmRUN0pQLUhsQTdEbjdLWEl2dHpNUHNXVmVubHlwSExlc0xkNU5ZeU9UdG9xMFZPVUdmU3AxckNsYTladDZHUnFUMzQ4Wm92TmRic0Q5Z0UtQjNpemJubGc?oc=5",
       "published": "2026-11-29T08:39:54+09:00",
       "date": "2026-11-29",
-      "query": "국토교통부 고시"
-    },
-    {
-      "id": "627d7f00e7f6",
-      "title": "박홍배, 국토부 장관과 부전~마산선 현장점검…경부선 지하화 신속 추진 건의",
-      "source": "뉴스핌",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4tT1llUUs5M095V0t5R3NkWEoyVVNmU2hvd3V0Sm83SGEzakwwMnpXcGVEVXQzR2NzX0NYMW1MUUFhdFJKdHNocThUaGdUMWNITXFBZ1M4RldEd3JZ?oc=5",
-      "published": "2026-11-27T16:24:00+09:00",
-      "date": "2026-11-27",
       "query": "국토교통부 고시"
     },
     {
@@ -38,20 +47,11 @@
       "query": "복합개발 지구단위계획"
     },
     {
-      "id": "e9b50525f6bf",
-      "title": "용인 반도체 국가산단 부지 조성 본격화… 전력·용수 적기 공급 추진",
-      "source": "아주경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwRW85N19HM0xWQzlLUzhMbE5FNXNUN3RjRFVqVExNVHJEN2l5YXhxRXIyUzREc1ZMOTF2ajhaTFNrb2x2YndJOHVTMmhVaWNUNnhyd3pDUVc2QdIBWEFVX3lxTE9nN01FNnEwV2dRSHJJUXFvU3JKSmRtS2pzWXpoejhKNzJKZk9KWTJDLVFiOEoxOVAwMVB6ODNDdjN1MnAzWjJTVGtlcmJhbmM3Q3dVd19uRFI?oc=5",
-      "published": "2026-11-26T17:16:09+09:00",
-      "date": "2026-11-26",
-      "query": "반도체 국가산단"
-    },
-    {
-      "id": "627b3a17948c",
-      "title": "홍지선 국토부 장관, 용인 반도체 산단 점검…“첫 팹 건설 차질 없도록 지원”",
-      "source": "전자신문",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5URE9kLV81ZmFMSFkzT2p0Z1k4NzRCOXlpOVdXcU5jSUQzM1pRdW9WRWgwcUxRU3FrRXlvbTl1MXFmSG9kMGUzTDg0bjA4QQ?oc=5",
-      "published": "2026-11-26T17:14:31+09:00",
+      "id": "b8e3bdd185de",
+      "title": "홍지선 국토부 장관, “용인 반도체 국가산단 기반시설 적기 공급”",
+      "source": "국토일보",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tQmlWMVdjV19iWlB0WW9DOVJIUUFHRktwaTk3Rlo0V1Rjd3pKYTEwQVNLdVoxdWw1LXFhX09lVnZMRHVwNWFNa1VEV3dHY3h1cDY4Yng3XzR1bnV1cUNCZ2thSQ?oc=5",
+      "published": "2026-11-26T21:49:00+09:00",
       "date": "2026-11-26",
       "query": "반도체 국가산단"
     },
@@ -74,6 +74,15 @@
       "query": "신도시 착공"
     },
     {
+      "id": "27e0e7aad06d",
+      "title": "김포아라 3만7천 가구, 내년 2월 지구지정 추진…18억 원 규모 광역교통대책 용역 발주",
+      "source": "블로그",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWXRoYkxxNmNGYmlhQnNIWUxTalJvZ1BSS2JfM3RILXZGTDNTNjk0SGE0SnN6cGtGYkluTUhsSWd6Qm9POFNzTG5WZkVFZXZnWEdiZVNZeGlpY2xPNjZ5SlYybFB6RzUxaHh5SkFBbEJsczJVWC1MWXk4MGtZVjdYdkV3?oc=5",
+      "published": "2026-11-26T16:05:07+09:00",
+      "date": "2026-11-26",
+      "query": "LH 지구지정"
+    },
+    {
       "id": "33fd89203aab",
       "title": "국토장관, 용인 반도체 국가산단 점검…\"첫 팹 맞춰 기반시설 적기 추진\"",
       "source": "연합인포맥스",
@@ -83,29 +92,11 @@
       "query": "반도체 국가산단"
     },
     {
-      "id": "9e2140a5e896",
-      "title": "홍지선, 용인 반도체 국가산단 현장 점검…\"첫 팹 건설 일정 맞춰야\"",
-      "source": "더팩트",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Qa2hkRzBFVGRsQkhKaEJuN1ZmQS14MnpEQ0Z2di1EUnExZW1LMXhuQ3hIQlV6QWJBeVNNQXptaTllZFBnUVJpMlhZblRpNzhqcE9tM2kwWVl1Z9IBVEFVX3lxTFBlcU9JZnZoal9pVmJEQnVPU01wMllPMGNKdUxIalUxbXZ6M2FkcmRfVzBJNlhjZ05BNmtUbDdjazhyeEc1U1cwdU9PZzhBRlloNUMwbw?oc=5",
-      "published": "2026-11-26T14:57:50+09:00",
-      "date": "2026-11-26",
-      "query": "반도체 국가산단"
-    },
-    {
-      "id": "bba13fa39882",
-      "title": "\"아파트는 입주하는데 학교는 수년 뒤\" 대장·계양신도시 학부모 날벼락",
-      "source": "땅집고",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE41VTBQU3lKMjV3Y2Z2YXJ3bEVUcXVKWndkSG45U0Ita3Fkdm5oWlgxTzZlRWY3QlZVNi1RdTdkWkxaMk01elAzZ3hmSDdVNmlkOUlPTDFFS0xCMlZ3MlppbDdFQUhtQjVUMUh3a0JPcE93eDlKOWJtYXR5VGdOOXfSAXNBVV95cUxQYm05T29qVF9BSVFleXFPQ0trR3JWc19aZDJRWVh6SEQxcFBpOEcxWlpCQVdIaWR1S2xXc3Z5OTNvNUFEdXNJV3hGX0ozbzVhc1pSU2FmZTJoTmIzOThBcjd0Q0FCMUl1Sjk5M0pMWjAyUHM0?oc=5",
-      "published": "2026-11-26T14:53:08+09:00",
-      "date": "2026-11-26",
-      "query": "신도시 착공"
-    },
-    {
-      "id": "6afd8d4d0fd7",
-      "title": "홍지선 장관 \"용인 반도체 산단, 첫 팹 일정 맞춰 기반시설 적기 공급\"",
-      "source": "파이낸셜뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tblVVdnl5aThBMWdMRS1nOHpPQXlMby1iRmV1MG8xR0owS2QwaHVlalozODJBelNHM2JOLVAxSjUtR2EydDdXQXBuVmtiT2Q5MmhPSjN4NkZUQQ?oc=5",
-      "published": "2026-11-26T14:45:41+09:00",
+      "id": "7402e96afb8a",
+      "title": "홍지선 국토부 장관, 용인 반도체 국가산단 현장 점검",
+      "source": "BBS불교방송",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4xdzdQZ0tPbVJLeFprYzloU1d2dFM1emNMcnBnbFBhdV9yekg4REROd2tzZzJEV1Z2VVRVN2pnb2hzbndkUlpxZG52UVgzdTBHczRlSjA2djV1U2hHUE9aRTVRN0k3TjRtQWhR?oc=5",
+      "published": "2026-11-26T14:47:01+09:00",
       "date": "2026-11-26",
       "query": "반도체 국가산단"
     },
@@ -128,13 +119,22 @@
       "query": "복합개발 지구단위계획"
     },
     {
-      "id": "90cd281cb568",
-      "title": "G밸리 배후 문성·정심·시흥 생활권 중심 규제 개선...황학동 730번지 도심형 복합공간으로 [부동산360]",
-      "source": "헤럴드경제",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE12cVU4Z0hyQUNvRnRDTTFZV05CTFBVaDBMdU5jb3FPLXd1TzAybmE5aUp5QllZQ3ppZko1X21XWTlKUTVrenB5eTNDMVJnU0ItcWVLdDdn?oc=5",
-      "published": "2026-11-26T10:00:00+09:00",
-      "date": "2026-11-26",
-      "query": "복합개발 지구단위계획"
+      "id": "ec437f33cb46",
+      "title": "고흥 '우주항 시대' 속도…국토부 우주발사체 국가산단 승인·고시",
+      "source": "전자신문",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0xbnM5SkdBai1BbGRfenZaYlF6SWMyNGZsQTE5RlpYdEhGdmkwWk0tWXEtc29LMk1DbWx5RU5DOVc5RmpCQURqenRQb1otUQ?oc=5",
+      "published": "2026-11-25T16:36:01+09:00",
+      "date": "2026-11-25",
+      "query": "국토교통부 고시"
+    },
+    {
+      "id": "9f2d4f2987d0",
+      "title": "용인 반도체 국가산단 ‘착공’ 논란…법정선 “공사 준비 단계”",
+      "source": "인천일보",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB0TXZNNUliSFJzQlZOeWlYTHFxcUNlMEZMOTNEbHdZRzF4TWsxYWxvSkNxdHQybm5hVWJWZEJ3b1NScno5Q19ialZzb1Jhckt6UUpDRnRfS1BKdEVsUjdFczlYOWN4eElXRkhCZlVWUy0?oc=5",
+      "published": "2026-11-24T17:01:00+09:00",
+      "date": "2026-11-24",
+      "query": "반도체 국가산단"
     }
   ]
 }
