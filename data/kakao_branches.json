@@ -1,15 +1,27 @@
 {
-  "as_of": "2026-11-23T11:25:10+09:00",
+  "as_of": "2026-11-30T12:24:53+09:00",
   "source": "Kakao Local API · category=BK9 + 시·군·구 키워드",
   "is_fallback": false,
   "summary": {
     "신한": 651,
-    "KB국민": 809,
+    "KB국민": 810,
     "하나": 613,
     "우리": 628
   },
-  "total": 2701,
+  "total": 2702,
   "branches": [
+    {
+      "id": "8212389",
+      "bank": "KB국민",
+      "name": "KB GOLD&WISE the FIRST 도곡 센터",
+      "category": "금융,보험 > 금융서비스 > 은행 > KB국민은행",
+      "phone": "1588-9999",
+      "address": "서울 강남구 도곡동 467-14",
+      "road_address": "서울 강남구 언주로30길 39",
+      "lat": 37.48874594000347,
+      "lng": 127.05321425014398,
+      "place_url": "http://place.map.kakao.com/8212389"
+    },
     {
       "id": "1021241990",
       "bank": "KB국민",
@@ -213,18 +225,6 @@
       "lat": 37.5048913478593,
       "lng": 126.999575886253,
       "place_url": "http://place.map.kakao.com/35954384"
-    },
-    {
-      "id": "35892970",
-      "bank": "KB국민",
-      "name": "KB골든라이프플러스센터",
-      "category": "금융,보험 > 금융서비스 > 은행 > KB국민은행",
-      "phone": "1588-9999",
-      "address": "서울 강남구 역삼동 737",
-      "road_address": "서울 강남구 테헤란로 152",
-      "lat": 37.5000770405128,
-      "lng": 127.036505366646,
-      "place_url": "http://place.map.kakao.com/35892970"
     },
     {
       "id": "1179130143",
@@ -6333,6 +6333,18 @@
       "lat": 37.49005279914433,
       "lng": 127.0321640761561,
       "place_url": "http://place.map.kakao.com/26492589"
+    },
+    {
+      "id": "8218730",
+      "bank": "KB국민",
+      "name": "KB국민은행 역삼역",
+      "category": "금융,보험 > 금융서비스 > 은행 > KB국민은행",
+      "phone": "1588-9999",
+      "address": "서울 강남구 역삼동 628-13",
+      "road_address": "서울 강남구 논현로 531",
+      "lat": 37.50375625786622,
+      "lng": 127.03515114554304,
+      "place_url": "http://place.map.kakao.com/8218730"
     },
     {
       "id": "10136724",
