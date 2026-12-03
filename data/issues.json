@@ -1,88 +1,142 @@
 {
-  "updated_at": "2026-12-03T02:01:26.099283+09:00",
+  "updated_at": "2026-12-04T06:10:25.906625+09:00",
   "social_finance": [
     {
-      "id": "d8225002f182",
-      "title": "제주은행, 2026년 지역사회공헌 인정제 특별상 수상, 상금 전액 기부",
-      "source": "일간제주",
-      "summary": "제주은행, 2026년 지역사회공헌 인정제 특별상 수상, 상금 전액 기부&nbsp;&nbsp;일간제주",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1rR2NkbU5sN3ZpOElleV9jbmtWRWJxUGhYM2tpejVrTjVkanFLdjBHOXV0WWY5SnZhUWJmdWR6aDJiNnE5SnlvbHktcU01RlVBdzBzQlpNVG1lQkRBbmRhZ0hKelRFcUlqNUlr?oc=5",
-      "published": "2026-12-02T23:55:54+09:00",
-      "query": "은행 사회공헌"
+      "id": "1b45b9c9ee0b",
+      "title": "소상공인 정책자금, 필요한 곳부터 지원…우선도 평가 확대 추진",
+      "source": "아시아투데이",
+      "summary": "소상공인 정책자금, 필요한 곳부터 지원…우선도 평가 확대 추진&nbsp;&nbsp;아시아투데이",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBzdXQ3MnY5Y2dzMmZ6T19iVGlxVTJRMlkzMGVzQk1DeGRCVXBOQzIyMDAtcjJTVnZ5VEFiTkY0VWR6U0xnemFLSjR2eWJLY0lnUVpVRzRLZGdOMm5lS1pVWDNmSTBBUnNoNTI3NXRB?oc=5",
+      "published": "2026-12-04T06:00:01+09:00",
+      "query": "소상공인 금융지원"
     },
     {
-      "id": "a028c11b66b0",
-      "title": "새마을금고중앙회, 서민금융·소상공인 지원 토론회 후원…지역상생 논의",
-      "source": "국제뉴스",
-      "summary": "새마을금고중앙회, 서민금융·소상공인 지원 토론회 후원…지역상생 논의&nbsp;&nbsp;국제뉴스",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBveDBMbDBNazlqa29yY2pnWUNmYk1ZYjFzUE5KM2Fic21XcEpXd0JhSDk1d05MUVZwS211RklhVmFsOUNMSDByS1p1anZVS3Y5a3l4QXQzOWI3ck90U3pjRFM1bUp5bUVqMG1fak5B?oc=5",
-      "published": "2026-12-02T22:07:36+09:00",
-      "query": "서민금융"
-    },
-    {
-      "id": "407222a79924",
-      "title": "제주은행 지역사회공헌 특별상 시상",
-      "source": "한라일보",
-      "summary": "제주은행 지역사회공헌 특별상 시상&nbsp;&nbsp;한라일보",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA5MHJrVE45RUhTOVMwUGhTd0FWOFF3YzY4VEdZZEFfUXlkX3gwQWpiQmVKaThnNDBmd0hEdFFDOU9YdW9JUk9hci1LV3FCNE5MSTFrS1VtTGVtR0k0TUZ3RC1mZEdyWG56?oc=5",
-      "published": "2026-12-02T21:30:00+09:00",
-      "query": "은행 사회공헌"
-    },
-    {
-      "id": "b1a703652362",
-      "title": "경북경찰, 서민금융진흥원 주최 ‘사람 살리는 금융’ 릴레이 캠페인에 참여",
-      "source": "경찰뉴스24",
-      "summary": "경북경찰, 서민금융진흥원 주최 ‘사람 살리는 금융’ 릴레이 캠페인에 참여&nbsp;&nbsp;경찰뉴스24",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9KdVNROVdLNFBpaVVSbDhDREVvMXpXSVlzdW1mcjBaNVZVMlhGR28tUnZyX2xLNEdnV0JSMmoxUm5td0hQSjNaaFRsbEVYSWE1a2tsMnN5bjZsZjJiOVNSSDU3b0xtNWN5RU5FOUtQMks?oc=5",
-      "published": "2026-12-02T21:26:32+09:00",
-      "query": "서민금융"
-    },
-    {
-      "id": "d42a5cb28fde",
-      "title": "[금융 게시판] 신한금융, 임직원 등 취약계층 겨울나기 지원…하나금융, CDP 기후변화 평가 A등급",
-      "source": "라이센스뉴스",
-      "summary": "[금융 게시판] 신한금융, 임직원 등 취약계층 겨울나기 지원…하나금융, CDP 기후변화 평가 A등급&nbsp;&nbsp;라이센스뉴스",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAxdFBCRUFfeTBQUWFpdjhHLWFXVTc1TlpCTjRqRlhELUs0bEJVOHFwcE8tTGhJQmxJZHc1YW9fcExyQnpOMWJzRVdyMGpXczFuZks4VXA5dm5JSG84c2Y0ZDRYQTI5VmZ3YUxv?oc=5",
-      "published": "2026-12-02T17:54:59+09:00",
+      "id": "e48a83259f65",
+      "title": "방지현 인천시의원, 농어업인 금융 부담 완화·기후 취약계층 보호 나선다",
+      "source": "경인신문",
+      "summary": "방지현 인천시의원, 농어업인 금융 부담 완화·기후 취약계층 보호 나선다&nbsp;&nbsp;경인신문",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAwNkhnWEhMR2xMYV9GTFB5QW81ZHZDRGFTQVppeXI5ZTMyYmVwZU1yU2hWQWhYV1kzYjRjS2FTSXZQcDBkY1FUdUpsNWF2SzVCTGw5WDJSRnA0TVFobTBnel9OcFZIMW8?oc=5",
+      "published": "2026-12-04T03:30:12+09:00",
       "query": "취약계층 금융"
     },
     {
-      "id": "fc4cc2cdf508",
-      "title": "BNK경남은행, 금융사 지역재투자 평가 '최우수'...공적을 보니",
-      "source": "조세금융신문",
-      "summary": "BNK경남은행, 금융사 지역재투자 평가 '최우수'...공적을 보니&nbsp;&nbsp;조세금융신문",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1DRTBxYk1ZeEtOamNvRTFBWnFMdUdVZ3VILWtWbWhFVzdEMmF1LUN0LXZUeVRpTEtQQU45UEJnbE9IbzctXzdEbVNVejRERmJQU19Teml3U0lCR2paTDN6N0NaRQ?oc=5",
-      "published": "2026-12-02T17:35:56+09:00",
-      "query": "지역재투자"
+      "id": "82574ad0b3b6",
+      "title": "마이너스통장 연체 68% 급증…'최고금리 20%'에 막힌 서민금융, 불법사금융 내몰리나",
+      "source": "녹색경제신문",
+      "summary": "마이너스통장 연체 68% 급증…'최고금리 20%'에 막힌 서민금융, 불법사금융 내몰리나&nbsp;&nbsp;녹색경제신문",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE55c0I3X2lfeWdUd1JmODJGbmlCbnV6N3ZtbGVnZlBNQ1c2YTBSZ0RScjJCb010YXA5WHd6S2pub3VqX0RCVzN6Y2NxcEdXNWg2MjlzMEFZdVFVQ2pYdFh3ZEZFMDJJdXJH?oc=5",
+      "published": "2026-12-04T02:45:26+09:00",
+      "query": "서민금융"
     },
     {
-      "id": "c7247b717996",
-      "title": "충남도의회, 전국 최초 ‘금융접근성 보장' 조례 추진",
-      "source": "LG헬로비전",
-      "summary": "충남도의회, 전국 최초 ‘금융접근성 보장' 조례 추진&nbsp;&nbsp;LG헬로비전",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2dWR3NVFOV2pWVEd6Ym8xcFZ4RzJVNXhIV1ljWjZmMWZuUnFDOVc2alJEUXI5ZEM5Yk5nNEJqemNQZnFFU1lNU19XdGNVWkpfU3k3dnE0UEtvYXcyaWlYOXM0bEpDU3FTdFRhX2VWUUJReGYyUnfSAXZBVV95cUxQNnVkdzVRTldqVlRHemJvMXBWeEcyVTV4SFdZY1o2ZjFmblJxQzlXNmpSRFFyOWRDOWJOZzRCanpjUGZxRVNZTVNfV3RjVVpKX1N5N3ZxNFBLb2F3MmlpWDlzNGxKQ1NxU3RUYV9lVlFCUXhmMlJ3?oc=5",
-      "published": "2026-12-02T17:29:03+09:00",
+      "id": "90c349a37eef",
+      "title": "BNK부산은행, 외국인 근로자 금융 접근성 높인다 … 다국어 상담·금융교육 지원",
+      "source": "워크투데이",
+      "summary": "BNK부산은행, 외국인 근로자 금융 접근성 높인다 … 다국어 상담·금융교육 지원&nbsp;&nbsp;워크투데이",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBNa1BqWkxjLVdlS25tOUFsY2c0NWptLWNwaEIzWktzWm51TF9zR05pLVJzYVFEUjNiS3hXbERQcHJoSzdTVVJVQ2Y5OXprd1RYUFNtRnlqcTJfS29oSFhFOWwtR1FBQ2hJS21odg?oc=5",
+      "published": "2026-12-04T00:18:21+09:00",
       "query": "금융접근성"
     },
     {
-      "id": "556fa360baff",
-      "title": "[금융 게시판] 신한은행, 시니어 AI·디지털 금융교육 페스티벌 개최…우리·하나·농협·경남은행은",
-      "source": "라이센스뉴스",
-      "summary": "[금융 게시판] 신한은행, 시니어 AI·디지털 금융교육 페스티벌 개최…우리·하나·농협·경남은행은&nbsp;&nbsp;라이센스뉴스",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5WU3lRbUNRQXMxNktYVXhaZkg3QXdqNF9hQ04zSnNYbTBGSjIxcGwwN3VwYUVTandIaDY5ajk0dFRVZm9OU0FheXpWWEQ5Vlp4M3RPMUR6ZUViM0RocmYwSzNuQ0VBdmFqWkhB?oc=5",
-      "published": "2026-12-02T17:26:21+09:00",
-      "query": "고령자 금융"
+      "id": "780b6205c76c",
+      "title": "미래에셋자산운용, 서민금융진흥원 OCIO 우선협상대상자 3회 연속 선정",
+      "source": "kjtimes",
+      "summary": "미래에셋자산운용, 서민금융진흥원 OCIO 우선협상대상자 3회 연속 선정&nbsp;&nbsp;kjtimes",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9NbmJWMDBrd0tqWXA5eGYycjdWRHBZc0JnSjJVTWpfVllTNWhha2xxczJhdXFQdHRUU05oSWM4bGEyVlBTZFlOLUptSXhSRURUS3QwVFNSSUwwVWducFZF?oc=5",
+      "published": "2026-12-04T00:04:29+09:00",
+      "query": "서민금융"
+    },
+    {
+      "id": "4ed9c93e96a2",
+      "title": "서민금융진흥원·국무조정실·신용회복위원회, 한국생명존중희망재단과 손잡고 금융취약계층의 자살예방 지원을 위한 협업 체계를 구축한다",
+      "source": "내외통신",
+      "summary": "서민금융진흥원·국무조정실·신용회복위원회, 한국생명존중희망재단과 손잡고 금융취약계층의 자살예방 지원을 위한 협업 체계를 구축한다&nbsp;&nbsp;내외통신",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9XcUNhbHNMNEVtM052Ym5fc0d3dDN6TjliNlIwTHFldWFHQW5OM3dIZk5CZVFickNBVUZnaU16N0QyMW9xZW1oMXY5OTdsVGVrQzJlNHRGQUJ2VERVYmpuWFJPMllJVXFEb0Y4?oc=5",
+      "published": "2026-12-03T23:21:09+09:00",
+      "query": "서민금융"
+    },
+    {
+      "id": "277edd626f4d",
+      "title": "[금융 상생을 말하다⑦] 신한카드, 데이터·AI로 소상공인 날개 달고 맞춤 금융으로 취약계층 보듬어",
+      "source": "센트럴경제",
+      "summary": "[금융 상생을 말하다⑦] 신한카드, 데이터·AI로 소상공인 날개 달고 맞춤 금융으로 취약계층 보듬어&nbsp;&nbsp;센트럴경제",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5rWHF5Ynh1c21IbGhZRGNaRE1DU3pvcHJvS0ZVWU5sN0QzZzhfY2tuUDgzbGZkcHVxTERRb1R1OWlMS1RxSXNoZ055QVp5NXRQYW5odE9sOFplUWRQYjdqZThteHk4QdIBakFVX3lxTE9GVFJvYjZMOUFqYXV1SEg3Z1RPaDRUZ0FOYkpZOXNsbzhyUXhWZG13ODk4STYxYnhCRmVSeHNFVU5LZnNhZlZQUW04dE9UUGoxVDBubDVhY0dMOU4xb2IyVElaSUZRTm9SZ2c?oc=5",
+      "published": "2026-12-03T23:05:00+09:00",
+      "query": "상생금융"
+    },
+    {
+      "id": "87fe62fbe95c",
+      "title": "BNK부산은행, 외국인 근로자 금융 접근성 높인다",
+      "source": "로이슈",
+      "summary": "BNK부산은행, 외국인 근로자 금융 접근성 높인다&nbsp;&nbsp;로이슈",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE16ZkkxelZtQWZwZDhRbnRldEJoTDkyZnRNTzFNNVRsWHhyN0VCdTFfeEFVTU1LT3lwQ3BkVThFbUJTWmNCWGJ3dnRaQ0duMmNxd3JMNmxHRkZfbF84cy1aRkFLMnYzVktXN0RjeWtoTFNlUnVPcm1qYjhn?oc=5",
+      "published": "2026-12-03T22:52:55+09:00",
+      "query": "금융접근성"
     }
   ],
   "tech": [
     {
-      "id": "2a08c37079cd",
-      "title": "[단독] “예금토큰, 디지털자산법서 빼달라…15% 출자제한도 풀어야”",
-      "source": "서울경제",
-      "summary": "[단독] “예금토큰, 디지털자산법서 빼달라…15% 출자제한도 풀어야”&nbsp;&nbsp;서울경제",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ZbHpOYnFrVXFKdVA3WVFzUjQ0Z2FFSW1VLW1fcTZaZEo3Z1BGcjZuVEprVjhyNTNUT3o0eDNzWlR3YjRXdlhSU2VfM2dJamNNRGfSAVNBVV95cUxQVjRHT0EzZklnSEZ5Q1RNOE5ranZNRWFocHR1SXVTZVZBVzRmMVNMdjhmSHRtNnZ0bVYxdVVxcDFmdWtkNWpXQUtZR283azFJd1pndw?oc=5",
-      "published": "2026-12-02T16:51:21+09:00",
+      "id": "1e9ca2065145",
+      "title": "[프로필] 이규봉 농협은행 부행장…투자금융솔루션단장 출신",
+      "source": "자본시장뉴스",
+      "summary": "[프로필] 이규봉 농협은행 부행장…투자금융솔루션단장 출신&nbsp;&nbsp;자본시장뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UUjNGZi1GcXBiZ2dCOUYzc1FGbVVIcERnOGNCZmxHQlpheWdadkg3WGd4eHlYYWFLWXZwQkU5Uk9TRm5WN1E1ODhmQ2VjM2NkMHl5OFhZZGFXOXY4bE0xZXhEc2dRLWs?oc=5",
+      "published": "2026-12-03T18:20:00+09:00",
+      "query": "은행 클라우드"
+    },
+    {
+      "id": "a6332c4639d4",
+      "title": "[이성진의 金맥 지도] 외국인도 은행 창구서 오픈뱅킹…은행권엔 새 고객 유치 기회로",
+      "source": "아주경제",
+      "summary": "[이성진의 金맥 지도] 외국인도 은행 창구서 오픈뱅킹…은행권엔 새 고객 유치 기회로&nbsp;&nbsp;아주경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3eHBTVzVnR0lXMldnMm1SbkJoOFVDWnFwYTVFdWRRNTloNEpOSU9Nb05GclpxelM0Nks0R0U3QktRWVlVdzU0S0dYX3hUdnY0SjYtekRfVW94d9IBWEFVX3lxTE0yelE3VFpPRUs4bl96dURwRnJWR2IteWhjVld4QjlBSWMwdzYxS09XY2lRdzhMbXB1RWExSWxkNlFDLUc4amF0Z0UzQnFTZUdWejdhZkFOMzc?oc=5",
+      "published": "2026-12-03T15:10:13+09:00",
+      "query": "오픈뱅킹"
+    },
+    {
+      "id": "e488c6a2d291",
+      "title": "'AI발 금융위기' 경고…딥페이크에 1367억·은행 보안도 '흔들'",
+      "source": "마켓인",
+      "summary": "'AI발 금융위기' 경고…딥페이크에 1367억·은행 보안도 '흔들'&nbsp;&nbsp;마켓인AI 아바타 7명이 금융시스템 개발… 기획·코딩·보안검수 ‘10분컷’[은행, AI 전환의 최전선]&nbsp;&nbsp;문화일보“AI, 은행 계좌로 돈 보내줘” …내년부터 금융 AI 에이전트로 이체 실험&nbsp;&nbsp;서울경제국민은행, 금융결제원과 AI 에이전트 결제 생태계 조성 협약&nbsp;&nbsp;파이낸셜뉴스KB국민은행, A",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBZTTVtcktPeXFuOWhuWFQ4bzhEbmxoR3BlV1ZOMURmY3JDdjhybVNIZldvc09BY2JFTmp6bmU1bjVQVEc5SjlWNnpwNXQya3BjcDgtWnRsRU5WYmNwTTY3eEpUdDFrVjVEOUxXNjB3STd4R3M?oc=5",
+      "published": "2026-12-03T13:57:04+09:00",
+      "query": "은행 AI"
+    },
+    {
+      "id": "b0fbf80fed77",
+      "title": "무디스·한신평 “스테이블코인, 금융사 단기 충격 제한적”",
+      "source": "스트레이트뉴스",
+      "summary": "무디스·한신평 “스테이블코인, 금융사 단기 충격 제한적”&nbsp;&nbsp;스트레이트뉴스",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9LbVp3M1c5QXNGck5sWUFoOFE3a292VmV3QUlsck92emJpV0c0WjNuT2Jzc2NiTGREVnV5bXY0OXdpanQ1RzdXTzQ0d3lUb2sxWEpUTUtWX2NTYXRBRTB2cU04eHJCZm5pbVRmUTllMEpzZnPSAXdBVV95cUxPRTNDc2dnenBXbm1sMGlmWVNFY21qczFfOUkyNUV3QS05QjZGUXdIellrSEF5Z3ZNRlVWV21rb3gycEVYVWZOUG41NGY4ZERRNU9JR0lZMDc2TU40ZlROMjVVUGN5R1NWT3dSSVRUc0w5Nzc2a19Xbw?oc=5",
+      "published": "2026-12-03T10:04:00+09:00",
       "query": "스테이블코인 은행"
+    },
+    {
+      "id": "1a4b339d2380",
+      "title": "[단독] 우리은행, 스테이블코인 해외송금 테스트 착수…BNB체인·BPN과 협력",
+      "source": "더구루",
+      "summary": "[단독] 우리은행, 스테이블코인 해외송금 테스트 착수…BNB체인·BPN과 협력&nbsp;&nbsp;더구루",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE93Y2poMG00RHhfWHBsTTZkc0JnbDBXeDlJcFpyVFVaRTlUWXlVWTYzdkdqRldKejhiSEEtd19qRkVxRGZtOWhsQktFUzR0VTdqVklnbjQxV0ltYm5nbDRGdXlPQQ?oc=5",
+      "published": "2026-12-03T09:45:35+09:00",
+      "query": "블록체인 은행"
+    },
+    {
+      "id": "114b52b4e402",
+      "title": "은행권 “예금토큰 디지털자산법 적용 제외해야…출자 규제도 완화”",
+      "source": "서울경제",
+      "summary": "은행권 “예금토큰 디지털자산법 적용 제외해야…출자 규제도 완화”&nbsp;&nbsp;서울경제",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1qTU5YNEtLUDBkZEdYMlBsaFBlSkpSanQ3aTBfcURzd3REY195ajI5a3V5Y3EzOFFCdFoyS1RaaldjNDRONnFTQVRxdjd1WkkyRGfSAVNBVV95cUxORXRJckVuNU1zVWR2U0JPb1otZ0I1dDRsU2tHZFAxdF82aE1yZUlxNUNPcVdrTWxILVFyYkU3Z0liUElId25UbWttVVl5RDUtS0ZjZw?oc=5",
+      "published": "2026-12-03T06:20:00+09:00",
+      "query": "스테이블코인 은행"
+    },
+    {
+      "id": "18af6f4d3d90",
+      "title": "BNK부산은행, AI 글쓰기 학습 '마이자작' 제휴 이벤트",
+      "source": "시장경제신문",
+      "summary": "BNK부산은행, AI 글쓰기 학습 '마이자작' 제휴 이벤트&nbsp;&nbsp;시장경제신문",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5jS1Q2aFVrYkItWXpid3U0QlozMGtvLVkyeXNqLU9rbFNETW8wMFRaVzg3X1E5c09wbFhxb0lIeU9MLWdQMWdFQ25xb0NJWFhEb2ZsSncxaVZkbFFpVF8xVDc4Um9tVlJlcl9ia3B0YVc?oc=5",
+      "published": "2026-12-02T16:32:12+09:00",
+      "query": "은행 AI"
     },
     {
       "id": "092d05cbc942",
@@ -92,60 +146,6 @@
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBmS2p0bXF0V1RGdllTY2lRSmFYYjlFTVZQVE1yRDZNTHdMZFdYR2tSTVd3ZUpuVWhrVWRnclJhOXBmaFlTdV8tU1k2SkhSZGhQaThuMTNYWVJRTUxQMW5RY9IBeEFVX3lxTE9tTk1WVk90ZVNUZzZfQ1g1YVRCNVo4OVQzRjBOZnE5cHFpOFFjUmpMQkoxdlBJdUNpeW5YLXlFckoyeW8wMkQyZ2VRWFZ2Rlo3NnBxQTBqOWJyNkNMSkZsekhnQWRncHlZX011VEtweFJiRGlUYjJQRg?oc=5",
       "published": "2026-12-02T16:18:15+09:00",
       "query": "은행 AI"
-    },
-    {
-      "id": "4a7020c08b0d",
-      "title": "원화 스테이블코인 법안 국회 심사 착수⋯금융그룹, 발행·활용처 선점 경쟁",
-      "source": "브릿지경제",
-      "summary": "원화 스테이블코인 법안 국회 심사 착수⋯금융그룹, 발행·활용처 선점 경쟁&nbsp;&nbsp;브릿지경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE91NUtDN1dxeEROU2h6eTNEeXZjUzIzNy1tblg4Y0YwVmdCbnpkb2RyWHU3aUdpc0ZPRlYyWGVSNDlUQWlkYk9jS09rLVZJT1FtU29DWFBqT2NLUQ?oc=5",
-      "published": "2026-12-02T16:15:00+09:00",
-      "query": "스테이블코인 은행"
-    },
-    {
-      "id": "435e7ab0710d",
-      "title": "은행·디지털자산 '맑음' vs 카드·저축은행 '흐림'…원화 스테이블코인이 가른 내년 금융권 기상도",
-      "source": "녹색경제신문",
-      "summary": "은행·디지털자산 '맑음' vs 카드·저축은행 '흐림'…원화 스테이블코인이 가른 내년 금융권 기상도&nbsp;&nbsp;녹색경제신문",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0dGFuQi1WajhrSlh4bmZLcnFqRnN3SHRwVDVGb2FWT0diVWVQVXVZdVlZb3c5WEgwWmR6R3o4N0E2SWtmRlM2TWN2QVdRODhha2lYWFcxS1RJY2pBS2R3ZS1vcG1qanFo?oc=5",
-      "published": "2026-12-02T14:35:10+09:00",
-      "query": "스테이블코인 은행"
-    },
-    {
-      "id": "1ac5ca71cc6b",
-      "title": "신한은행, AI 음성봇 활용 퇴직연금 자산관리 서비스 강화",
-      "source": "뉴스퀘스트",
-      "summary": "신한은행, AI 음성봇 활용 퇴직연금 자산관리 서비스 강화&nbsp;&nbsp;뉴스퀘스트",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE81a0d1Z2w3aFFyUTZsSFlNZWJ6N3VnVGtudE1qMk8zbk00aUFQXy1ZVXFjQzdMTlJ2TFhoQmdVajRtNUJIN2Z2SDYxS1J6NlA5YURsejV5TXJUTmt0U2E0MkZWQTJucFJyVFBBQlZCdw?oc=5",
-      "published": "2026-12-02T14:06:22+09:00",
-      "query": "은행 생성형 AI"
-    },
-    {
-      "id": "690c8b329327",
-      "title": "美 은행권 \"스테이블코인, 금융 담보로 인정해야\"…연준에 의견서 제출",
-      "source": "뉴스1",
-      "summary": "美 은행권 \"스테이블코인, 금융 담보로 인정해야\"…연준에 의견서 제출&nbsp;&nbsp;뉴스1",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jR1lHTlFTTS1taGhXclY0OEJYZ1JxeEk2UkdVNl9RZjZNZkRocXFzSWI3M0FhV0lqNmc0TUg2OHhTRTVfZlU5QjZDUHFsY0hzSG1OMkxHd1hqUk0yaGRWNnBaWG9hQQ?oc=5",
-      "published": "2026-12-02T11:24:39+09:00",
-      "query": "스테이블코인 은행"
-    },
-    {
-      "id": "4f18cf190592",
-      "title": "국민은행, 금융결제원과 AI 에이전트 결제 생태계 조성 협약",
-      "source": "파이낸셜뉴스",
-      "summary": "국민은행, 금융결제원과 AI 에이전트 결제 생태계 조성 협약&nbsp;&nbsp;파이낸셜뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1eDFUUi1YcFJrWWpUdllOZ1dFUjdCMW9wLWRYWFE1RF9xZU55bnVLT01ieWZJdmthRVFpY1ppTXdNWWZCUXB2MndiTE9FZV9CTHJNRVl1bjVEZw?oc=5",
-      "published": "2026-12-02T10:58:23+09:00",
-      "query": "은행 AI"
-    },
-    {
-      "id": "1e759e11b2d8",
-      "title": "웰컴저축은행, 지머니트랜스와 외국인 금융 MOU",
-      "source": "PRESS9",
-      "summary": "웰컴저축은행, 지머니트랜스와 외국인 금융 MOU&nbsp;&nbsp;PRESS9",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHMG9vYXloMzFKOHZWSWFSSkZPdjI2WHd2U3huTll0d2Z5S2F3UFZqMXdWTks5TXJwbjN5NFdrTHF1WGJ0LVd2ZGVib3J2cGdvNUNETmhKSEJXVUpINGR3YklKOWQ?oc=5",
-      "published": "2026-12-02T10:30:22+09:00",
-      "query": "오픈뱅킹"
     }
   ]
 }

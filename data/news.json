@@ -1,20 +1,80 @@
 {
-  "updated_at": "2026-12-03T01:58:55.882272+09:00",
+  "updated_at": "2026-12-04T06:07:58.069643+09:00",
   "headline": {
-    "id": "082ae28c4995",
-    "title": "점포 줄여 비용 아끼는 은행들…금융 접근성 저하 ‘딜레마’",
-    "source": "대한데일리",
-    "summary": "점포 줄여 비용 아끼는 은행들…금융 접근성 저하 ‘딜레마’ 대한데일리",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE91ellST0wySl9HTk8yVXFDOVc2S0VBX2U3ZTQxZm5GbE9nMmZrUE9sSXppenVzc2Fob3VSRUVzd2xTbHI3LU5IZGxQZE55ZHMtLVh6U2FMUFhGVW9Ld21Ncl95NWtkeTllZW5r?oc=5",
-    "published": "2026-12-02T16:59:21+09:00",
-    "query": "은행 점포",
+    "id": "893817f31142",
+    "title": "[우울한 TK 경기 지표] 전통시장 침체에 은행도 철수…지점 통폐합·부동산 처분 가속",
+    "source": "매일신문",
+    "summary": "[우울한 TK 경기 지표] 전통시장 침체에 은행도 철수…지점 통폐합·부동산 처분 가속 매일신문",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1qa1RBbzE4czA1QkVKTGpWYkJlakJlSWFibW5ZYnBtdi1DRm5wZGF4cnllZlRYc1I5Q1NlLUprcDJsZVhHOHJhOElFdGJEcVREN1E1SDlBWmZUWEFxWmtVZU13?oc=5",
+    "published": "2026-12-03T16:59:09+09:00",
+    "query": "은행 영업점",
     "engine": "google",
     "rank": 1,
-    "_score": 22.0,
+    "_score": 20.0,
     "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
   },
   "categories": {
     "branch_news": [
+      {
+        "id": "5a1c73674e94",
+        "title": "美 재무부, 이란 돈줄 댄 UAE 은행 지점 '달러 차단' 착수",
+        "source": "https://www.newscenterkorea.com/",
+        "summary": "美 재무부, 이란 돈줄 댄 UAE 은행 지점 '달러 차단' 착수 https://www.newscenterkorea.com/",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9CLUM5eTlTNHc0ZGpZcXVMUERFamczQ3A0MFN0Vk80a2tfQXYtd0x6WXEwMmFDenRNVmFWOWd6RFdzaWIzZmxRZTRXYWxZT01aSkotbm9rUEF1TXRPTGpGTlc0OGRrOUUwSkFLQVlMRERCZw?oc=5",
+        "published": "2026-12-03T10:27:59+09:00",
+        "query": "은행 영업점",
+        "engine": "google",
+        "rank": 12,
+        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+      },
+      {
+        "id": "b37b655c84a5",
+        "title": "금감원, 8개국 감독당국과 신한은행 해외점포 감독 현안 논의",
+        "source": "아시아투데이",
+        "summary": "금감원, 8개국 감독당국과 신한은행 해외점포 감독 현안 논의 아시아투데이",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE12d0Q3SlhFQklvNENDUVlUNU83SGh2RHYwZ2FrcWV3cnd4Qmw0U3JwMVJOZFZuSnZicE1icjEtTncwVm5LcE95bEdIQWZWN0txWkJOUWRFUVYtWGk5OWVZWWlMNWI2T0VyZ2NmMkx3?oc=5",
+        "published": "2026-12-03T10:15:18+09:00",
+        "query": "은행 점포",
+        "engine": "google",
+        "rank": 11,
+        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+      },
+      {
+        "id": "6012917f29e0",
+        "title": "신한은행, 지점 11곳 줄이고 출장소 28곳 늘렸다",
+        "source": "PRESS9",
+        "summary": "신한은행, 지점 11곳 줄이고 출장소 28곳 늘렸다 PRESS9",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5mR01PLVdBRndrVlRtc2NqaVUxOFRKWG9vTFJKSGFfYjFmSFh0RHVuYWZjVV84aXE3QWxBRWtSNHhlLTRHb0NxQ3p0MGM4X2tCUGRxQmNmX1lzV1NMeDEyaXJOc0o?oc=5",
+        "published": "2026-12-03T09:16:00+09:00",
+        "query": "은행 점포",
+        "engine": "google",
+        "rank": 5,
+        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+      },
+      {
+        "id": "9235dd06e1b4",
+        "title": "광주은행, 영업점 ‘한겨울 쉼터’ 운영…내년 2월 26일까지 열어",
+        "source": "비즈월드",
+        "summary": "광주은행, 영업점 ‘한겨울 쉼터’ 운영…내년 2월 26일까지 열어 비즈월드",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE93bzNYTUI2dW8yOXJ4MDBpYlAwenBqcHVFNTAxb21nRmNwSThQZS1mVTdwM1RxdTFXaGczVEoxUUF3alRoSDhDd2pGX2wyNWdORnp3LUdzeFVkdEtKNE1aRWswRTFiTzlSS3c?oc=5",
+        "published": "2026-12-03T01:22:00+09:00",
+        "query": "은행 점포",
+        "engine": "google",
+        "rank": 10,
+        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+      },
+      {
+        "id": "082ae28c4995",
+        "title": "점포 줄여 비용 아끼는 은행들…금융 접근성 저하 ‘딜레마’",
+        "source": "대한데일리",
+        "summary": "점포 줄여 비용 아끼는 은행들…금융 접근성 저하 ‘딜레마’ 대한데일리",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE91ellST0wySl9HTk8yVXFDOVc2S0VBX2U3ZTQxZm5GbE9nMmZrUE9sSXppenVzc2Fob3VSRUVzd2xTbHI3LU5IZGxQZE55ZHMtLVh6U2FMUFhGVW9Ld21Ncl95NWtkeTllZW5r?oc=5",
+        "published": "2026-12-02T16:59:21+09:00",
+        "query": "은행 점포",
+        "engine": "google",
+        "rank": 2,
+        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+      },
       {
         "id": "8dc911839625",
         "title": "[단독] 실적 경쟁 없앤 신한은행 고객 특화점포…수익평가 부활",
@@ -24,31 +84,19 @@
         "published": "2026-12-02T11:11:40+09:00",
         "query": "은행 점포",
         "engine": "google",
-        "rank": 3,
+        "rank": 13,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
         "id": "54de1cb94fe0",
         "title": "부산 소재 저축은행, 지역에서조차 점포 폐쇄한다",
-        "source": "부산경남대표방송 KNN 뉴스",
-        "summary": "부산 소재 저축은행, 지역에서조차 점포 폐쇄한다 부산경남대표방송 KNN 뉴스",
+        "source": "news.knn.co.kr",
+        "summary": "부산 소재 저축은행, 지역에서조차 점포 폐쇄한다 news.knn.co.kr",
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1PVjhTQnZoN3lOYnlCTTdZQUN4VlE3d1VZUFVDVjZyOC1hT2RQN1B1YUtId1Z2VmQwTnY0V1RRU3haR1dJM05FMFlNak0xOWZmUUdnTw?oc=5",
         "published": "2026-11-30T19:59:00+09:00",
         "query": "은행 점포",
         "engine": "google",
-        "rank": 2,
-        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-      },
-      {
-        "id": "80c4b702f9cf",
-        "title": "광주은행, 109개 점포 '한겨울 쉼터' 운영…금융거래 없이도 이용",
-        "source": "더파워",
-        "summary": "광주은행, 109개 점포 '한겨울 쉼터' 운영…금융거래 없이도 이용 더파워",
-        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8tTVlEZ2NDc3NzZ2lyS0ZuY05qSXdDVDZWRm5SUHVmZUhGWWhhWFdLUGdmRTNuaFUyc3B5YUFUZmIyOE1sNWwtQTVaQTdxbWJlOXdnTUJFRWExQ2I3bDFCSWR5SENHRTJuc0I3MTh1bjZkZENBeEtycWpWeUQ4Zw?oc=5",
-        "published": "2026-11-30T16:37:29+09:00",
-        "query": "은행 점포",
-        "engine": "google",
-        "rank": 13,
+        "rank": 3,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
@@ -58,34 +106,10 @@
         "summary": "광주은행, 109개 영업점서 '한겨울 쉼터' 운영…영업시간 내 누구나 이용 팝콘뉴스",
         "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5uUjZnZFBUVjFuSDVQQW5NaVFfa0lQeVV6QVB0dlhFS0ppM2N2WE1UMGgtR2dPS2hpYWloeXlvSGtxVzVzY09UYkk0bFRHaEdwdXpqUVlEa0otRVROeDNPYXFDSC1rd0VUM3pBbUNR0gFyQVVfeXFMTW5vSnhtRnV4eVJUQ2ZBcWI2SXVrSWV5NHZ1ZkdMUHUzYy1zTzBDS3lKTkNEOWd1VEsxZDRvNWIwUU1OOFZYc1RDTU52bFVSWlJqcTFmRUx2Mk9rYUd1LXZnelNLckNkRkk4SEE5cWtCYUdn?oc=5",
         "published": "2026-11-30T15:43:02+09:00",
-        "query": "은행 점포",
-        "engine": "google",
-        "rank": 14,
-        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-      },
-      {
-        "id": "5773f8b7386a",
-        "title": "광주은행, 한파 속 109개 점포 '온기 나눔'",
-        "source": "뉴스핌",
-        "summary": "광주은행, 한파 속 109개 점포 '온기 나눔' 뉴스핌",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1oLTJhUHg0Zkk4SUdiaGJua0tCd004WUZEZ3kzVnp2WGphQVlwX0hIYjFORkVIczdCQ1U2MnZ1QWoyRGpTVU4taE9WZDNPbHo1VXRFSDRwYUhvNFVU?oc=5",
-        "published": "2026-11-30T15:25:00+09:00",
-        "query": "은행 점포",
-        "engine": "google",
-        "rank": 11,
-        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-      },
-      {
-        "id": "8fbf43e50e95",
-        "title": "광주은행, 겨울철 영업점 109곳 시민 쉼터로 개방",
-        "source": "브릿지경제",
-        "summary": "광주은행, 겨울철 영업점 109곳 시민 쉼터로 개방 브릿지경제",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96eWhIRUxhQVpBYjFOdmJhTWFVXzRZX1hJMGJDMEJRT2ZqaUtJVWxZTlVMNEdSaUV2ZFFkYVE4X290aWZWUjd0ZkZPdE1UZndtbTQtcGJpUnlMZw?oc=5",
-        "published": "2026-11-30T10:43:00+09:00",
         "query": "은행 영업점",
         "engine": "google",
-        "rank": 5,
-        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+        "rank": 6,
+        "ai_summary": ""
       },
       {
         "id": "e2a54f5a7633",
@@ -96,33 +120,21 @@
         "published": "2026-11-29T16:00:00+09:00",
         "query": "은행 점포",
         "engine": "google",
-        "rank": 5,
-        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-      },
-      {
-        "id": "88a2da56d229",
-        "title": "모바일 고객 잡으려 다시 문 여는 은행…‘쓸모’ 생긴 점포들",
-        "source": "마켓인",
-        "summary": "모바일 고객 잡으려 다시 문 여는 은행…‘쓸모’ 생긴 점포들 마켓인",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9XczlPRnBIVVFkNms0TDI1anhVZEI5RDhfZ0gzZTdpSWRLUFFhMjNPS2laejZVZFRKNHUzLUJCZnhXVlBRMW5CYjk4TVBtekVNblhPcFZTTVI1bmVyaHk1WVB1dUs2LUw2MkJjMC1nQzhmRXM?oc=5",
-        "published": "2026-11-28T07:00:03+09:00",
-        "query": "은행 점포",
-        "engine": "google",
-        "rank": 4,
+        "rank": 9,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       }
     ],
     "policy_news": [
       {
-        "id": "e193b9c7da87",
-        "title": "광주은행, 영업점 ‘한겨울 쉼터’ 운영 > 뉴스",
-        "source": "더코리아",
-        "summary": "광주은행, 영업점 ‘한겨울 쉼터’ 운영 > 뉴스 더코리아",
-        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBIVnQ4elhaM0RKazVLTktZOHBiLWFCdWxvUHQyclE3QlVUSGg2WmcwNFdvTENWXy1QejdaM096ZkVRUTFWS1NoY3JBTQ?oc=5",
-        "published": "2026-11-30T13:00:36+09:00",
-        "query": "금융위 영업점",
+        "id": "f8ad5686c9e4",
+        "title": "금감원, 신한은행 해외점포 감독 협의…9개 감독기관서 역대 최다 17명 참석",
+        "source": "THE NEWS",
+        "summary": "금감원, 신한은행 해외점포 감독 협의…9개 감독기관서 역대 최다 17명 참석 THE NEWS",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1YVEwwTUo4bUczbGtuT2dkY1hNWno3QTNWRVZsUXNHS2ItMWRzSkdwRE9ON3F2VjBCOTFNZmNjazFvSnZNOEJ3S2dieTVEXzBMd3lvWmlLNjR1SkktZ2x1WndZMWh2YnM3TGFfUXU2d9IBb0FVX3lxTE1YVEwwTUo4bUczbGtuT2dkY1hNWno3QTNWRVZsUXNHS2ItMWRzSkdwRE9ON3F2VjBCOTFNZmNjazFvSnZNOEJ3S2dieTVEXzBMd3lvWmlLNjR1SkktZ2x1WndZMWh2YnM3TGFfUXU2dw?oc=5",
+        "published": "2026-12-03T13:26:49+09:00",
+        "query": "금감원 점포",
         "engine": "google",
-        "rank": 15,
+        "rank": 1,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
@@ -134,10 +146,33 @@
         "published": "2026-11-29T16:00:00+09:00",
         "query": "금융위 영업점",
         "engine": "google",
-        "rank": 3
+        "rank": 5
       }
     ],
     "shinhan_news": [
+      {
+        "id": "191a9a6ecce4",
+        "title": "금감원, 신한은행 해외점포 감독 공조 강화",
+        "source": "팩트인뉴스",
+        "summary": "금감원, 신한은행 해외점포 감독 공조 강화 팩트인뉴스",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1xTTg4VzlkTG81V3VzLXVGY0tFQUJKRGs0cUl0TE5VY3NJdzFlTXF0OXNfb1Q4Rk12ZUE3RlV2ZFU3T3JhbjUzMHdfOTkySUs1TGZubTloVjhSRFdpRTRsVklWbXN6bThHdjJsNHMwNy0?oc=5",
+        "published": "2026-12-03T11:52:17+09:00",
+        "query": "신한은행 점포",
+        "engine": "google",
+        "rank": 3,
+        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+      },
+      {
+        "id": "6012917f29e0",
+        "title": "신한은행, 지점 11곳 줄이고 출장소 28곳 늘렸다",
+        "source": "PRESS9",
+        "summary": "신한은행, 지점 11곳 줄이고 출장소 28곳 늘렸다 PRESS9",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5mR01PLVdBRndrVlRtc2NqaVUxOFRKWG9vTFJKSGFfYjFmSFh0RHVuYWZjVV84aXE3QWxBRWtSNHhlLTRHb0NxQ3p0MGM4X2tCUGRxQmNmX1lzV1NMeDEyaXJOc0o?oc=5",
+        "published": "2026-12-03T09:16:00+09:00",
+        "query": "신한은행 영업점",
+        "engine": "google",
+        "rank": 1
+      },
       {
         "id": "8dc911839625",
         "title": "[단독] 실적 경쟁 없앤 신한은행 고객 특화점포…수익평가 부활",
@@ -147,19 +182,7 @@
         "published": "2026-12-02T11:11:40+09:00",
         "query": "신한은행 영업점",
         "engine": "google",
-        "rank": 1
-      },
-      {
-        "id": "b14f21b658c8",
-        "title": "신한은행, 24시간 금융정보 안내 카카오톡 챗봇 출시",
-        "source": "PRESS9",
-        "summary": "신한은행, 24시간 금융정보 안내 카카오톡 챗봇 출시 PRESS9",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8wVnZBUlRHdTBFWXozMi00SUFFNmViM3RCaXprc3loMUMwaGlsbFF0b3l2eGpBWDEwWWJxLWNUTFJtVzJnTkpQTTlHQXZ3NWp1c2VweGhvRXJNeHhtNnFEWXhTR3JRdw?oc=5",
-        "published": "2026-12-02T09:57:34+09:00",
-        "query": "신한은행 영업점",
-        "engine": "google",
-        "rank": 3,
-        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+        "rank": 2
       },
       {
         "id": "42901b240092",
@@ -170,7 +193,7 @@
         "published": "2026-12-01T14:42:36+09:00",
         "query": "신한은행 지점",
         "engine": "google",
-        "rank": 3,
+        "rank": 6,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
@@ -194,19 +217,7 @@
         "published": "2026-11-27T16:06:00+09:00",
         "query": "신한은행 영업점",
         "engine": "google",
-        "rank": 5,
-        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-      },
-      {
-        "id": "818672469859",
-        "title": "“아시아 IB 심사도 홍콩에서”⋯투자·기업금융 시너지 키우는 신한은행 [K-금융, 경계를 넘다④]",
-        "source": "이투데이",
-        "summary": "“아시아 IB 심사도 홍콩에서”⋯투자·기업금융 시너지 키우는 신한은행 [K-금융, 경계를 넘다④] 이투데이",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE43cnB2OHY2Q1FkMEVRVjc3NTJJYUZZb1pVTlVhUHYtNUlBUWdpTUZsUi1hbEk0aEVybEtIQVh1N3dVSmRPWDBaNXUyUk1IaFk5b2cwQw?oc=5",
-        "published": "2026-11-26T05:00:00+09:00",
-        "query": "신한은행 지점",
-        "engine": "google",
-        "rank": 13,
+        "rank": 10,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       }
     ]
