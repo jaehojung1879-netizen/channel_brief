@@ -1,20 +1,32 @@
 {
-  "updated_at": "2026-12-04T19:46:57.307008+09:00",
+  "updated_at": "2026-12-05T12:01:08.389419+09:00",
   "headline": {
-    "id": "d6a1e741097a",
-    "title": "금감원, 신한은행 '해외점포 감독자협의체' 개최…8개국 감독당국 참석",
-    "source": "뉴시스",
-    "summary": "금감원, 신한은행 '해외점포 감독자협의체' 개최…8개국 감독당국 참석 뉴시스",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5BVllBNDlYeV84OUNRQlhPVEhrV1p2aFpEYWhoSUdwREVxRlJteXpDb1M1S2NjdnVneUtyMTZnNjhzcTJiek04MmZIaV94ekE3bWlWMUQyeUVEa2lNZFJ6OdIBeEFVX3lxTE01VjNHQWZhcjV4TXNYWFJLTVNBcXd0RmlOTjJXN2c0Q3FaLS00MVNNdFN2QnFyQ3lBM214Vm5iREhzaFRQeWhBUTNybkhZbXVWOHBnbi03Q2pFcmE3NXEwXzEtaGRwc2paMWV5T0xqMm10OUlFcVJxaQ?oc=5",
-    "published": "2026-12-03T10:00:00+09:00",
+    "id": "d8ab3e19809c",
+    "title": "신한은행, 지점 줄이고 출장소 25%↑ ··· 효율·수익 '두 마리 토끼' 잡았다",
+    "source": "그린포스트코리아",
+    "summary": "신한은행, 지점 줄이고 출장소 25%↑ ··· 효율·수익 '두 마리 토끼' 잡았다 그린포스트코리아",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE43Vkl5OFU1Y1JGMWtaNDRueHpjTkZqTlllMnR3aUNUMloxUTRudmZLVXZIeHY1cmpxdndJZGtxRUZCRDJQSjNCQnpfQndMRGVVVzVFaExndzVHbGdubVZuYkFCUU9TSWFBWFllOERJTHEzaWRRZkHSAXpBVV95cUxPNDdSXzBVQ2lGY2pwc2stVm02M2paNHJndDQ5Z0Fzcm9OV3Zza2txd05FVVktQjlxZkVOejFqaDVaQmw1dC01VkxZZ3JDQ0pGTW84TzN2dG5uYmY2T0V0UWRjSGZEdEN5VGlXODlUT0U0a2VyU05wUEh0dw?oc=5",
+    "published": "2026-12-04T15:26:45+09:00",
     "query": "은행 점포",
     "engine": "google",
-    "rank": 13,
-    "_score": 18.0,
+    "rank": 1,
+    "_score": 22.0,
     "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
   },
   "categories": {
     "branch_news": [
+      {
+        "id": "3fb80fa02a44",
+        "title": "NH농협은행 산곡동지점 신축 준공…지역밀착 금융거점으로 새 출발",
+        "source": "한국금융신문",
+        "summary": "NH농협은행 산곡동지점 신축 준공…지역밀착 금융거점으로 새 출발 한국금융신문",
+        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5aYnQwaDNCSGhXRktUaWZMQmRWVVMzSElsQW5fMGlzOEhoV2ZJTzFTRkZJb1dmZUNCMFFUSzNvNHhzMGV0TUdhNzRFUFNfN2h3N2JNelNickNtU192dl84cEVRdG1rVHoyS0VMVy1OdXJyU0U3T2NlbWZaYWc?oc=5",
+        "published": "2026-12-04T22:13:41+09:00",
+        "query": "은행 영업점",
+        "engine": "google",
+        "rank": 4,
+        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+      },
       {
         "id": "91a7a113ab2d",
         "title": "스마트폰 환전 대세에 제주은행 공항지점 49년만에 철수",
@@ -24,19 +36,19 @@
         "published": "2026-12-04T17:49:47+09:00",
         "query": "은행 점포",
         "engine": "google",
-        "rank": 3,
+        "rank": 6,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
-        "id": "245081d5cefe",
+        "id": "f5d6ea52a243",
         "title": "생성형 AI로 불완전판매 원천 차단한다…신한은행, 영업점 ‘AI 안심투자메이트’ 전격 가동",
         "source": "더페어",
         "summary": "생성형 AI로 불완전판매 원천 차단한다…신한은행, 영업점 ‘AI 안심투자메이트’ 전격 가동 더페어",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4yQWFzYUZhMjZ0VjFIZWxnX253ZVdjQldqY0x1TmMxTElVU3g0ZG9uZHFCVGdhTjFlSE8yNERVeHRTV19LU1Q4WnF4Q1hRbE00R1NXNFdReDJYeXFDdzdwU0FOVkVFT1Atdm9QV1hOT2FxMUtN0gF0QVVfeXFMTjJBYXNhRmEyNnRWMUhlbGdfbndlV2NCV2pjTHVOYzFMSVVTeDRkb25kcUJUZ2FOMWVITzI0RFV4dFNXX0tTVDhacXhDWFFsTTRHU1c0V1F4Mlh5cUN3N3BTQU5WRUVPUC12b1BXWE5PYXExS00?oc=5",
-        "published": "2026-12-04T15:07:10+09:00",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5HOVhqUHdmbmJoWWxwLW13S2lldjhiakZNMXhxTkdrZUZjaDFIODRwNXIyeG96clNoQWV2UHZNTHRuMVhHaGthLVo1bXRIVzhWNkxYZHJnNGFYWmZ1TGJjeC1mcThmWGZLSHZnX3g5RjjSAXRBVV95cUxOMkFhc2FGYTI2dFYxSGVsZ19ud2VXY0JXamNMdU5jMUxJVVN4NGRvbmRxQlRnYU4xZUhPMjREVXh0U1dfS1NUOFpxeENYUWxNNEdTVzRXUXgyWHlxQ3c3cFNBTlZFRU9QLXZvUFdYTk9hcTFLTQ?oc=5",
+        "published": "2026-12-04T15:04:21+09:00",
         "query": "은행 영업점",
         "engine": "google",
-        "rank": 4,
+        "rank": 6,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
@@ -48,7 +60,7 @@
         "published": "2026-12-03T16:59:09+09:00",
         "query": "은행 점포",
         "engine": "google",
-        "rank": 1,
+        "rank": 3,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
@@ -63,18 +75,6 @@
         "rank": 3
       },
       {
-        "id": "6012917f29e0",
-        "title": "신한은행, 지점 11곳 줄이고 출장소 28곳 늘렸다",
-        "source": "PRESS9",
-        "summary": "신한은행, 지점 11곳 줄이고 출장소 28곳 늘렸다 PRESS9",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5mR01PLVdBRndrVlRtc2NqaVUxOFRKWG9vTFJKSGFfYjFmSFh0RHVuYWZjVV84aXE3QWxBRWtSNHhlLTRHb0NxQ3p0MGM4X2tCUGRxQmNmX1lzV1NMeDEyaXJOc0o?oc=5",
-        "published": "2026-12-03T09:16:00+09:00",
-        "query": "은행 점포",
-        "engine": "google",
-        "rank": 6,
-        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-      },
-      {
         "id": "9235dd06e1b4",
         "title": "광주은행, 영업점 ‘한겨울 쉼터’ 운영…내년 2월 26일까지 열어",
         "source": "비즈월드",
@@ -83,7 +83,7 @@
         "published": "2026-12-03T01:22:00+09:00",
         "query": "은행 점포",
         "engine": "google",
-        "rank": 9,
+        "rank": 8,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
@@ -107,7 +107,7 @@
         "published": "2026-12-02T11:11:40+09:00",
         "query": "은행 점포",
         "engine": "google",
-        "rank": 8,
+        "rank": 11,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
@@ -131,11 +131,36 @@
         "published": "2026-11-30T15:43:02+09:00",
         "query": "은행 영업점",
         "engine": "google",
-        "rank": 6
+        "rank": 9
       }
     ],
-    "policy_news": [],
+    "policy_news": [
+      {
+        "id": "f8ad5686c9e4",
+        "title": "금감원, 신한은행 해외점포 감독 협의…9개 감독기관서 역대 최다 17명 참석",
+        "source": "THE NEWS",
+        "summary": "금감원, 신한은행 해외점포 감독 협의…9개 감독기관서 역대 최다 17명 참석 THE NEWS",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1YVEwwTUo4bUczbGtuT2dkY1hNWno3QTNWRVZsUXNHS2ItMWRzSkdwRE9ON3F2VjBCOTFNZmNjazFvSnZNOEJ3S2dieTVEXzBMd3lvWmlLNjR1SkktZ2x1WndZMWh2YnM3TGFfUXU2d9IBb0FVX3lxTE1YVEwwTUo4bUczbGtuT2dkY1hNWno3QTNWRVZsUXNHS2ItMWRzSkdwRE9ON3F2VjBCOTFNZmNjazFvSnZNOEJ3S2dieTVEXzBMd3lvWmlLNjR1SkktZ2x1WndZMWh2YnM3TGFfUXU2dw?oc=5",
+        "published": "2026-12-03T13:26:49+09:00",
+        "query": "금감원 점포",
+        "engine": "google",
+        "rank": 2,
+        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+      }
+    ],
     "shinhan_news": [
+      {
+        "id": "113929eb3a70",
+        "title": "금감원, 신한은행 진출 8개국 감독당국과 협의체 개최…역대 최대 규모",
+        "source": "머니투데이",
+        "summary": "금감원, 신한은행 진출 8개국 감독당국과 협의체 개최…역대 최대 규모 머니투데이",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB1RXphMlpDQ1pSREw2YWJIQlZyX2ZOSEtJWGZ5WV9kUEVad2xkVU8xT0VtXzl0OHUtYTlZSXFrRFF1UWlxVWZrUVNvdkE5ODhZNTItZjh1d1JoWENBMzNwSDd2T1lmQWotcEhF0gFwQVVfeXFMTlprb1VQdzFKQWhkQUNrd0lCVkNlQi1mWE9FcUprUWZZbHZ3X1htUzZ0V0U1MmRiNGlUYTJLSGNtWHgyaWxlZjF1TUdaR1Z0aXJ3MUZ1TEhIdDUxd3BPaGxGd0t4UG12MW5ZZWpQRDJmNw?oc=5",
+        "published": "2026-12-04T22:19:33+09:00",
+        "query": "신한은행 점포",
+        "engine": "google",
+        "rank": 3,
+        "ai_summary": ""
+      },
       {
         "id": "16fb48a243ee",
         "title": "신한은행, 투자상품 상담에 생성형 AI 도입…동계 청년인턴 60명 모집",
@@ -145,31 +170,32 @@
         "published": "2026-12-04T18:59:22+09:00",
         "query": "신한은행 영업점",
         "engine": "google",
-        "rank": 4,
+        "rank": 5,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
-        "id": "a63edc52aa3b",
-        "title": "“어려운 투자용어 대신 쉬운 말로·가입 후 음성 안내까지”… 신한은행, ‘AI 안심투자메이트’ 가동",
-        "source": "스마트경제",
-        "summary": "“어려운 투자용어 대신 쉬운 말로·가입 후 음성 안내까지”… 신한은행, ‘AI 안심투자메이트’ 가동 스마트경제",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBsYzloWjJfcnI3OF9rYThUdUtjTVk1YlRlVjg3cVB5WmZzd1NLVEpRNjR0bFVJVlVqdU1vVFh4eVlUZl9jVWFYMVZTVFFyWWhqNjgySzZUZlFhN3BzemVvNUk4MEV5cnBJblQ0MmJhSV8?oc=5",
-        "published": "2026-12-04T15:11:58+09:00",
-        "query": "신한은행 지점",
-        "engine": "google",
-        "rank": 2,
-        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-      },
-      {
-        "id": "6012917f29e0",
-        "title": "신한은행, 지점 11곳 줄이고 출장소 28곳 늘렸다",
-        "source": "PRESS9",
-        "summary": "신한은행, 지점 11곳 줄이고 출장소 28곳 늘렸다 PRESS9",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5mR01PLVdBRndrVlRtc2NqaVUxOFRKWG9vTFJKSGFfYjFmSFh0RHVuYWZjVV84aXE3QWxBRWtSNHhlLTRHb0NxQ3p0MGM4X2tCUGRxQmNmX1lzV1NMeDEyaXJOc0o?oc=5",
-        "published": "2026-12-03T09:16:00+09:00",
+        "id": "242c933dfa86",
+        "title": "“어려운 투자용어는 쉽게, 위험 설명은 더 꼼꼼하게”…신한은행, ‘AI 안심투자메이트’ 도입",
+        "source": "더게이트",
+        "summary": "“어려운 투자용어는 쉽게, 위험 설명은 더 꼼꼼하게”…신한은행, ‘AI 안심투자메이트’ 도입 더게이트",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1uYm9maXc4RXhFRjZlek0tdXJjVXVzRmRVSmZRMTJmaFVfT1dUUmdYWlQtVS14RmRIYk15VlNNVjRYZVR1YUxTV0dsdENETU4ycGRON2libEdJMFE4S0lJQ1ZldUZ1VlNL0gFsQVVfeXFMUHRkX2tXdUpkN19WRkNDTmsxbmpNVXgxejBXaDRZZUJmekZkSm44QkdKUlB6OGNFNkRQYTRPY2s2SWFQR1NKck5HZ3hEU0tZWkRXZnVza3RJTEVWM1A4REFNMGtuV1VPdERmYkVY?oc=5",
+        "published": "2026-12-04T18:00:00+09:00",
         "query": "신한은행 영업점",
         "engine": "google",
-        "rank": 7
+        "rank": 7,
+        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+      },
+      {
+        "id": "191a9a6ecce4",
+        "title": "금감원, 신한은행 해외점포 감독 공조 강화",
+        "source": "팩트인뉴스",
+        "summary": "금감원, 신한은행 해외점포 감독 공조 강화 팩트인뉴스",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1xTTg4VzlkTG81V3VzLXVGY0tFQUJKRGs0cUl0TE5VY3NJdzFlTXF0OXNfb1Q4Rk12ZUE3RlV2ZFU3T3JhbjUzMHdfOTkySUs1TGZubTloVjhSRFdpRTRsVklWbXN6bThHdjJsNHMwNy0?oc=5",
+        "published": "2026-12-03T11:52:17+09:00",
+        "query": "신한은행 점포",
+        "engine": "google",
+        "rank": 5,
+        "ai_summary": ""
       },
       {
         "id": "8dc911839625",
@@ -180,30 +206,18 @@
         "published": "2026-12-02T11:11:40+09:00",
         "query": "신한은행 영업점",
         "engine": "google",
-        "rank": 11
+        "rank": 12
       },
       {
-        "id": "8d8c43cff3cc",
-        "title": "인천 계양구, 신한은행 계양구청지점으로부터 장학금 1,000만 원 기탁받아",
-        "source": "한국정경신문",
-        "summary": "인천 계양구, 신한은행 계양구청지점으로부터 장학금 1,000만 원 기탁받아 한국정경신문",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKZVlrTF92c2I1UXFKdVZYWEszczZOQjlXTE92c2RXcTRmd3phbnBfb2RDUE9jNWVKM3NfSVBNSnBpMzl1QnNiNS1sczVZYy1GbFE?oc=5",
-        "published": "2026-12-01T22:09:46+09:00",
+        "id": "42901b240092",
+        "title": "신한은행 계양구청지점, 계양구인재양성장학교육재단에 장학금 1,000만 원 기탁",
+        "source": "국제뉴스",
+        "summary": "신한은행 계양구청지점, 계양구인재양성장학교육재단에 장학금 1,000만 원 기탁 국제뉴스",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE16Q3dBcHVkWFNxY2J5SDlLeWxwQmx2bGZPTzhCWFpyeFV2dlg0d1hqLUlRZWFKR0pSV2Y3TVdXRUM0RS1WZ1lzclIzVThWd3FxejNUeDJVbXVpVDJQdHlOWVRlN1d2R1NfaDJRekJn?oc=5",
+        "published": "2026-12-01T14:42:36+09:00",
         "query": "신한은행 지점",
         "engine": "google",
-        "rank": 14,
-        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-      },
-      {
-        "id": "6fe6446947ca",
-        "title": "신한은행 계양구청지점, 계양구 장학재단에 1천만 원 기탁",
-        "source": "중부일보",
-        "summary": "신한은행 계양구청지점, 계양구 장학재단에 1천만 원 기탁 중부일보",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE85a18xOEZiaXpnRGxwYVNLdFFRbUxRcjlSVFFBU2pKX25DUkZpWXZKYW9MUU1YM3JqVTEta3VBYmhLRFR5UGtWdUxOZFdVdGZGN0JVNnpnNHFPS3IyX1NhbjU2azFaYmFVd3FiVzBJaw?oc=5",
-        "published": "2026-12-01T14:19:00+09:00",
-        "query": "신한은행 지점",
-        "engine": "google",
-        "rank": 10,
+        "rank": 5,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       }
     ]
