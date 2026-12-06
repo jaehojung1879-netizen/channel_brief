@@ -1,32 +1,59 @@
 {
-  "updated_at": "2026-12-05T12:03:08.803933+09:00",
+  "updated_at": "2026-12-06T11:41:37.410431+09:00",
   "items": [
     {
-      "id": "a848dccea5ea",
-      "title": "[신목민심서] 반도체보국의 길, 쉼 없이 달려온 용인…이상일 시장, 산업단지 넘어 철도망까지",
-      "source": "유교신문",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9fbm9zM2psNzAzVVNxWTBFZlNZcTFCaUtEeHNBdzFZRnBXQmw0elhyS3U1LWpGZFlsMjJpeXJiTWpxdVJsNTZONzE4N3ZpQXRWUUVxaEtIcEFLYjZOU3FfMw?oc=5",
-      "published": "2026-12-04T17:08:22+09:00",
-      "date": "2026-12-04",
-      "query": "반도체 국가산단"
-    },
-    {
-      "id": "989538d48b23",
-      "title": "목동 CBS부지, 업무·주거·문화 복합거점으로 재편 - 시니어주택도 도입",
-      "source": "재개발재건축매거진",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zSDNTd1JQYjJfNnNBR1JPN0VNeDI5cFR3aHhvT3FVRV9pcWpYOTZyZXBRRERRVFBTUmpGVDJ5VDhOajA3UVAyNFR2bEEybzlmNFFaWkRRM3BvdUhveXFNRV9VUlpCNldoZ0RB?oc=5",
-      "published": "2026-12-04T09:34:28+09:00",
-      "date": "2026-12-04",
+      "id": "691fadd96b9b",
+      "title": "관악구 신대방역세권, 지역활력거점 재편…복합 개발 유도",
+      "source": "뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ELW41Nlp3eGJXeExVM2kxUExVMHY0SWxab3IwQ0tDSDhOSzdGeWdXVEJhc0NsNXVTc05FMXhqdDNDWkIxUDRxV0dXTWVfUF9ZZm9nRTNubGZ3NV9mMS1mQg?oc=5",
+      "published": "2026-12-06T10:42:26+09:00",
+      "date": "2026-12-06",
       "query": "복합개발 지구단위계획"
     },
     {
-      "id": "e4b913094c62",
-      "title": "호남반도체 국가산단 전격 진행…토지이용계획 졸속 우려",
-      "source": "thepowernews.co.kr",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBvNkdmZS1jdTZTTlVkTHN5TXRSYTBTdFhFRmx1Umo5VUM1bHV4aS1qU3dTb1UzN1dIT0Y5bnhIRUVSR25WcThuMmZvU1NRRHo3Vzc3Vm85WmttakozRDFaUnNwMkJuX29XZExSZTJ6a3ZYcjliOWY2Qm5xTHQ0QQ?oc=5",
-      "published": "2026-12-03T15:12:22+09:00",
-      "date": "2026-12-03",
+      "id": "dd161a77aa48",
+      "title": "서울 관악구, 신대방역 일대 복합 역세권으로 재편",
+      "source": "BBS 불교방송",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9lM01Bc0F1b3NwUThzMlJVMk1GZEdCMVVzeldrcGttQ0ZhQm9ERWZKM1lUWEhOamJqRzhfUl8yMWpIbWhKRDR3LWZtaU50dnp3aWhjZVdKRGlZejRPbHJERU5tUXZiNEZuNVp3?oc=5",
+      "published": "2026-12-06T10:39:02+09:00",
+      "date": "2026-12-06",
+      "query": "복합개발 지구단위계획"
+    },
+    {
+      "id": "fb4621ef1be8",
+      "title": "평창 진부 도시재생, ‘시설 조성’ 넘어 주민 운영체계 만든다",
+      "source": "쿠키뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBMbmM2QU5OV3MtZ3JHYWlOU3E1M2hGM0cyejRBOXVYbkszTXh5TnFZZm1fc2c5TmIxakRQdmhhb1VsdHo5ODN0Q000QktDTm1ZYWJvTEFBYjR0MVV0TVR5ZmhIbw?oc=5",
+      "published": "2026-12-06T09:54:58+09:00",
+      "date": "2026-12-06",
+      "query": "도시재생 활성화계획"
+    },
+    {
+      "id": "5976ecb1edd5",
+      "title": "호남 반도체산단 전력망 구축 본격화…설계·공사 입찰 잇따라",
+      "source": "연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1pX2l3Sm5HRVBwX0hoMkFjNlZlWFFOTEtRbTFiV25QeFkwajZaUzRyVThMek0zQk04R3pCbE5lRlhXS2NkcDdFVnQ2LVFTLWlsTGRiUC1aOGlTVm1KR29pRdIBYEFVX3lxTE1pX2l3Sm5HRVBwX0hoMkFjNlZlWFFOTEtRbTFiV25QeFkwajZaUzRyVThMek0zQk04R3pCbE5lRlhXS2NkcDdFVnQ2LVFTLWlsTGRiUC1aOGlTVm1KR29pRQ?oc=5",
+      "published": "2026-12-06T08:41:00+09:00",
+      "date": "2026-12-06",
       "query": "반도체 국가산단"
+    },
+    {
+      "id": "768618c5c0cd",
+      "title": "[시리즈 202] 용인 이동·남사 반도체 국가산단, 공사는 시작됐는데 교통대책은 아직 협의 중",
+      "source": "경기남부저널",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByLXFzSDZMb0pNQ2hsR09oRDlZcW1YOV9IUmVUTGlTRWc1dGViMVZtcnpscnl4X3RjR0tiZU9BRjhRc2FRN3ZUWmFDVi16ZzZpNmF4Vm9ycEJqQ3laU3NDTzl6Q0JXS03SAWtBVV95cUxPS3J5SUlpVXhUeUM1NkFWbVk2dWJMOXZkeFg4Q0Fac1ZNbVlPTndna0V5ZTJFRUlIM3A0SHBHT29fMVRvYmtZVjNlc09YZkVqb1h2LVR0VTVpSnVzX1RjQXJlVHVUdmVYNVlTcw?oc=5",
+      "published": "2026-12-05T21:16:02+09:00",
+      "date": "2026-12-05",
+      "query": "반도체 국가산단"
+    },
+    {
+      "id": "0c5d5ad957a6",
+      "title": "4.19사거리 일대, 서울 동북권 중심지로…도시재생활성화계획 심의 통과",
+      "source": "환경과조경",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBhTnlILVBxWFZhZThDQ1V1VEd2aGEySjV1U3RNTmM3bFpzUGpNX1Q3U3R5enFpRk5JNWRTU1Vvc0hzLXVGajJ4YUUzXzdzM3E0c2NtTHNFT2Izd2xoa2p3RDlta1VfNFZQOGtoWWVrYVh5UQ?oc=5",
+      "published": "2026-12-04T04:29:29+09:00",
+      "date": "2026-12-04",
+      "query": "도시재생 활성화계획"
     },
     {
       "id": "a03ce2305b46",
@@ -34,6 +61,15 @@
       "source": "연합뉴스TV",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBXemJrQVJpTzlPMzRtdUtSRXAxa21CX1ZUWURiZjZEU0F0TDd2X0ktNXBQYnNDeWI4TEtmZU5LVDhEVEc0TzdrYUZhRmlPR2tHc3RtdHA0R3NLazMyZ2Z3UVk5a2FYaGM?oc=5",
       "published": "2026-12-02T21:15:00+09:00",
+      "date": "2026-12-02",
+      "query": "반도체 국가산단"
+    },
+    {
+      "id": "577387ce3cfb",
+      "title": "용인시, 국가산단 조성 공사 철도망 구축으로 시민 불편 최소화",
+      "source": "기호일보",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5HenhpQ2kxMzRIWHUta3Bobl9zYXVXY20yTjdRb2RNVWJHMXlEUGFhMzY1QXVtaVRqWXBGVFVCSGl5MU5yeHlHUGJaMm1OdndDRG1TNUNwWUNkNGE4OERrSDdzcUNYX1lUamVYR1ZhNA?oc=5",
+      "published": "2026-12-02T17:00:00+09:00",
       "date": "2026-12-02",
       "query": "반도체 국가산단"
     },
@@ -56,15 +92,6 @@
       "query": "신도시 착공"
     },
     {
-      "id": "577387ce3cfb",
-      "title": "용인시, 국가산단 조성 공사 철도망 구축으로 시민 불편 최소화",
-      "source": "기호일보",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5HenhpQ2kxMzRIWHUta3Bobl9zYXVXY20yTjdRb2RNVWJHMXlEUGFhMzY1QXVtaVRqWXBGVFVCSGl5MU5yeHlHUGJaMm1OdndDRG1TNUNwWUNkNGE4OERrSDdzcUNYX1lUamVYR1ZhNA?oc=5",
-      "published": "2026-12-01T11:06:52+09:00",
-      "date": "2026-12-01",
-      "query": "반도체 국가산단"
-    },
-    {
       "id": "87710cd934b3",
       "title": "광천터미널 복합화사업 공공기여 1497억 확정…12월 지구단위계획 고시",
       "source": "광주in",
@@ -74,22 +101,13 @@
       "query": "복합개발 지구단위계획"
     },
     {
-      "id": "77f6f79e9e90",
-      "title": "광천터미널 복합개발 본격화…광주신세계 1497억 원 공공기여",
-      "source": "일등방송",
-      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBvWEd6akE0ZFdtdlpUaF9MT1NYSjlpb0ltWWJ4ZTVZaGFBTEhTYlZqblJ4eFdVUkNnR0NQTzR2MkMzUDRmSVE?oc=5",
-      "published": "2026-12-01T07:43:00+09:00",
-      "date": "2026-12-01",
-      "query": "복합개발 지구단위계획"
-    },
-    {
-      "id": "ad3cb206fd71",
-      "title": "전남광주통합특별시, 광천터미널 복합개발 속도…1497억원 공공기여 확정",
-      "source": "매일일보",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5FalJpNHVHRFl6Zy1uRFdad2d2aTdGQ0lXQ2tzYThudm1VOHNPTUtUS2dQUDN5SHNjVjBST3I4cG1OTm1aMTZWN3psZ2ozckVFN3RwVEtrQ0c0RGFfUWd3T044STk?oc=5",
-      "published": "2026-11-30T21:37:43+09:00",
+      "id": "b06da95c81b3",
+      "title": "인천시 도시재생지원센터, 2026년 원도심 상권 활성화 사업 성공적 마무리",
+      "source": "경기도민일보 미디어",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5TaGNWUzZfQk53ZDBUYnZ6Rk0tcXhnaFlhOW1WLVlqUmRKeS1JTXNwQUdreEdsZGJTVEE4dVQ0a1VSLTNNTjdqOGJpOURTdW9OSkZ3M0JjcVFQYXhhVXgwUWdud0lMWmNPT0E?oc=5",
+      "published": "2026-11-30T22:06:48+09:00",
       "date": "2026-11-30",
-      "query": "복합개발 지구단위계획"
+      "query": "도시재생 활성화계획"
     },
     {
       "id": "a58f94d6e28e",
