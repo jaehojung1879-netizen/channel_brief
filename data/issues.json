@@ -1,106 +1,133 @@
 {
-  "updated_at": "2026-12-06T11:42:21.352135+09:00",
+  "updated_at": "2026-12-07T11:51:38.821569+09:00",
   "social_finance": [
     {
-      "id": "7777775d5068",
-      "title": "NH농협금융, 포용금융으로 소상공인과 동행…2.3조 규모 보증부 대출 공급",
-      "source": "뉴스1",
-      "summary": "NH농협금융, 포용금융으로 소상공인과 동행…2.3조 규모 보증부 대출 공급&nbsp;&nbsp;뉴스1",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBtdFlWSDQyOFM5RnhDTmVXUl9pdHBwMkQ4eVZDN05McTlwVEZRa2JISWV6T01ZU2JhTHByOFNYZEZPT2FFTmRCM19uQ3FVc1l2V284R01odkY2SnQ5RFVYUXJR?oc=5",
-      "published": "2026-12-06T11:01:48+09:00",
-      "query": "포용금융"
+      "id": "dea3c2af7162",
+      "title": "신한은행, 한빛청소년재단과 위기청년·이주배경 청소년 지원 맞손",
+      "source": "레디앙",
+      "summary": "신한은행, 한빛청소년재단과 위기청년·이주배경 청소년 지원 맞손&nbsp;&nbsp;레디앙",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBJeHc4T0U3c1FQbzFUZ29jblNqcE53RjJlTG1KeU1YcDljVjQyVW1WN1piQ1luNmVQVUJMRllFOHdOY2VORHB0QkRmVFNobW5rQ1A0QjYzQ3ptVnFyNDN4dDhpemhDeU1M?oc=5",
+      "published": "2026-12-07T11:29:07+09:00",
+      "query": "은행 사회공헌"
     },
     {
-      "id": "a41e5427c59b",
-      "title": "전남광주 개발이익 시민환원 제도화…지역 재투자 유도",
-      "source": "매일경제 마켓",
-      "summary": "전남광주 개발이익 시민환원 제도화…지역 재투자 유도&nbsp;&nbsp;매일경제 마켓",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5YaldzSTFJYUpqLUhkV0NGbHA4QnFFRF93ME1lUjF0WTUtWUFnYlI0N254N2lxUDMtZVhiWV9zb0kwM3BFVlRZaC1YZGJhX0JjaHc?oc=5",
-      "published": "2026-12-06T10:14:48+09:00",
-      "query": "지역재투자"
+      "id": "c07b56aff509",
+      "title": "신한은행, 위기청년·이주배경 청소년 자립 지원에 2억원 후원",
+      "source": "매일일보",
+      "summary": "신한은행, 위기청년·이주배경 청소년 자립 지원에 2억원 후원&nbsp;&nbsp;매일일보",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Tb05vc1JZM0V1X2lqeWN4RjF0cGxNNEwwZE1ZUjFzaFVuVm51Tmg1MmF2U1lvNUhfZFFJY0hVQl9oY3BtbnA4QlVRLTRxQ3d0RW52elliQ0x6elV3LU5nQVNFcW4?oc=5",
+      "published": "2026-12-07T10:41:59+09:00",
+      "query": "은행 사회공헌"
     },
     {
-      "id": "652848b282c5",
-      "title": "NH농협금융, 소상공인 포용금융 지원 확대",
-      "source": "한스경제",
-      "summary": "NH농협금융, 소상공인 포용금융 지원 확대&nbsp;&nbsp;한스경제",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9MdzY0TVd4M25GdWhXSG5STmxRVDZkeTdNb05Ic1RZYk5qT2NVQ0hhVjBFX1kxdXRsb0F4S3B5VWU3MzFkYjJQS2pkb0RPNkVDaDBtWGRZU2dILUtFWEN5RDBJREEtUmJHUGJV0gFvQVVfeXFMTWpyc2FkRkhEZDF4SWNVbE9xRGFYUXNONE9MUW5mdTc3cXFyLXNfUnZrVW1QanNYbGV6c01hNGQ1cDF3MFp6YVlCSGhaVEZ3ZzBPQXl2SDRZWUlCZmlfUnZuUXNqNDZzX0g4ZU9mYnVZ?oc=5",
-      "published": "2026-12-06T09:58:10+09:00",
-      "query": "소상공인 금융지원"
-    },
-    {
-      "id": "7190c324f08c",
-      "title": "NH농협금융, 포용금융으로 소상공인과 동행…자금부터 안전망·재기지원까지 계열사가 함께 나선다",
-      "source": "데일리e뉴스",
-      "summary": "NH농협금융, 포용금융으로 소상공인과 동행…자금부터 안전망·재기지원까지 계열사가 함께 나선다&nbsp;&nbsp;데일리e뉴스",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBmVUM2SHBOVkQyX1RDZjdsVzJvckxheUJzSzM5aFhvNTRvck5GZnpOUTZnajlxNUI0MUV6YWQxYlB4V3J1V3RMdm9ZdG83WVlpY0E5Ty1vLUsyMm9WYjl4al9feUVDc05rdWtuaFhsSQ?oc=5",
-      "published": "2026-12-06T09:55:00+09:00",
-      "query": "소상공인 금융지원"
-    },
-    {
-      "id": "5a954d7f68a9",
-      "title": "NH농협금융, 소상공인에 2조3천725억원 보증부 대출 공급",
-      "source": "연합뉴스",
-      "summary": "NH농협금융, 소상공인에 2조3천725억원 보증부 대출 공급&nbsp;&nbsp;연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtcHFBUWdQd0tIWXY4ZlRCSWtvVDdiVno5bHI4WjQtSkJMTExwSGJUcmtBZ2otR19xajRXZkZWbU5TWXhOa1RITFYyRE5JejFEQ1lzZzlNNkk0eDDSAWBBVV95cUxOQ1lIRUVGbjZ2LTY4TXNtdTVnV3ZPTExQcDkzWGxxQldvYVktMWEzaTdzUTBYNTUxbWpnVWQyX3Q1QVd1SnRpdmQ0bXZnSUZiZGszdmhXYURybVd0dHFVV2s?oc=5",
-      "published": "2026-12-06T09:28:42+09:00",
-      "query": "소상공인 금융지원"
-    },
-    {
-      "id": "e71a68469dbb",
-      "title": "NH농협금융, 소상공인 보증부 대출 2조3725억원 공급…전주기 포용금융 가동",
-      "source": "전자신문",
-      "summary": "NH농협금융, 소상공인 보증부 대출 2조3725억원 공급…전주기 포용금융 가동&nbsp;&nbsp;전자신문",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBUdDEzcUlCRE02Y2hENnd4dTZxeXRQM2ljUWE4bnBSSkVzdkZIOUVEaUVEeEhIVy1QMkp3QUZYeUMxQkNGTnNJOVlud29sUQ?oc=5",
-      "published": "2026-12-06T08:38:31+09:00",
-      "query": "포용금융"
-    },
-    {
-      "id": "25818bf43116",
-      "title": "중기중앙회, 중소 제조기업 AX 전환 지원기업 모집",
-      "source": "경북신문",
-      "summary": "중기중앙회, 중소 제조기업 AX 전환 지원기업 모집&nbsp;&nbsp;경북신문",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBrUERQd0xYQVFTcGptYTZ4NDdScDBlT0dDOThWcHkzMVVfeElyVlRFVDcxNi1ORXFGVWVFeUZjOVRMZEw2RzJ1UjZfZlB5UURlSGkwVlA0TmI?oc=5",
-      "published": "2026-12-05T22:41:45+09:00",
+      "id": "e79e904f903c",
+      "title": "[수도권대기환경청] 수도권 대기질 개선 환경협력체계 ‘대·중소기업 상생협약’ 체결",
+      "source": "워터저널",
+      "summary": "[수도권대기환경청] 수도권 대기질 개선 환경협력체계 ‘대·중소기업 상생협약’ 체결&nbsp;&nbsp;워터저널",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1uRjJQMXhLSmRLWUl2YXBCQm5lZEZwN0pzYmtKZk5zUnhkejl6QU4zWGk4MFZ5TWdEWEVUZzBmU0I3UFlFV09BcVlBUTJtdS10LXhlbzZjeEJ3bGRCTm5qRzFRVnRlVWxmVl9FRUcxSlpLV1RycXfSAXZBVV95cUxNbkYyUDF4S0pkS1lJdmFwQkJuZWRGcDdKc2JrSmZOc1J4ZHo5ekFOM1hpODBWeU1nRFhFVGcwZlNCN1BZRVdPQXFZQVEybXUtdC14ZW82Y3hCd2xkQk5uakcxUVZ0ZVVsZlZfRUVHMUpaS1dUcnF3?oc=5",
+      "published": "2026-12-07T09:52:00+09:00",
       "query": "중소기업 상생"
     },
     {
-      "id": "8c0193fe7a79",
-      "title": "제주은행, 2026년 지역사회공헌 인정제 특별상 수상, 상금 전액 기부",
-      "source": "뉴스N제주",
-      "summary": "제주은행, 2026년 지역사회공헌 인정제 특별상 수상, 상금 전액 기부&nbsp;&nbsp;뉴스N제주",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45MTh5d2NrNDF0Q0VZUDdyZjIwWHoyUU5FWkRKTC1KSU0zdzJoa2g2SVB5TXZpOEtZODlsZElsRXVBV3dlT0FKZ0kyY1h6dWtaOGdXS2ljYTlTNEFDWktRM1RwTE5sZTNPcmlteg?oc=5",
-      "published": "2026-12-05T18:36:00+09:00",
-      "query": "은행 사회공헌"
+      "id": "484ad750c3eb",
+      "title": "중진공, 경남 주력산업 공급망 경쟁력 강화···대·중소기업 상생협력 확대",
+      "source": "경남탑뉴스",
+      "summary": "중진공, 경남 주력산업 공급망 경쟁력 강화···대·중소기업 상생협력 확대&nbsp;&nbsp;경남탑뉴스",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE54SElkVWJqYktwWFpCVzVxQUtOVjU5WVZsNzJDVm1OaE5CTG1OTmU5clpyai1HNHVhX3ZQSVgyYVg4clJ4bDI3anZ0QUMwMmE4MDMzSGJDWkYtNjZKSlBaaXQyc0pfb3R6Qmg2MC1R0gFuQVVfeXFMTnhISWRVYmpiS3BYWkJXNXFBS05WNTlZVmw3MkNWbU5oTkJMbU5OZTlyWnJqLUc0dWFfdlBJWDJhWDhyUnhsMjdqdnRBQzAyYTgwMzNIYkNaRi02NkpKUFppdDJzSl9vdHpCaDYwLVE?oc=5",
+      "published": "2026-12-07T09:51:27+09:00",
+      "query": "중소기업 상생"
+    },
+    {
+      "id": "d114f4d3317b",
+      "title": "금융위 2027년 예산 9.6조원 확정…서민금융·청년 자산형성 지원 확대",
+      "source": "https://www.thedailyeconomy.kr/",
+      "summary": "금융위 2027년 예산 9.6조원 확정…서민금융·청년 자산형성 지원 확대&nbsp;&nbsp;https://www.thedailyeconomy.kr/",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1jMFJ4M1R1R0praW1PMUdlRlA3Ui1aM0xHaEttaXhZazl1QmRGdVM4QTE3OUNIWXZERUtmcFowVUYtNm82YS1sYnl0Y1NScGoxZmdkREtMQ1hWaGpkUXNERnFhTU90cl8yYjZvb3NiQ1o?oc=5",
+      "published": "2026-12-07T09:47:40+09:00",
+      "query": "서민금융"
+    },
+    {
+      "id": "00a50b1f794f",
+      "title": "김중현 메리츠화재 대표이사,서민금융진흥원‘사람 살리는 금융’캠페인 동참",
+      "source": "보험저널",
+      "summary": "김중현 메리츠화재 대표이사,서민금융진흥원‘사람 살리는 금융’캠페인 동참&nbsp;&nbsp;보험저널",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5FS1A1bFRiajZmNGFCZkxTaEJRQnNHRDA4UUx6Rjl2SWxybGFVRzg2MjByanZNZ0prWUphekNMTTFPTmJ1OXh5SEZUNTkzbFBVRVJXdm1SWWZJZlc2VVZ3QmNLQ2pJR0RjVzR2TUN3Zw?oc=5",
+      "published": "2026-12-07T09:37:40+09:00",
+      "query": "서민금융"
+    },
+    {
+      "id": "c72cc118fa50",
+      "title": "김중현 메리츠화재 대표, 서민금융진흥원 ‘사람 살리는 금융’ 캠페인 동참",
+      "source": "더트래커",
+      "summary": "김중현 메리츠화재 대표, 서민금융진흥원 ‘사람 살리는 금융’ 캠페인 동참&nbsp;&nbsp;더트래커",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBHT18yaXhlWGhKN0dPbExIX0E3X1VGZ25hNTdBbXE5Uy1hQ0VmM3VEV0kweVU2MldDZ3lmNFFOVDNNam5vZ2Nud2xZUmRhQTFqZEEwUDdFOWk?oc=5",
+      "published": "2026-12-07T09:21:25+09:00",
+      "query": "서민금융"
+    },
+    {
+      "id": "3d842b915f77",
+      "title": "[부산포용금융] 지역기업 미래 전환에 금융 지원…성장 동반자",
+      "source": "연합뉴스",
+      "summary": "[부산포용금융] 지역기업 미래 전환에 금융 지원…성장 동반자&nbsp;&nbsp;연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuckpmdWQtbjJ3anBidFhzSlgyRy1YU2hWNG15dXJvRl95bGIzdTdwWTJ0ZUVaSWc2SVV0Mll5cHpLX2VKeEQ1RTNSQXJuOXEtSThubm5VbWVZd0nSAWBBVV95cUxQZ2YzUDl1TTQwUlRwaU8tMGx6QlhkNWJwbFQzbnVJcWpZMHVmTHBJYW5DMEtXOExDYnpmQ2JaR0h6d29sN05DOEhVQlJJbDJZRVEwVzdJZVF3WnVqNHM1Tno?oc=5",
+      "published": "2026-12-07T09:00:02+09:00",
+      "query": "포용금융"
     }
   ],
   "tech": [
     {
-      "id": "e8b8b051cdef",
-      "title": "신한금융, ‘부장 AI 에이전트’로 현장 노하우 자산화…내년 계열사로 확대",
-      "source": "지디넷코리아",
-      "summary": "신한금융, ‘부장 AI 에이전트’로 현장 노하우 자산화…내년 계열사로 확대&nbsp;&nbsp;지디넷코리아",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBIY2pLMkVyeWZ3OVNuMlpPSFNlMXVvNWVHTGRhSGtyNDZCcExIQndsd1Q4dE1nanZiZmhPSlN1OWl2cVZ4TUdTcTc4MlVOcHpwcnlpdFdB?oc=5",
-      "published": "2026-12-06T09:14:08+09:00",
-      "query": "은행 AI"
+      "id": "40ff3b130a0a",
+      "title": "해외 스테이블코인 국내 지점 발행 추진… 원화 정산망·역차별 논란 부상",
+      "source": "블록체인투데이",
+      "summary": "해외 스테이블코인 국내 지점 발행 추진… 원화 정산망·역차별 논란 부상&nbsp;&nbsp;블록체인투데이",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5rcDFVd2pEWFpGUDdWWHpmN2NmYXByUlp5cjFSaDVfSUlkSTRBTmN2MmpzLWxIb1dsVURzcjZxRG9vOUVkeHk0WjVzUnZONDd5MUZSWThmLXlFWlBiZG5ManNpdGR0WWFtUkJFemdlNlI?oc=5",
+      "published": "2026-12-07T08:59:38+09:00",
+      "query": "스테이블코인 은행"
     },
     {
-      "id": "40f70f56d53c",
-      "title": "AI에 은행 계좌 맡기는 시대…금융사고 발생하면 책임은 누구에게",
-      "source": "제민일보",
-      "summary": "AI에 은행 계좌 맡기는 시대…금융사고 발생하면 책임은 누구에게&nbsp;&nbsp;제민일보",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBVOW5GYml3YWhqcy1qOGZXOVBzTFdxWWliSnFqbmZwZ3VGMEJ1M185RVhmdi1PcG5HdnktbV9sVUZZbGtTMW1jWnAwd3A5emN6VnpKbVdHNnZrMm9yR1VsNngtUnFXZw?oc=5",
-      "published": "2026-12-05T23:24:30+09:00",
-      "query": "은행 AI"
+      "id": "7c3313533a79",
+      "title": "카카오뱅크, 대출 성장 회복·스테이블코인 수혜 기대-하나證",
+      "source": "PRESS9",
+      "summary": "카카오뱅크, 대출 성장 회복·스테이블코인 수혜 기대-하나證&nbsp;&nbsp;PRESS9",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE14YTlHeHVxSW9hVTRqZ1BjdjlJMWtWVXVOSXNlUjR3bHB3Y2ZqdURVVmZaRVE2TDQzUFQzeFhrYnFoTG5sd2J1MURwRDY0MkJwSGdIWDU1TFdGRDdvYXV5V20tdVM?oc=5",
+      "published": "2026-12-07T08:26:03+09:00",
+      "query": "스테이블코인 은행"
     },
     {
-      "id": "d06dbd182405",
-      "title": "신한은행, 생성형 AI로 어려운 투자용어 풀어준다…상담부터 가입 후 음성 안내까지",
-      "source": "이코노미사이언스",
-      "summary": "신한은행, 생성형 AI로 어려운 투자용어 풀어준다…상담부터 가입 후 음성 안내까지&nbsp;&nbsp;이코노미사이언스",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5qUzRORm5aZmJ4eVlPeDVLcU5maWxvbnY0WmY4dUtmTERRWGFCYVNYcnRKWGJGZFd5ZUFtYkQzQTMtWi0zRGhXbXB2eUJBSi1FRWlXZkVyY0dFaHZJN0dvN3RHTUZXU2JORHN2bVBlcw?oc=5",
-      "published": "2026-12-05T17:08:13+09:00",
+      "id": "5d28784be135",
+      "title": "카드뉴스 - 홍보자료 - 알림마당",
+      "source": "금융위원회",
+      "summary": "카드뉴스 - 홍보자료 - 알림마당&nbsp;&nbsp;금융위원회",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeEh4Z1U4NHA1WThaLXhqZ1dnUnBBWFpsWWNIc2J6MFJ3bE9MMlpUMTdfRWt5ZGZ3M3VEN0VpZmVMZDVyVnVBZ2FEUlNaY09TaWUzNVpNTzg0bV9Td2UyU0ZDMDBoX2dlN0w2bFlvQU5WbW02QXZleW9TLS1PMzBPcjM5cGhYSTZnb2Mw?oc=5",
+      "published": "2026-12-07T05:15:49+09:00",
+      "query": "오픈뱅킹"
+    },
+    {
+      "id": "9b726bac74fa",
+      "title": "금융권 AI 투자 전략 변화… 자체구축 늘리고 외부 위탁 축소",
+      "source": "한국보험신문",
+      "summary": "금융권 AI 투자 전략 변화… 자체구축 늘리고 외부 위탁 축소&nbsp;&nbsp;한국보험신문",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03cldLU3VSWmk0VlhnTUVtRzFjZGU5U3gxazExaWp4Y3Z3WTQtNjEyMEhiN2VVU0c0dDUzTEI3eUE0UktrUDEwQkNYU2xHWTJNa21Jbjc5X2dPSzVybExQSkdlczRNcDlZZWVR0gFvQVVfeXFMTmwxTHJQUmhqRDNLYmM2dF90MHB1b2hSVHpIWF9sZGNsMjNQejUtYkljd2M1Q3JkX1FLS0tIYmI0ak15TVVQV25rbkNPT2VmYzYyS2VESzRIM2JGaVRuZ3IyRHFTekZxNlRjRVJQNUpn?oc=5",
+      "published": "2026-12-07T00:00:00+09:00",
+      "query": "은행 클라우드"
+    },
+    {
+      "id": "f3db6c27a847",
+      "title": "신한은행, 생성형 AI 활용 ‘안심투자메이트’ 도입…완전판매 지원",
+      "source": "여론과뉴스",
+      "summary": "신한은행, 생성형 AI 활용 ‘안심투자메이트’ 도입…완전판매 지원&nbsp;&nbsp;여론과뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9oTGJFN0N2Yk43ZTVaSWFvRFJqV24wLWl1ZDRNa1RpU3Zrcmx3SXc4aXZrdlBrclVKRW9VUS1DNnZRMWM4b091U3lkT1BpRlhwMHk0TWdRbFhWRFl2cEdxYlZ5bzMwZjQ2?oc=5",
+      "published": "2026-12-06T16:46:55+09:00",
       "query": "은행 생성형 AI"
+    },
+    {
+      "id": "0e0e1734688e",
+      "title": "“예금토큰·달러코인, 통합관리 서비스”",
+      "source": "서울경제",
+      "summary": "“예금토큰·달러코인, 통합관리 서비스”&nbsp;&nbsp;서울경제",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BMUZjVnY5a1VPTzI0eXAtZkY4dl9aVkNpVjNNUkZpUjMyZWZYLTc5dWJoUlVnMlF4TXdrUFR2aUtUaFpRLUxFUExPbVdYZjA0VXfSAVNBVV95cUxPdDVzOXp1LWRYZlFuVzBkbXliUmNMWlZYRjV1TUd0X3paX3o3U3I5Wl9lNG9TN3NyYy1odEU4MUE4OXRXUi1UNVJ4aERUbVVKTkttVQ?oc=5",
+      "published": "2026-12-06T14:43:37+09:00",
+      "query": "예금토큰"
     },
     {
       "id": "f7838abec0b9",
@@ -112,15 +139,6 @@
       "query": "마이데이터 은행"
     },
     {
-      "id": "885fbbc53663",
-      "title": "카드뉴스 - 홍보자료 - 알림마당",
-      "source": "금융위원회",
-      "summary": "카드뉴스 - 홍보자료 - 알림마당&nbsp;&nbsp;금융위원회",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcE15cDNTa18yMlgzQndmeHBaNDhPa1I4SDRYWE5tQ1RFVllsdXJuUmdVQ0daZDdHWkdoU0Mwa2ZSMi16MUpGQ1ZZSjkzUzIzTFA4N3daUmZudEpEbFd5dFdXRW50aXNEcjQxYS1SQThqTXNmekFLVHNlb1BRa0JUMEJZOThYQ3hPampB?oc=5",
-      "published": "2026-12-05T08:09:29+09:00",
-      "query": "오픈뱅킹"
-    },
-    {
       "id": "3a294b3d1739",
       "title": "은행업에 '적합한' 클라우드 전략은 무엇일까요?",
       "source": "IBM",
@@ -128,24 +146,6 @@
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWi1TajVUdUxWMXBSN3lPZUtYSVZfanBvWmw2enU0amh0QW50eHVhRlQ2X1ZXUFR4b0dubW9zZW9UWWZIRjlYUlNPQkF0aU15SVhXWTN3dzZrUFFlTXM0Yk5oRDJkMEs3U19vNDk0Z1IyTWFVT0JQOXNlZVZOTHZsM3ZhcmZzTE94RmRVdQ?oc=5",
       "published": "2026-12-05T06:00:31+09:00",
       "query": "은행 클라우드"
-    },
-    {
-      "id": "63af6d192d5a",
-      "title": "신한은행, 생성형 AI 기반 투자상품 상담 지원 시스템 'AI 안심투자메이트' 도입",
-      "source": "뉴스핌",
-      "summary": "신한은행, 생성형 AI 기반 투자상품 상담 지원 시스템 'AI 안심투자메이트' 도입&nbsp;&nbsp;뉴스핌",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5oeDBQUkRESDdOQ2NlM2ZjMGhUOTdkRmZwQkNtUTk5SjlfNFBIZ3J3VEd3aE1fOWZQZjdLQzlkYlNQam13bi1mZDVOQ3pPRVhZeFdjZGx0a0xYZHVX?oc=5",
-      "published": "2026-12-04T17:34:00+09:00",
-      "query": "은행 생성형 AI"
-    },
-    {
-      "id": "bd79a85900a0",
-      "title": "신한은행, 생성형 AI 활용 투자상품 완전판매 지원 강화",
-      "source": "팝콘뉴스",
-      "summary": "신한은행, 생성형 AI 활용 투자상품 완전판매 지원 강화&nbsp;&nbsp;팝콘뉴스",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE96Y19OMFd3b3dwU3ExbzFxUHZ0VFoxODNldldCMy1qWmxLMDZyd3pNeGlSQjlUREF4NjRwNVh6Wk9TS05Ma0NsREViWnpBa3ZmdkpsUFVIUnZEaXdrMmxZSDV6b0N0dU5qa2xpakF30gFyQVVfeXFMT0VDMEhOeWVzTmFrUWJwTjBRdzBDUV9SOWZ2NUFUMldHTFpUX1E0UGd2SEYzRlR3cUE3bmxsN1MzSU1tbUZLbXZkcHlYMzA5dTd0a0tJUHIwQk9GRGNYdEtsN2JuRnZsRzVMOXZSR0tfQzJn?oc=5",
-      "published": "2026-12-04T16:11:53+09:00",
-      "query": "은행 생성형 AI"
     }
   ]
 }
