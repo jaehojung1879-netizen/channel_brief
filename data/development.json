@@ -1,14 +1,113 @@
 {
-  "updated_at": "2026-12-10T18:56:45.346612+09:00",
+  "updated_at": "2026-12-11T20:07:24.370299+09:00",
   "items": [
     {
-      "id": "6a15d2727bae",
-      "title": "창원시의회, 제157회 정례회 제3차 본회의 배명갑 의원 건의안 채택",
-      "source": "시사일보",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBYY045QllDX21QUU9ubko3MHZtQnd1MVJYb0FhbXdIdUxuLXFEVjdFTVNyV0VtdVRPcjFibGpUaW9GQjhrYUFvclZER2Y?oc=5",
-      "published": "2026-12-10T16:20:00+09:00",
-      "date": "2026-12-10",
+      "id": "a9c13c9a247b",
+      "title": "용인 반도체 두고 외부에서 나오는 재검토 요구",
+      "source": "용인시민신문",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE01ZGtyZG1BRnRkb0loNDZCNDkyYUFnS003ckhxbDV6eVBvRzB6aGNOOFVicjFwdEJlZmhkOEswVzlSYUhLZkFjWElCeFlkQnRDdVhyMXNjdDdkNFRyNGphdkRlYzVFd0xQY1V5Ug?oc=5",
+      "published": "2026-12-11T19:50:10+09:00",
+      "date": "2026-12-11",
+      "query": "반도체 국가산단"
+    },
+    {
+      "id": "f22123acf4a4",
+      "title": "영양군, 노후주거지 정비 지원사업 공청회 개최…2027년 국토부 공모 도전",
+      "source": "한국사회복지저널",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBzNmdLUXkyTXQzbVd6YWg4RVE1M0FSbEZjOTR3bENqbDJNUDNTWXVqOEIzM0t5dHFjNFVHekZfYTFXMkdvcENHY3dXMlU2M08xSzRoT0ZMbXlTWnpHNjEyWF9EMnJ3THRndTFv?oc=5",
+      "published": "2026-12-11T18:48:16+09:00",
+      "date": "2026-12-11",
       "query": "도시재생 활성화계획"
+    },
+    {
+      "id": "8a1011d7f9f8",
+      "title": "내년 말 입주하는 경기도 3기 신도시… 교통대책 93% 착공 못했다",
+      "source": "조선일보",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQ2NTM0pJOVZsVndmemg3ZXhDcmt3MndfbFlxNlY2OG5BZ0h6eHlMVEh2SFJaRFBwdkFxc3A2Z3Q2S1dlRS1rOXctdVNKSzF4cWY1M055UkMzbEI3VFhvOUg0aXJjdDl1alptNEE2UUxhandVUGJZMkZycUdQQmxKeFJEcVpkQQ?oc=5",
+      "published": "2026-12-11T18:26:00+09:00",
+      "date": "2026-12-11",
+      "query": "신도시 착공"
+    },
+    {
+      "id": "9d1f62a66da9",
+      "title": "영양군, 노후주거지에 새 활력 불어넣는다…2027년 국토부 공모 도전",
+      "source": "씨원뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05RDBPSm43R0xoMWNfb2RaalFOeEw5U1oyNFBadHMtXzYtRDdVWC00M1lCZGNHSWZ5bzVSdklXaGp5MjJ0a19wYzVqQ0Q0bE5kMmhEa0VueE9MdDh6cXpsREs0R1VTZ0k?oc=5",
+      "published": "2026-12-11T18:21:47+09:00",
+      "date": "2026-12-11",
+      "query": "도시재생 활성화계획"
+    },
+    {
+      "id": "0ffede02113d",
+      "title": "입주 다가오는 3기 신도시…교통대책 93% 착공도 못해",
+      "source": "인천일보",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5MRlJFMDRBekZPZ0tLa3I4MEZZX29OYjZxZlBkWTZZVG1tdWlDeVkxN21sU00tWFYxaDQtLUo5N1JnQkZucjV5c0x0U0R6LTQ1UFhWQk05TjVvcFIwRHl1X1YzZDJaSFpLVzVVTnk2alU?oc=5",
+      "published": "2026-12-11T17:36:00+09:00",
+      "date": "2026-12-11",
+      "query": "신도시 착공"
+    },
+    {
+      "id": "f030fe92da26",
+      "title": "관악구, 신대방역 일대 복합 역세권으로 재편, ‘지역활력거점’ 도약",
+      "source": "관악신문",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBkcHdqYXNja2RYUWVaM2tRbkpFT25NV3A0V0F1VEdPYUJSazJwanU5SmNNbzM2MXZ3NVJpZEhHWEdRd2NqX19oYlgxR1NLcjFGajVaeEZJbkdteGxTQkRFVHZWQTlPazlSRUE?oc=5",
+      "published": "2026-12-11T15:54:58+09:00",
+      "date": "2026-12-11",
+      "query": "복합개발 지구단위계획"
+    },
+    {
+      "id": "98f42af6d0b9",
+      "title": "영양군, ‘노후주거지정비 지원사업’ 주민공청회 개최",
+      "source": "뉴스파이어",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBhRzAxa2RmSnBvMHVwR3pVVWtHNHFDb25obEd3ODNnVlJkRG1IRUNOdnc1b3JzY1hKSUx5RVh2UzN4R2pCVWZsaGhralRLUjE1SWpHelBGQlp6cTJHN0JWLWllS0duWjdIeWRJc1FIVQ?oc=5",
+      "published": "2026-12-11T15:52:52+09:00",
+      "date": "2026-12-11",
+      "query": "도시재생 활성화계획"
+    },
+    {
+      "id": "2bffbb151aac",
+      "title": "빈집 손보고 막힌 길 뚫는다…영양군, 노후주거지 재생사업 본격 추진",
+      "source": "http://www.reporternside.com/",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE95eTh4NklCTGs2RTZuSklxN2pFZWdpbkZLY21uV2kwZ1JPS01VZUdBcGMyTEFNQ1NTbXl5cVkyYlBkbTlkUEdldHNJRUxrSGZXaHEzWkRYM3lzdW41bVRFV2M3ZWZDT1p0NVR5QUtsQmYtUQ?oc=5",
+      "published": "2026-12-11T15:51:41+09:00",
+      "date": "2026-12-11",
+      "query": "도시재생 활성화계획"
+    },
+    {
+      "id": "9464c647465a",
+      "title": "경기도 3기 신도시 입주 임박…교통대책 93% 미착공",
+      "source": "서울경제TV",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBSNWZaM2tsamlPZTd4NWd4aGMxenh0Xy1Uakptc00yeldaNDVpMzRnSDdya3UteFVoR1ZUZ0JhZm9lMGZSUVlzVS1lVGFRdE8zY0N5ZmN4STM0WjVlX2FtaXI2RlY?oc=5",
+      "published": "2026-12-11T13:55:34+09:00",
+      "date": "2026-12-11",
+      "query": "신도시 착공"
+    },
+    {
+      "id": "3b7407a7e486",
+      "title": "경기도 3기 신도시 입주 코앞… 교통대책 93% 착공도 못했다",
+      "source": "중부일보",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBqTzBuUW1Uelk1ZTFGb2dPaDdLR0ktRG5adGFDMnFtbGpIN0FGQ0tmdHZoWDJyN1lQNWpVUmxpT1M4OFZ0LXQ4bWx0UkV2dEJtN09uX0FpUWdlLXpoTDJxanczQWswdEJsaXg1UGR2bw?oc=5",
+      "published": "2026-12-11T13:32:00+09:00",
+      "date": "2026-12-11",
+      "query": "신도시 착공"
+    },
+    {
+      "id": "e3e53f2b1441",
+      "title": "(수정)“경기도 주요 3기 신도시 교통대책 93% 착공 전… ‘선교통·후입주’ 위한 제도개선 필요”",
+      "source": "경기도뉴스포털",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZU5rNkgxbFZTV0NyYkJGTHZiU0ZLT0Y5anlieWpHUXcwYWZCMEJQeGMyem0zUG5jOW56ZnUyTFpHT0RQUDJUOWUtN3ZUMzh4N0dNbmZLV0pncTJnRk9wSC11U3NiLTdGWHR4NExDZTZ6TnRfZzFwNFRVdnRsOGN5YnJ5ek0?oc=5",
+      "published": "2026-12-11T13:25:31+09:00",
+      "date": "2026-12-11",
+      "query": "신도시 착공"
+    },
+    {
+      "id": "0cca777d0d65",
+      "title": "삼성전자, \"용인 반도체산단 입주, 정부 공고 보고 선정사실 알아\"",
+      "source": "뉴스펭귄",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE12Z2ZyZzNvN0JEMWIyTUI0VUZlZ0VSRHB5RkVIaTlhYWU4WGRpU1FLUG1HUEVtSEw3bl9TZXFNMjZnbkxIOUx4MjlWS3VHVTlyWHMyckR2VldwckpxZGZ5TmMxUUwtejQ3ZExmS0lnZWtBQdIBckFVX3lxTE12Z2ZyZzNvN0JEMWIyTUI0VUZlZ0VSRHB5RkVIaTlhYWU4WGRpU1FLUG1HUEVtSEw3bl9TZXFNMjZnbkxIOUx4MjlWS3VHVTlyWHMyckR2VldwckpxZGZ5TmMxUUwtejQ3ZExmS0lnZWtBQQ?oc=5",
+      "published": "2026-12-10T16:49:44+09:00",
+      "date": "2026-12-10",
+      "query": "반도체 국가산단"
     },
     {
       "id": "f0c9fddf3591",
@@ -36,105 +135,6 @@
       "published": "2026-12-10T10:00:00+09:00",
       "date": "2026-12-10",
       "query": "복합개발 지구단위계획"
-    },
-    {
-      "id": "86c913af3020",
-      "title": "이상일 시장, 국토부 장관에 서한...\"반도체 국가산단 철도망 구축 약속 지켜야\"",
-      "source": "경인매일",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1lVmRlMnppLVBXZDd0NkJoRElhSS11aE82NFktVDBxQUMzYXpkQXFibFBVTXRtV0k1TWY5clJIS3JNbVBCZUVxajlQXzdvUTRSbkJBcUpweTBIOHo1N19LQVVrSFJ2bEdQ?oc=5",
-      "published": "2026-12-09T16:57:01+09:00",
-      "date": "2026-12-09",
-      "query": "반도체 국가산단"
-    },
-    {
-      "id": "792f1e15485a",
-      "title": "도시재생에 2645억 지원하는데…사후관리 숙제는 여전",
-      "source": "이데일리",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMk9EdGdzNHJHT2QxelZsTXlyWVRucVNpRGktcGlRM2lETjlwdk1yM3hTMElQdFRFU0FudVhDcXpjM1JTSTBwZDlkWnZLQUxhSTZkRmpkTW1URjlSdmtwVTRUOFVaQl9wYWtEdWF6U1E5UzZpcjBfaDZ0SlVQZkQxUw?oc=5",
-      "published": "2026-12-09T16:09:28+09:00",
-      "date": "2026-12-09",
-      "query": "도시재생 활성화계획"
-    },
-    {
-      "id": "a19c949c5a3d",
-      "title": "\"삼성도 발표 당일 알았다\"…3대 메가 단초 용인 반도체 산단 '졸속' 정황",
-      "source": "프레시안",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5hN1ktYVpsT2xLc3N3QnRUUG80YmJlWUFUSjFBTllFeGd5NnpveW9sTVZUTzhrUW5jU09wbXlJX00xa2xmNjQ4Z0pEXy03UVZ0bmxGRFdEeDdsMEhBQ2ZmQkJhLWFYLW50M2cw?oc=5",
-      "published": "2026-12-09T14:21:19+09:00",
-      "date": "2026-12-09",
-      "query": "반도체 국가산단"
-    },
-    {
-      "id": "3c584045cdb3",
-      "title": "“여수, 반도체 소부장 기업 입지 최적...기반시설 서둘러야”",
-      "source": "남해안신문",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE51eXZNbXZiT1MxUHJOcVl1Yl9tRHBLRFhEc3hmaEJJUHFIazNMeWlRNW9VTDBrV05Pejg4eWwzX2k3YXlNdVNFZ0FER3JMWHQzYzBJaWgxU2oxNTU4TkctdGFrTnBkSDBy?oc=5",
-      "published": "2026-12-09T11:09:22+09:00",
-      "date": "2026-12-09",
-      "query": "반도체 국가산단"
-    },
-    {
-      "id": "3e15f4df69e7",
-      "title": "중구 황학동 33만㎡ 지구단위계획구역 신규 지정…도심형 복합개발 본격화",
-      "source": "한국도시환경헤럴드",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4clladGhwRUcyYm9jVkNUZkZwOWtrR2hIRTJLbFNXTXl5Mkc4eTlzTGppUUNMenVfVHF3S0JPaGNnUV9jQnFqc2pBY2lpLW1VZzNqLXdUMHBscW44YUI0clhMam5qZWxRV1lGb9IBcEFVX3lxTE9DelRFMVJ3dTBKVElMbm1IWVl1TDRYcmptM3VwQlEtWDdfUlotVkZQODNNVXk4b1JncFc0OURWYkZJN1BTTmJsNUQzbzdzb1dxTUxDZHp5MmR0TXZfdkVFT2ZRazVJZnVPZzVKa3kzbVU?oc=5",
-      "published": "2026-12-09T10:13:18+09:00",
-      "date": "2026-12-09",
-      "query": "복합개발 지구단위계획"
-    },
-    {
-      "id": "150f4b4f9ffa",
-      "title": "1기 신도시 내년 첫 착공 차질…선두 산본도 이주 2028년 이후",
-      "source": "뉴스핌",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ESGFnNDc0ZXozSDJ0OExWdmtnVXhDWWgyU1MxV3AwYUVvZ1VFeTVSNUJmTU1FSlY2UmFUSDdhMUZtRU5NemJmdUo2NHFkTVBUSk1lVTVKX0p6SmRH?oc=5",
-      "published": "2026-12-09T06:00:00+09:00",
-      "date": "2026-12-09",
-      "query": "신도시 착공"
-    },
-    {
-      "id": "2f37cf82a596",
-      "title": "[N2 포커스] 1기 신도시 '2027년 착공' 빨간불…선도지구 15곳 시공사 선정 '0곳'",
-      "source": "뉴스투데이",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAtRFpXSkxzRjhxSVE2MW03N3R2NDNxY1JBeDJkV1pHQmdTWkRPZXdLLUE3UExBQU8ycnBWWEZsbmVkaW9pcGdnZ0JzeEpQbkZRUFl3VUUtczNEMjhKQWc?oc=5",
-      "published": "2026-12-08T14:09:00+09:00",
-      "date": "2026-12-08",
-      "query": "신도시 착공"
-    },
-    {
-      "id": "0ed85a3e9dbf",
-      "title": "공급 늘린다더니…3기 신도시 최대 왕숙, 4년 11개월째 5704가구 미착공",
-      "source": "네이버 프리미엄콘텐츠",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcHFKSXo4emd3LVdlNVc0NGd4Vk9RU2tzOHN4ZzBVVEI1bExEUThhazBkSGVlb1QxWm5BNXQ1NlVXcHBiMGdyLUlIMHpwcmhzcTBYa2dVSXhmdWtVTnRYOGppZHUzc3FSTnVDUHdUWjBic0xMTnVrLU1BREJFd1A4TVU3Zw?oc=5",
-      "published": "2026-12-08T11:52:00+09:00",
-      "date": "2026-12-08",
-      "query": "신도시 착공"
-    },
-    {
-      "id": "c6d326029156",
-      "title": "대구 수성못·들안예술마을 도시재생사업 국비 지원 최종 확정",
-      "source": "경북매일",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBVc2YwMTVtQlRtV1pmY1ZDQk1IN1ozYmFBVDBJYlBwNHp1c1NQbDdtYm9lWlE3bHF6aThuR0x4bjRnd0xiSXE4a1dtejVsLVAxUUZFR0hfOTVMZw?oc=5",
-      "published": "2026-12-07T17:33:00+09:00",
-      "date": "2026-12-07",
-      "query": "도시재생 활성화계획"
-    },
-    {
-      "id": "4e1d0cb5a3b2",
-      "title": "태장2동 도시재생사업, 일자리 354개 만든다",
-      "source": "원주투데이",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE03NUE1TWJxNkxuNm9pYU9DeUZoenI1MG9zUlliSVh6cXpXeTlDdUlqWVpIeVoydEFwcDY2Wmhja1Ewa0RPaHZwR2VpaDc0M1V2QTluc21POEktLTZvOVc5SWw3T0F2dWpSekJLVmJUTXY?oc=5",
-      "published": "2026-12-07T08:55:16+09:00",
-      "date": "2026-12-07",
-      "query": "도시재생 활성화계획"
-    },
-    {
-      "id": "9967a3cb1708",
-      "title": "[건설톡] CMR? 종심제? ‘용인 반도체 국가산단 2공구’ 기로",
-      "source": "대한경제",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE93bkp6RU5SS0RZbjAyNHpSYnBnUVpsX1NtaWxMSmRQNGgydmlyTmxIQVpkazBIS19tWHJpUmNZOHVTQ1pDOUxGZExRb3liVkFjRGJtZ25acWNkbVhHNmlsSDR5LThuU3FMUS10N1ladmRxdHM?oc=5",
-      "published": "2026-12-07T06:00:35+09:00",
-      "date": "2026-12-07",
-      "query": "반도체 국가산단"
     }
   ]
 }

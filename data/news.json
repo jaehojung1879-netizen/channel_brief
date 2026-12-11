@@ -1,20 +1,32 @@
 {
-  "updated_at": "2026-12-10T18:55:21.614049+09:00",
+  "updated_at": "2026-12-11T20:05:44.331834+09:00",
   "headline": {
-    "id": "ff8b87c9f9f4",
-    "title": "우리은행, 구금고 상실에 내달 영업점 19곳 통폐합…4대 은행중 최소",
-    "source": "톱데일리",
-    "summary": "우리은행, 구금고 상실에 내달 영업점 19곳 통폐합…4대 은행중 최소 톱데일리",
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBvYXRQRzFyTE1QT3dCUU9JNW4yWlpfWXpwVnVmTkNISVRuZXlUMmhNdl85MElJd0pybXNxd3hfYVJVYVhGbU1CMXpSU0ZaMVRn?oc=5",
-    "published": "2026-12-08T17:27:00+09:00",
+    "id": "5abe687e3dcf",
+    "title": "국감서 점포 축소 질타에도…은행권 연말·연초 영업점 폐쇄 잇따라",
+    "source": "CEO스코어데일리",
+    "summary": "국감서 점포 축소 질타에도…은행권 연말·연초 영업점 폐쇄 잇따라 CEO스코어데일리",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9OaGdZbnFMSG9IODJQVFYwRTEtdmdnajlOeHlqVHZpSnFZTGVwQ19OY1lPaWVYZzdQZWFlUExPYk5NZ2RfQkg3SV9YbGtpSmlrTjF2dFRJbkFOOFFUOHk1YVhkWGd6NHFC?oc=5",
+    "published": "2026-12-11T12:00:00+09:00",
     "query": "은행 점포",
     "engine": "google",
     "rank": 1,
-    "_score": 18.0,
+    "_score": 21.0,
     "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
   },
   "categories": {
     "branch_news": [
+      {
+        "id": "75208dd43bb6",
+        "title": "우리은행 퇴직연금시스템에 영업점 대혼란…연말 거래 어쩌나 |",
+        "source": "연합인포맥스",
+        "summary": "우리은행 퇴직연금시스템에 영업점 대혼란…연말 거래 어쩌나 | 연합인포맥스",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9YS29ZT2NUY1lXWEIwQ1J6b2Jsd0dBc0hMSUo1UmduaDhUUklBOU9KNU5EVlNVVzhSRFlyMFY1NmJKcG9mLVhXY3paYm91eWZ2bml1MkIxQWZCNHVjS28yOTNaTHZtV3ZqNFR6dW9GQi1hQkVf?oc=5",
+        "published": "2026-12-11T08:48:20+09:00",
+        "query": "은행 영업점",
+        "engine": "google",
+        "rank": 1,
+        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+      },
       {
         "id": "a4e494735266",
         "title": "우리은행, 1월에만 점포 19곳 줄인다…은행권 점포 축소 가속",
@@ -24,7 +36,7 @@
         "published": "2026-12-09T11:27:00+09:00",
         "query": "은행 공동점포",
         "engine": "google",
-        "rank": 7,
+        "rank": 16,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
@@ -36,7 +48,19 @@
         "published": "2026-12-09T09:12:20+09:00",
         "query": "은행 점포",
         "engine": "google",
-        "rank": 3,
+        "rank": 6,
+        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+      },
+      {
+        "id": "ff8b87c9f9f4",
+        "title": "우리은행, 구금고 상실에 내달 영업점 19곳 통폐합…4대 은행중 최소",
+        "source": "톱데일리",
+        "summary": "우리은행, 구금고 상실에 내달 영업점 19곳 통폐합…4대 은행중 최소 톱데일리",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBvYXRQRzFyTE1QT3dCUU9JNW4yWlpfWXpwVnVmTkNISVRuZXlUMmhNdl85MElJd0pybXNxd3hfYVJVYVhGbU1CMXpSU0ZaMVRn?oc=5",
+        "published": "2026-12-08T17:27:00+09:00",
+        "query": "은행 점포",
+        "engine": "google",
+        "rank": 4,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
@@ -48,7 +72,7 @@
         "published": "2026-12-08T16:49:50+09:00",
         "query": "은행 점포",
         "engine": "google",
-        "rank": 6,
+        "rank": 10,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
@@ -60,7 +84,7 @@
         "published": "2026-12-08T16:07:10+09:00",
         "query": "은행 점포",
         "engine": "google",
-        "rank": 4,
+        "rank": 7,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
@@ -72,7 +96,7 @@
         "published": "2026-12-08T15:15:17+09:00",
         "query": "은행 폐쇄",
         "engine": "google",
-        "rank": 4,
+        "rank": 6,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
@@ -84,7 +108,7 @@
         "published": "2026-12-08T14:27:17+09:00",
         "query": "은행 점포",
         "engine": "google",
-        "rank": 2,
+        "rank": 5,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
@@ -96,8 +120,19 @@
         "published": "2026-12-08T14:12:13+09:00",
         "query": "은행 점포",
         "engine": "google",
-        "rank": 7,
+        "rank": 11,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+      },
+      {
+        "id": "bc3386f2afa9",
+        "title": "영업점에 걸린 달력까지 떼어간다…웃돈까지 붙은 '은행 달력' 쟁탈전",
+        "source": "뉴시스",
+        "summary": "영업점에 걸린 달력까지 떼어간다…웃돈까지 붙은 '은행 달력' 쟁탈전 뉴시스",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4tRXdoUzUyaG11VXp3eWlGcU9XeDM1ekhNam5yOHZYaUt3UHp4NlFRanZ5WDhCSWFmWUZFYi1YZVJFRkdvdEEtMzFIdW9CN194Y3ppUy10UlJ3SXRMUzhSadIBeEFVX3lxTFBrUUNUYW9yNWozdGppWkFuOXlJem4xZktRazRYRExJc0JxQWpNell2M3VsSGpQUXJEMmZFQWV0elNxNG9kbmp5SVBaaXRXOWJpSTZneVFIRF9UcE1hYVpiS09Ea21KWkNvYUpCWURkMjF4RGJyeXRWZg?oc=5",
+        "published": "2026-12-07T11:40:55+09:00",
+        "query": "은행 영업점",
+        "engine": "google",
+        "rank": 16
       },
       {
         "id": "7eeb0edbcdb8",
@@ -108,12 +143,23 @@
         "published": "2026-12-07T08:43:53+09:00",
         "query": "은행 폐쇄",
         "engine": "google",
-        "rank": 2,
-        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+        "rank": 4
       }
     ],
     "policy_news": [],
     "shinhan_news": [
+      {
+        "id": "2e665687aadf",
+        "title": "신한은행, 고금리 차주 이자 부담 100억 경감",
+        "source": "뉴스포스트",
+        "summary": "신한은행, 고금리 차주 이자 부담 100억 경감 뉴스포스트",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DRHI1OUx2V2xNenQyMXBuLXRxUFpXRDk3bWRnSUJmX1lhMjdpNjItWU4xNEIzOF8wWUZzeGF6UzBIN0xnNWNJSWRpUFZLQUEtS0ZfdE9zbjgxMXR1MFdqcFRyWDFkc1NvV1E?oc=5",
+        "published": "2026-12-10T16:30:23+09:00",
+        "query": "신한은행 영업점",
+        "engine": "google",
+        "rank": 2,
+        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+      },
       {
         "id": "6b6468568eaf",
         "title": "신한은행, 중저신용자 대상 생활안정대출 출시… 최대 1000만원 지원",
@@ -123,7 +169,7 @@
         "published": "2026-12-10T16:11:09+09:00",
         "query": "신한은행 영업점",
         "engine": "google",
-        "rank": 3,
+        "rank": 4,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
@@ -135,79 +181,19 @@
         "published": "2026-12-10T13:10:00+09:00",
         "query": "신한은행 영업점",
         "engine": "google",
-        "rank": 4,
+        "rank": 6,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
-        "id": "68e2110c499c",
-        "title": "공공배달앱에 지역화폐·아동급식카드·저금리 금융지원 결합…신한은행 ‘땡겨요’, 대구광역시와 상생 생태계 구축",
-        "source": "더페어",
-        "summary": "공공배달앱에 지역화폐·아동급식카드·저금리 금융지원 결합…신한은행 ‘땡겨요’, 대구광역시와 상생 생태계 구축 더페어",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9wTlVkSjZxeEgzaTZWbG1mRGp0VDJaUk94M1ZFeGpLdXZQVVUwOV9GWERCXzZBR1U2d0VWUEdmMmxSTmRscjNFSkh3TVFfaEFKMHIxeHFMYXZRZFhpMzBYa1h4Mi0tNVJrZ05tQmR3ZUTSAXRBVV95cUxQQUY3NDh2ekpVbTQtNUZIZnhQelVpY1NpeFR5WkxubndfUjlrTXlSYXhmZnhwZ0k0U1h3UTRaVWpkLWdNbGxDUGFWeGRJRm0tMnQxODhHU0xsNzVCcVlNV2R6M1Nsa2pmMzVhcW56OTR2dkZmTw?oc=5",
-        "published": "2026-12-10T09:40:05+09:00",
+        "id": "4b1f528762d9",
+        "title": "여자농구 삼성생명, 신한은행 꺾고 공동 선두…이해란 26점",
+        "source": "연합뉴스",
+        "summary": "여자농구 삼성생명, 신한은행 꺾고 공동 선두…이해란 26점 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80VDJsYXc1THVEYm5QWkhYaFJfaWdnU0k5dG1zUXlVQ2FTNW1uWE9iN1lUbHlRTVFUSl9EdVZ4azhRYlhHbXlCUVphOTFmeXdSTmhRbWFkbFpMdlHSAWBBVV95cUxOdGc2UUprSFBNRzNuRjdvRnBZOERORDhrNXp1N1A3U2dKNi02OHZoWlczM3RUUTVnQ0ZNZUVDRXRIdUVrb0EwdDNoT1hnazZYMHJMNzFscWs5ZnhiNjd1aXU?oc=5",
+        "published": "2026-12-06T18:28:21+09:00",
         "query": "신한은행 점포",
         "engine": "google",
-        "rank": 2,
-        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-      },
-      {
-        "id": "051b35400ebf",
-        "title": "[단독] 신한은행 ‘성과연봉제’ 검토 제안… 임단협서 노사 이견",
-        "source": "아시아투데이",
-        "summary": "[단독] 신한은행 ‘성과연봉제’ 검토 제안… 임단협서 노사 이견 아시아투데이",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAwSjRKUHFLWnRZWmN0SmN3NkhZNEw2cDVSSTRvMVQzTDJEQ180VllXbnN5VkY1ZzFZVXl5YkRfaWVyX00tbU5pRXFfazYwc3BFZk9ibmMwcXdVV0VOSHVoekVtOW0tR1FEQ2ZVeWd3?oc=5",
-        "published": "2026-12-09T17:53:47+09:00",
-        "query": "신한은행 영업점",
-        "engine": "google",
-        "rank": 12,
-        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-      },
-      {
-        "id": "665ff5d4a37d",
-        "title": "삼성생명, 3점포 11개 앞세워 신한은행 꺾고 공동 선두 : 스포츠",
-        "source": "재경일보",
-        "summary": "삼성생명, 3점포 11개 앞세워 신한은행 꺾고 공동 선두 : 스포츠 재경일보",
-        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBkZnpxQ2FnR2kwcDVYY1J0b2MzblZ5Y08wYnJqVHFJS1ljYWNCSHo0VXN0SFM2TGdvdUlVMlJnNzRHT2UyajFHc0J5OA?oc=5",
-        "published": "2026-12-06T18:49:29+09:00",
-        "query": "신한은행 점포",
-        "engine": "google",
-        "rank": 13,
-        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-      },
-      {
-        "id": "025d3411236e",
-        "title": "'4명 두 자릿수 득점' 신한은행, BNK 완파하고 2연패 탈출…단독 선두 유지",
-        "source": "뉴시스",
-        "summary": "'4명 두 자릿수 득점' 신한은행, BNK 완파하고 2연패 탈출…단독 선두 유지 뉴시스",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5UYkdsb1NaMjdrZ1p2ZEJuUXlTQUdfSjl0aXZJUFllRlBrRWd5Rkc0T0JFOVozU3dGR3Fkb3B5NzFuanp0UzU5WWc2VHF0ZC16Mm9UdktMUkYzSjU3THh1YdIBeEFVX3lxTFBNRUxIYUpzYlpBUUdIeW1jYVVvMlVuak9DWHNhZHAxbFpsRU9vQmxOYUR6ZXdWaFJ1SEJXVGNJcjBtRmMxM0cwNENaYlBTSXpVN0Q2U2hhSDM1c0hsOE4yNHo3LWUtSHNVcHJDcHdYWnRHMWFETGNsdw?oc=5",
-        "published": "2026-12-05T16:27:14+09:00",
-        "query": "신한은행 점포",
-        "engine": "google",
-        "rank": 5,
-        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-      },
-      {
-        "id": "d8ab3e19809c",
-        "title": "신한은행, 지점 줄이고 출장소 25%↑ ··· 효율·수익 '두 마리 토끼' 잡았다",
-        "source": "그린포스트코리아",
-        "summary": "신한은행, 지점 줄이고 출장소 25%↑ ··· 효율·수익 '두 마리 토끼' 잡았다 그린포스트코리아",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE43Vkl5OFU1Y1JGMWtaNDRueHpjTkZqTlllMnR3aUNUMloxUTRudmZLVXZIeHY1cmpxdndJZGtxRUZCRDJQSjNCQnpfQndMRGVVVzVFaExndzVHbGdubVZuYkFCUU9TSWFBWFllOERJTHEzaWRRZkHSAXpBVV95cUxPNDdSXzBVQ2lGY2pwc2stVm02M2paNHJndDQ5Z0Fzcm9OV3Zza2txd05FVVktQjlxZkVOejFqaDVaQmw1dC01VkxZZ3JDQ0pGTW84TzN2dG5uYmY2T0V0UWRjSGZEdEN5VGlXODlUT0U0a2VyU05wUEh0dw?oc=5",
-        "published": "2026-12-04T15:26:45+09:00",
-        "query": "신한은행 영업점",
-        "engine": "google",
-        "rank": 10,
-        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-      },
-      {
-        "id": "a93f4d1f4878",
-        "title": "“어려운 투자용어 대신 쉬운 말로·가입 후 음성 안내까지”… 신한은행, ‘AI 안심투자메이트’ 가동",
-        "source": "스마트경제",
-        "summary": "“어려운 투자용어 대신 쉬운 말로·가입 후 음성 안내까지”… 신한은행, ‘AI 안심투자메이트’ 가동 스마트경제",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tVk5PWE9kR25kN0ZRQW9fNFc1QlRhdFZBWk1ZOGNLVWNjQldMendNdGRTUHp2bmVFaDlyaGtBenZ3UVRzYm5iZE8tZnVSWHNQMUxXY0Faa1RqSnQ1LU1UeDRYYnNPaklYcWhQUTdkMA?oc=5",
-        "published": "2026-12-04T15:11:58+09:00",
-        "query": "신한은행 지점",
-        "engine": "google",
-        "rank": 12,
+        "rank": 3,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       }
     ]
