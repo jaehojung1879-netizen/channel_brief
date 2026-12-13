@@ -1,30 +1,42 @@
 {
-  "updated_at": "2026-12-12T20:25:41.963122+09:00",
+  "updated_at": "2026-12-13T18:16:04.123294+09:00",
   "headline": {
-    "id": "ff8b87c9f9f4",
-    "title": "우리은행, 구금고 상실에 내달 영업점 19곳 통폐합…4대 은행중 최소",
-    "source": "톱데일리",
-    "summary": "우리은행, 구금고 상실에 내달 영업점 19곳 통폐합…4대 은행중 최소 톱데일리",
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBvYXRQRzFyTE1QT3dCUU9JNW4yWlpfWXpwVnVmTkNISVRuZXlUMmhNdl85MElJd0pybXNxd3hfYVJVYVhGbU1CMXpSU0ZaMVRn?oc=5",
-    "published": "2026-12-08T17:27:00+09:00",
+    "id": "ddf4cceb54d7",
+    "title": "연말부터 은행 지점 37곳 사라진다…해외점포까지 '다이어트'",
+    "source": "연합인포맥스",
+    "summary": "연말부터 은행 지점 37곳 사라진다…해외점포까지 '다이어트' 연합인포맥스",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9YSHpvcGMtNHFWeFRyZUpJel82d1ZiWnNhdF85SFlKVHhzSWprZDVIeXFGd0tBME1uRzl5aWMyanUzMUlUSkczUzFYSTRmWFJwVDRvek1xNjg1Uzd3RHVmakp1d016dzROQnBPTERJbGE?oc=5",
+    "published": "2026-12-13T08:10:14+09:00",
     "query": "은행 점포",
     "engine": "google",
     "rank": 1,
-    "_score": 18.0,
-    "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    "_score": 28.0,
+    "ai_summary": ""
   },
   "categories": {
     "branch_news": [
       {
-        "id": "75208dd43bb6",
-        "title": "우리은행 퇴직연금시스템에 영업점 대혼란…연말 거래 어쩌나 |",
-        "source": "연합인포맥스",
-        "summary": "우리은행 퇴직연금시스템에 영업점 대혼란…연말 거래 어쩌나 | 연합인포맥스",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9YS29ZT2NUY1lXWEIwQ1J6b2Jsd0dBc0hMSUo1UmduaDhUUklBOU9KNU5EVlNVVzhSRFlyMFY1NmJKcG9mLVhXY3paYm91eWZ2bml1MkIxQWZCNHVjS28yOTNaTHZtV3ZqNFR6dW9GQi1hQkVf?oc=5",
-        "published": "2026-12-11T08:48:20+09:00",
-        "query": "은행 영업점",
+        "id": "570136927605",
+        "title": "\"우리 동네 은행 또 없어지네\"…3년 새 점포 92곳 줄인 우리은행",
+        "source": "머니투데이",
+        "summary": "\"우리 동네 은행 또 없어지네\"…3년 새 점포 92곳 줄인 우리은행 머니투데이",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1FS2tSYW81eFBjeFN5STcxUnZvdVNQTXRQRDRDR1l5YjE1U3FNVmxmSHZpX0ZPbmhMTGFUd2tnbUdvb1ZPbV80TmphYUxqV2dKb1Y0eHYxWU5NWWFUZWRoTjhrRGNUUVlrRzJn0gFwQVVfeXFMTVpjVkZENzdSc0JlWVhHNkNnT0hQdV9qXzBRWTVjWmJVMTNVMVhUQXp3dllWNG9jRXR0VUwza0xMVTFWUkNNOVphMzRVQ2VvRzVvRlRuYXF2NXFXSkNSVWY3VUh0QnBEYnlxZDRycTRHMA?oc=5",
+        "published": "2026-12-13T08:10:00+09:00",
+        "query": "은행 점포",
         "engine": "google",
-        "rank": 1,
+        "rank": 2,
+        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+      },
+      {
+        "id": "9375c5a56498",
+        "title": "[이슈] 은행 영업점·ATM 감소···오프라인 금융망 축소 현실화",
+        "source": "데이터솜",
+        "summary": "[이슈] 은행 영업점·ATM 감소···오프라인 금융망 축소 현실화 데이터솜",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxWmZwelVCc2UzdXFPV3AweEwzME1JR0RkSTBRMEdBTGlBNENxTXloR1pMM3pwX3BIUjJOalFLalFaOG0tcG5JVlFueVRFQkV2WTlDZnpuTXBCQXNlSFZtc2JmQmNjZUhaaGFoU9IBcEFVX3lxTE9DVnVCNHpzTTZuREpxSXc3bXZwSEExTXJSN1hscDY5SGpCaVYyQlZfZHNBdmpaV21EbW1Pbm9iczRWb3FMWUR3VG1DZEZUTW5pM0UxTWE5ei1USWtfSzEwWElnMm5FMW9FSFpOOEJ3ME4?oc=5",
+        "published": "2026-12-11T07:59:00+09:00",
+        "query": "은행 점포",
+        "engine": "google",
+        "rank": 3,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
@@ -35,30 +47,6 @@
         "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ZTDdhRXdKSWc4RFFQc0MwdkF2bjlYMkJqdHoxQ0VUU1g1U3JTT181WmpZV1RQa0tkaDc3YmpRSG9nSWZ0QWVGSmNHNnZTMmRJQjhV0gFYQVVfeXFMUFM2d2ZmWWFtaDlHeHlpTjFkMTJCd0FPM2lSaWd0TW92QmtTYVdCNjhoUTRJWTM4R2xOTHNhZnpvWG93eEk1NHlIVUpDeTZYTmpuaTljZjlCVg?oc=5",
         "published": "2026-12-09T11:27:00+09:00",
         "query": "은행 공동점포",
-        "engine": "google",
-        "rank": 3,
-        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-      },
-      {
-        "id": "08b74400f2dd",
-        "title": "우리은행, 서울 구청지점 9곳 인근 영업점에 통합",
-        "source": "시사오늘",
-        "summary": "우리은행, 서울 구청지점 9곳 인근 영업점에 통합 시사오늘",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5RbEs5RFE4N2RDR1VTclRXekNlZk9zN1F0MUZxTk82NksybDJSeXpiS2tIWGo1UWNybTVtcjlPbl9wU2g3eVdZRnlVaElPS3ptSGJySmtBOTdFR295aWpZd0kzQ1lpMU1mNDkw?oc=5",
-        "published": "2026-12-08T16:49:50+09:00",
-        "query": "은행 점포",
-        "engine": "google",
-        "rank": 4,
-        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-      },
-      {
-        "id": "5052dc69c35c",
-        "title": "[단독] 문 닫은 홈플러스…입점한 국민은행 '지점 이전' 채비",
-        "source": "뉴스드림",
-        "summary": "[단독] 문 닫은 홈플러스…입점한 국민은행 '지점 이전' 채비 뉴스드림",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHZl9nTzBLaWFFRWpBc3piaE0xZjV3d0N1cVJ2el9EQXVwX2JMVG93UHVtNi1mNUZTNThKNnFnc1RfZXFzZ0J2eFk2T2ltR3FFa28wOXNaUk5UQWNHd3cybEFYakhSN2pmTFHSAW5BVV95cUxOUGczb0o3VXlNdEdmZHMxeTJwcTdYclllTEJZMHFNbEZrRDlsdlJscDNCRlRrbVFlZWdZZkY2dmhTd2laQmxOYTdkdTRYMFdQRWZRUVR0R1RYa3JSeFRwcmE3MDExdzZEUnREaF90UQ?oc=5",
-        "published": "2026-12-08T16:07:10+09:00",
-        "query": "은행 점포",
         "engine": "google",
         "rank": 2,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
@@ -75,8 +63,8 @@
         "published": "2026-12-10T16:30:23+09:00",
         "query": "신한은행 영업점",
         "engine": "google",
-        "rank": 2,
-        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+        "rank": 4,
+        "ai_summary": ""
       },
       {
         "id": "6b6468568eaf",
@@ -87,7 +75,7 @@
         "published": "2026-12-10T16:11:09+09:00",
         "query": "신한은행 영업점",
         "engine": "google",
-        "rank": 6,
+        "rank": 8,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       }
     ]
