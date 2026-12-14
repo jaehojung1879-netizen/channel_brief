@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-07T19:47:15+09:00",
+  "as_of": "2026-12-14T19:27:52+09:00",
   "regions": {
     "강원 강릉시": {
       "sido": "강원",
@@ -4298,7 +4298,7 @@
     "인천 부평구": {
       "sido": "인천",
       "sigungu": "부평구",
-      "branch_count": 18,
+      "branch_count": 17,
       "population": {
         "value": 486358,
         "period": "202611",
@@ -4312,7 +4312,7 @@
           "income_pct": null,
           "market_pct": 77.3,
           "market_source": "population",
-          "branch_density_pct": 79.3
+          "branch_density_pct": 77.4
         },
         "weights": {
           "businesses": 0.45,
@@ -4325,7 +4325,7 @@
     "인천 서해구": {
       "sido": "인천",
       "sigungu": "서해구",
-      "branch_count": 17,
+      "branch_count": 18,
       "population": {
         "value": 392175,
         "period": "202611",
@@ -4339,7 +4339,7 @@
           "income_pct": null,
           "market_pct": 66.2,
           "market_source": "population",
-          "branch_density_pct": 77.4
+          "branch_density_pct": 79.3
         },
         "weights": {
           "businesses": 0.45,
@@ -5566,11 +5566,15 @@
     }
   },
   "diagnostics": {
-    "source": "r_one",
-    "kosis_key": "skip",
-    "r_one_key": "set",
+    "source": "kosis",
+    "kosis_key": "set",
+    "r_one_key": "skip",
     "region_count": 209,
-    "seoul_key": "skip",
+    "seoul_key": "set",
+    "kosis_biz_error": "kosis_biz_api_error: {'err': '21', 'errMsg': '해당 통계표가 존재하지 않습니다.'}",
+    "kosis_income_error": "kosis_income_api_error: {'err': '21', 'errMsg': '해당 통계표가 존재하지 않습니다.'}",
+    "seoul_warn": "seoul_init_xml_error: ERROR-332: 요청종료위치 값을 확인하십시오.\n요청인자 중 END_INDEX를 확인하십시오.",
+    "seoul_districts": 0,
     "population_ok": 199,
     "population_fail": 10,
     "businesses_ok": 0,
