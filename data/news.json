@@ -1,30 +1,54 @@
 {
-  "updated_at": "2026-12-13T18:16:04.123294+09:00",
+  "updated_at": "2026-12-14T18:39:32.636080+09:00",
   "headline": {
-    "id": "ddf4cceb54d7",
-    "title": "연말부터 은행 지점 37곳 사라진다…해외점포까지 '다이어트'",
-    "source": "연합인포맥스",
-    "summary": "연말부터 은행 지점 37곳 사라진다…해외점포까지 '다이어트' 연합인포맥스",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9YSHpvcGMtNHFWeFRyZUpJel82d1ZiWnNhdF85SFlKVHhzSWprZDVIeXFGd0tBME1uRzl5aWMyanUzMUlUSkczUzFYSTRmWFJwVDRvek1xNjg1Uzd3RHVmakp1d016dzROQnBPTERJbGE?oc=5",
-    "published": "2026-12-13T08:10:14+09:00",
+    "id": "9190baa392fb",
+    "title": "새해에도 은행 점포 줄줄이 문 닫는다…5대 은행 37곳 통폐합",
+    "source": "뉴시스",
+    "summary": "새해에도 은행 점포 줄줄이 문 닫는다…5대 은행 37곳 통폐합 뉴시스",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXemtaZjhnM2NadmlDWWdJUFBaNHY4N2tLWG51WTJEa0xTWWJMSTZJQzgwVkFZSGlhcVFsVGp4aGdWR2dVazNaVENuZGlfV2RYb3pSZ2k2eTNvWm40THRXS9IBeEFVX3lxTFBlU3dVLVFRT0VSTnZTUUREaTQ2clhoYk5MVjlROFRGcmMyUW9ZUXd4WDdOWmJfSjRFOXYzVFRkaFZFN1NrbEU3ZHFLOWRrTUt2YS0xMkJBWi12MWlBSzZHY0Y1T0ZGR2NjLXJObk9ibkZpYkREN2F5Uw?oc=5",
+    "published": "2026-12-14T10:59:24+09:00",
     "query": "은행 점포",
     "engine": "google",
     "rank": 1,
     "_score": 28.0,
-    "ai_summary": ""
+    "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
   },
   "categories": {
     "branch_news": [
       {
+        "id": "f5182b31fdf8",
+        "title": "KB금융, 스타트업과 기술 실증 31건 진행…“영업점 입지 분석부터 AI 신탁까지 사업화 검증”",
+        "source": "헤럴드경제",
+        "summary": "KB금융, 스타트업과 기술 실증 31건 진행…“영업점 입지 분석부터 AI 신탁까지 사업화 검증” 헤럴드경제",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5QN3l3NzE3c3ZjY0lueUNtWUVNSnB6OUFUWEJwVzZfMmFzajhWWDhrM2dScFRqRTV1S1NvYkVWQzl6MlcyWmtNSDdzUnBrcVBvUGozY3hB?oc=5",
+        "published": "2026-12-14T09:20:05+09:00",
+        "query": "은행 영업점",
+        "engine": "google",
+        "rank": 6,
+        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+      },
+      {
+        "id": "ddf4cceb54d7",
+        "title": "연말부터 은행 지점 37곳 사라진다…해외점포까지 '다이어트'",
+        "source": "연합인포맥스",
+        "summary": "연말부터 은행 지점 37곳 사라진다…해외점포까지 '다이어트' 연합인포맥스",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9YSHpvcGMtNHFWeFRyZUpJel82d1ZiWnNhdF85SFlKVHhzSWprZDVIeXFGd0tBME1uRzl5aWMyanUzMUlUSkczUzFYSTRmWFJwVDRvek1xNjg1Uzd3RHVmakp1d016dzROQnBPTERJbGE?oc=5",
+        "published": "2026-12-13T08:10:14+09:00",
+        "query": "은행 점포",
+        "engine": "google",
+        "rank": 2,
+        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+      },
+      {
         "id": "570136927605",
-        "title": "\"우리 동네 은행 또 없어지네\"…3년 새 점포 92곳 줄인 우리은행",
+        "title": "우리은행, 잇따른 점포 통폐합…수익성 개선에 박차",
         "source": "머니투데이",
-        "summary": "\"우리 동네 은행 또 없어지네\"…3년 새 점포 92곳 줄인 우리은행 머니투데이",
+        "summary": "우리은행, 잇따른 점포 통폐합…수익성 개선에 박차 머니투데이",
         "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1FS2tSYW81eFBjeFN5STcxUnZvdVNQTXRQRDRDR1l5YjE1U3FNVmxmSHZpX0ZPbmhMTGFUd2tnbUdvb1ZPbV80TmphYUxqV2dKb1Y0eHYxWU5NWWFUZWRoTjhrRGNUUVlrRzJn0gFwQVVfeXFMTVpjVkZENzdSc0JlWVhHNkNnT0hQdV9qXzBRWTVjWmJVMTNVMVhUQXp3dllWNG9jRXR0VUwza0xMVTFWUkNNOVphMzRVQ2VvRzVvRlRuYXF2NXFXSkNSVWY3VUh0QnBEYnlxZDRycTRHMA?oc=5",
         "published": "2026-12-13T08:10:00+09:00",
         "query": "은행 점포",
         "engine": "google",
-        "rank": 2,
+        "rank": 5,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
@@ -36,24 +60,36 @@
         "published": "2026-12-11T07:59:00+09:00",
         "query": "은행 점포",
         "engine": "google",
-        "rank": 3,
-        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-      },
-      {
-        "id": "a4e494735266",
-        "title": "우리은행, 1월에만 점포 19곳 줄인다…은행권 점포 축소 가속",
-        "source": "SBS Biz",
-        "summary": "우리은행, 1월에만 점포 19곳 줄인다…은행권 점포 축소 가속 SBS Biz",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ZTDdhRXdKSWc4RFFQc0MwdkF2bjlYMkJqdHoxQ0VUU1g1U3JTT181WmpZV1RQa0tkaDc3YmpRSG9nSWZ0QWVGSmNHNnZTMmRJQjhV0gFYQVVfeXFMUFM2d2ZmWWFtaDlHeHlpTjFkMTJCd0FPM2lSaWd0TW92QmtTYVdCNjhoUTRJWTM4R2xOTHNhZnpvWG93eEk1NHlIVUpDeTZYTmpuaTljZjlCVg?oc=5",
-        "published": "2026-12-09T11:27:00+09:00",
-        "query": "은행 공동점포",
-        "engine": "google",
-        "rank": 2,
+        "rank": 6,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       }
     ],
     "policy_news": [],
     "shinhan_news": [
+      {
+        "id": "63d9052f917b",
+        "title": "최우수 7곳→1곳 되는 지역재투자 평가…'양호' 신한은행 \"실적 늘어도 등급 안 오를 수 있다\"",
+        "source": "녹색경제신문",
+        "summary": "최우수 7곳→1곳 되는 지역재투자 평가…'양호' 신한은행 \"실적 늘어도 등급 안 오를 수 있다\" 녹색경제신문",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9xRjV6UU52V2swYndpcE5nWjJoeXNPSlU0WTZWLWhLT2kyc1RNWUhuNHN5MlIwLW1ldkEycW96ZkFFbm1qRGk3cVEzRlNyODZXRXJXOXVQRmx6THNLNVhtOFhfVkVsSDVa?oc=5",
+        "published": "2026-12-14T17:01:22+09:00",
+        "query": "신한은행 점포",
+        "engine": "google",
+        "rank": 2,
+        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+      },
+      {
+        "id": "b196b4ebcdea",
+        "title": "신한은행 정상혁의 신한투자증권行...공동 자산관리 넓힌다",
+        "source": "PRESS9",
+        "summary": "신한은행 정상혁의 신한투자증권行...공동 자산관리 넓힌다 PRESS9",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBRZEttaDM4cFJCeW13N2pXdk5kVGZ1QUVqYzBXT0lKNWM4M1lsZlpucVRkMmw1aV9hUXFURDlvZWpyaHRIYmpfN2dvLTB3Rmh3aTNmYjJRc1Rjem1KeXZLeC01S19zQQ?oc=5",
+        "published": "2026-12-14T13:47:58+09:00",
+        "query": "신한은행 영업점",
+        "engine": "google",
+        "rank": 1,
+        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+      },
       {
         "id": "2e665687aadf",
         "title": "신한은행, 고금리 차주 이자 부담 100억 경감",
@@ -64,7 +100,7 @@
         "query": "신한은행 영업점",
         "engine": "google",
         "rank": 4,
-        "ai_summary": ""
+        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
         "id": "6b6468568eaf",
@@ -75,7 +111,7 @@
         "published": "2026-12-10T16:11:09+09:00",
         "query": "신한은행 영업점",
         "engine": "google",
-        "rank": 8,
+        "rank": 9,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       }
     ]
