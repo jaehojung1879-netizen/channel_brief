@@ -1,13 +1,94 @@
 {
-  "updated_at": "2026-12-16T00:39:17.276947+09:00",
+  "updated_at": "2026-12-16T18:37:37.224065+09:00",
   "items": [
     {
-      "id": "60b2989de75e",
-      "title": "삼성·SK 요청에 '호남권 반도체 국가산단' 75% 확대...438만평 규모로 조성",
-      "source": "KBC광주방송",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9PYTQwWC0zS1BqMmRRTFBHQ3ppd3EyTlV0bnNnY0wydkprMnFpLVFRU3BtYkw3cExJa1hhVWUtM0hlR3l1aTNyRzNWQjY4MWJJUDRCRjgwU1RWTjVMTl9HXzZR?oc=5",
-      "published": "2026-12-15T21:52:05+09:00",
-      "date": "2026-12-15",
+      "id": "0e9f0648c8a5",
+      "title": "\"용인 반도체 산단에만 10GW\"…12차 전기본 지연에 전력망 확충 촉구",
+      "source": "아이뉴스24",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ESG1RTlpaaTdqeFR2U2x1aGRKVFBJbXo0dnNNR3FxVWhrMTZtaDczRlEtR2h6UGxyQWZnX3FhVDN3Vm12SVEtWkxNOA?oc=5",
+      "published": "2026-12-16T14:09:17+09:00",
+      "date": "2026-12-16",
+      "query": "반도체 국가산단"
+    },
+    {
+      "id": "a0be20cf263d",
+      "title": "호남 반도체 국가산단 438만평으로 확대…2030년 양산 준비 본격화",
+      "source": "대로미디어",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9SNVU0Z0RVTDNkSU9rODRWaTVqV2FGNGo1bzNyeGdTcUhfUnJJVFRPQUxCeXM0VVNzY3MtMjNOSG1MUVVWcTBmV0ExVHZ3VXRzUksyZEFXYkhPLVVnb2VPLVNsT2ZtcmxUa2U0?oc=5",
+      "published": "2026-12-16T14:05:01+09:00",
+      "date": "2026-12-16",
+      "query": "반도체 국가산단"
+    },
+    {
+      "id": "0deb8fe58f75",
+      "title": "서울 강서 화곡동에 5973가구 공급…LH, 도심복합사업 지구지정 막바지",
+      "source": "이투데이",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBuVklQTjJ6VDBreWxmcEh3NDJlNGh0WktQdXRXa1d3Nkl3SmhNNjJQMnh3VXhwS2NmWUNjSnNTNHJGNkk5YTBLMGNTY0c4MnV4QnBucQ?oc=5",
+      "published": "2026-12-16T12:25:00+09:00",
+      "date": "2026-12-16",
+      "query": "LH 지구지정"
+    },
+    {
+      "id": "1da93bbbff9f",
+      "title": "안암동 캠퍼스타운, 창업에서 지역 정착까지…서울시, 청년 창업·주거공간 확충",
+      "source": "고령자주택신문",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1KNnJRUzUxbVhwZENMQm5DanFLamdSeTV2c2xLQTlqblN1OC1zLTBIbThEQlFWNm5Gc0d6ZmV4TkpEbU54Z1VNdWhnejdMVVlGOFVndTU4SFdJd1BBbnV2MVYtZUl6X19Ga2laUkw5aXJLUQ?oc=5",
+      "published": "2026-12-16T11:30:56+09:00",
+      "date": "2026-12-16",
+      "query": "도시재생 활성화계획"
+    },
+    {
+      "id": "25cc2cbd7120",
+      "title": "까치산역 인근에 6000가구 공급… LH \"지구지정 마지막 절차\"",
+      "source": "머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1MVVdlU0pYczUyM0xjUEhLMlVpNDY1dXNTTHFBR1l3dEN1WjdoLVF4REZEdHk5STlmMVhsaE9sRGF4Q1hTeWZMV3BfRUlWemR0a3BERUtwUEFnT2ZRVFBKaUluek1BWmxRN3fSAW9BVV95cUxNblRlOGNySFVoM0tzN3AyU18xbHBLQXlvUU9pdUd3ZFNvNTFzdmRzNnhXVGtPdkpDWmZvTXZ0aEdsdTV1ZjFzSll2TVQ1Yi1aa2M2OV9KYlBXUDYwVy1HdzB1MEpJWFQ5bk0wTVVxRVE?oc=5",
+      "published": "2026-12-16T10:38:33+09:00",
+      "date": "2026-12-16",
+      "query": "LH 지구지정"
+    },
+    {
+      "id": "407896c9f8aa",
+      "title": "LH, 강서 국회대로 도심복합사업 지구지정 절차 속도",
+      "source": "전기신문",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4wNFFpMUNieGlZV2FNdlJxWVExMXNCRlJGR09uQWFDaUhtZUtic09zd3hUUTZYNzZ3SGxJNmcwRWNRVjFLY2YtRDkwbl9QX0lxaFRCaXR6M0w3ZkszNnN4NG5oSzNpU1N0dDkwN9IBcEFVX3lxTE9FYXliZFMyQjA3WkVtdkhGU1BWX3lQUURZUDQ0dlQ5SFM2NHpXX2RBYnJ4dzJZQ3B4aUpXOU0wZWh2T3Iybnkzdkk0cGZ3WlpZM1ZzMWdGTS1UM2EyRmV4QzBibnlCNFRLTWtYdVcyX2k?oc=5",
+      "published": "2026-12-16T10:19:54+09:00",
+      "date": "2026-12-16",
+      "query": "LH 지구지정"
+    },
+    {
+      "id": "de52acc13d32",
+      "title": "까치산역 인근 6천 가구 도심복합사업‥LH \"지구지정 막바지\"",
+      "source": "MBC 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4xY2lMUGpIYk8zM1ZrbmE4UkZYdHUybGxTSXRabms3c0NVRi1NV3IyODRjbGU3algzOWNKbXlSRC11TGZxdlZOMTVtVW04eUtSeS1aQ1czOWxkU2dvTVZtYVVObzF1S3FRdTZoYVZ1ZTU3dHk4cEHSAXZBVV95cUxPUEd6QmpLUFFsXzZQVEdNTFlYUEhNQkNOeXQxWmMtZzhmblBlUWRvNWVLNnFsaE5EMXFQTWs3R04wTDRCcDhzcW02blZSYV8xTHlrckZPN1hpY3RWaFgybHBMekxkWEVqRDluTWVycTlpaFhhWGR3?oc=5",
+      "published": "2026-12-16T10:01:48+09:00",
+      "date": "2026-12-16",
+      "query": "LH 지구지정"
+    },
+    {
+      "id": "666c39386875",
+      "title": "호남권 반도체 국가산단 438만 평 규모로 확대… 국무회의 조성안 의결",
+      "source": "매일일보",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CSGFuZmE1aGRfUWI3ZlE5dUVyUkQyTlJYb1NPVVJQWE8tR29wRVh5Rk0wOGJ1XzdmTmlEeG1Xbmc2LUk1NTk1Yk9xclJXUElTVHlaMVdSTDFxZWJqTGNUTi02d2s?oc=5",
+      "published": "2026-12-16T10:00:17+09:00",
+      "date": "2026-12-16",
+      "query": "반도체 국가산단"
+    },
+    {
+      "id": "89d7a08df3ec",
+      "title": "'강서 국회대로' 도심복합사업 지구지정 임박…LH, 막바지 속도",
+      "source": "한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBVOTlMVXhQWjNHeUVBelZpMnZZR3dwODh2MHY2WWpzX1JVUXdRSEZYRFVZeDdEcVB0Mkh2REhjXzRvcWdwZFMzNk1aZHFKYUxET1ZxNzd4eEY1UQ?oc=5",
+      "published": "2026-12-16T09:10:00+09:00",
+      "date": "2026-12-16",
+      "query": "LH 지구지정"
+    },
+    {
+      "id": "a0b5ad5f0696",
+      "title": "확 커진 ‘호남반도체 국가산단’....1.7배 더 늘어나",
+      "source": "남해안신문",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9lMHVIdU0xNmw3ZVk1SUN5UUlqZmdLTFZhOXE4VkVzUWF4eGtERXdKd0FCYXhDTjVIbDFxeTFvZUkyWG5MWnlxM09rM2Rmc015YlBkb0pNdElETFpsVXBnNVFFR18wRTVr?oc=5",
+      "published": "2026-12-16T07:27:42+09:00",
+      "date": "2026-12-16",
       "query": "반도체 국가산단"
     },
     {
@@ -29,40 +110,13 @@
       "query": "기반시설 인가"
     },
     {
-      "id": "d1ea95dfab23",
-      "title": "호남권 반도체 국가산단 438만평 확정…민형배 \"행정적 지원 최선\"",
-      "source": "전남일보|진일보",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBseGlFSU9mLVItemVQcnlNVVdxWkZyT0llNlExSm9QTXdhS2hONl94cmpSZkNnS3RHbFd3Q2xwRDhlZTN2Q2V2TXE4R1ZUMFBIM3l6U1pzalFTN0NUUjRmTmFyNkJfY1FhYnZBQlRwRQ?oc=5",
-      "published": "2026-12-15T17:41:51+09:00",
-      "date": "2026-12-15",
-      "query": "반도체 국가산단"
-    },
-    {
-      "id": "8b7aedfefa79",
-      "title": "호남 반도체 국가산단 438만평으로 확대… 정부, 예타 면제 추진",
-      "source": "Chosunbiz",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbnBFNTJOQ0hYS0VJU1hWVnVoOFhOajh6NEZMdVppT0lITHFvVnNLdUI4QUNGcEcySkhZcWZUaTZlakFTQ1J2NnJ1Z3h3M1pEWDVGT1dqNGlGTVRiVFBSOUl5SlhSVDd4NklSQnFjX3VzZHlpWXl2Ykkwd3ZmQS12MU42d1IzZ9IBmgFBVV95cUxPbWZuNVZJTUxDTEZ6REhoYVl0ZzIzY0lUaXFNUzUxSUlUVWR0YVpiUnl2ajRPYzYtLWhGb3RuZEZFMXdFQVpNNE9LUjJ5TURzVHpKa1l5a28xR0xQVS1IcUZEaklMa0VJSUlZek9yYkRmZGlCTDZVd2RnOTRQc0tsRzB4d0RGMksyaHBsWGk5X1J0d3VNVnpNV0R3?oc=5",
-      "published": "2026-12-15T15:50:00+09:00",
-      "date": "2026-12-15",
-      "query": "반도체 국가산단"
-    },
-    {
-      "id": "1900bbbc53d2",
+      "id": "48e6914ffccf",
       "title": "국비 확보 불발에 재정난까지, 영도 청학동 도시재생사업 표류",
       "source": "부산일보",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1MZkx5VmplVDUtREZjaktfeVJyV1FkeVdVdG94dXVzMEFaTTljZmJSR01aSnJpczk5dDREdDd6WjByZHNDMVFmUlVYamNpYmtwQjNpeEtfM1NlYVl4eGo4WUMzc0UtVVlVX09kTlFsbjBibmFI?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBSa014VVpqSHlMb0E2UnhFbExqb0VrSFZVWm40d2NlUlJINWFrdEwxRzl1amdRMUdadERjZC1KdktsUUtsS284ZW15S2hEcFZHeUlnTE1QQm1PSWxNcEttYm9WOGtOYlV6MjR1TndreEQ0UzduV3lMWA?oc=5",
       "published": "2026-12-15T15:12:30+09:00",
       "date": "2026-12-15",
       "query": "도시재생 활성화계획"
-    },
-    {
-      "id": "2f05854b49a8",
-      "title": "호남권 반도체 국가산단 438만평…예타 면제도 추진",
-      "source": "서울경제TV",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE83UXFRQlhDZkhTV19kS2ZCRjZKLVJyLTV2bkFka2VVU0pNZVNNY2VvREdISXc3OUVjYXh6OWppNVRPTk1XU05qclBZR3NKcHVXOVRvQVd3aDVjZTkwUHhLdjk0ejA?oc=5",
-      "published": "2026-12-15T15:00:35+09:00",
-      "date": "2026-12-15",
-      "query": "반도체 국가산단"
     },
     {
       "id": "5977271b54ff",
@@ -74,66 +128,12 @@
       "query": "도시재생 활성화계획"
     },
     {
-      "id": "a96ede8b5fd8",
-      "title": "3기 신도시 입주 코앞인데 교통대책 93% ‘미착공’…경기도 “예타 면제 등 제도개선 시급”",
-      "source": "경기일보",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FRHJyZzNMbTFwdWsyaXVKU1QwNjZ2VnhfM0d5X2ZlamxxS0Q5cXpiR3N5SHBpRFBqekllZ1FXSjBfM2gwdHlyRWlnb2V3QnNBUDdkYnlCMmdTZEU?oc=5",
-      "published": "2026-12-13T16:47:52+09:00",
-      "date": "2026-12-13",
-      "query": "신도시 착공"
-    },
-    {
-      "id": "e82027d5515b",
-      "title": "고려대 캠퍼스 인근 안암동에 청년 창업·거주 공간 확충",
-      "source": "뉴시스",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMeGYxc1FhY2swOFZaMnRMZlhYcWlEM3ZkVHJORFpWZDg2bXZOSzU3Yi1RaEZJVDgxT3JIa2U3MHNteGpSNTNfVmluQ3A1WU9DcW1mRTFKR3dOTVRHQmJhUdIBeEFVX3lxTFBLUXFkNV9maXhQZjlHTlRzdlRsRU84NEFWTHdNRlNfczR3RDZuLWt1YUVRUEFUcERqTTUxNkRVa1pfYlZrYlBncEZhQUdRbThMOHRTS3FXZFM4dWkycnhYb1lzMWg0NU1DX1pGaGpDbWgxZzVpTmVWXw?oc=5",
-      "published": "2026-12-13T11:15:00+09:00",
-      "date": "2026-12-13",
-      "query": "도시재생 활성화계획"
-    },
-    {
-      "id": "4b8808a79847",
-      "title": "경기도 3기 신도시 입주 임박…광역교통대책 93.4% 착공도 못해",
-      "source": "경기도정신문",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE93QnRONVpyOEJEZ1dHU2tXaHk1UzQ1TUcyUVh6VG1pOWJUS1Q5aGdqMnFDMTJZMnAyTUhFUmtMblBSZWx6SFhmcGxYd0xCc09sdVlfMFhmbEFHdnZGdDQxaDhMdlZNWkE?oc=5",
-      "published": "2026-12-12T06:48:49+09:00",
-      "date": "2026-12-12",
-      "query": "신도시 착공"
-    },
-    {
-      "id": "8a1011d7f9f8",
-      "title": "내년 말 입주하는 경기도 3기 신도시… 교통대책 93% 착공 못했다",
-      "source": "조선일보",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQ2NTM0pJOVZsVndmemg3ZXhDcmt3MndfbFlxNlY2OG5BZ0h6eHlMVEh2SFJaRFBwdkFxc3A2Z3Q2S1dlRS1rOXctdVNKSzF4cWY1M055UkMzbEI3VFhvOUg0aXJjdDl1alptNEE2UUxhandVUGJZMkZycUdQQmxKeFJEcVpkQQ?oc=5",
-      "published": "2026-12-11T18:27:22+09:00",
-      "date": "2026-12-11",
-      "query": "신도시 착공"
-    },
-    {
-      "id": "9d1f62a66da9",
-      "title": "영양군, 노후주거지에 새 활력 불어넣는다…2027년 국토부 공모 도전",
-      "source": "씨원뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05RDBPSm43R0xoMWNfb2RaalFOeEw5U1oyNFBadHMtXzYtRDdVWC00M1lCZGNHSWZ5bzVSdklXaGp5MjJ0a19wYzVqQ0Q0bE5kMmhEa0VueE9MdDh6cXpsREs0R1VTZ0k?oc=5",
-      "published": "2026-12-11T18:21:47+09:00",
-      "date": "2026-12-11",
-      "query": "도시재생 활성화계획"
-    },
-    {
-      "id": "0ffede02113d",
-      "title": "입주 다가오는 3기 신도시…교통대책 93% 착공도 못해",
-      "source": "인천일보",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5MRlJFMDRBekZPZ0tLa3I4MEZZX29OYjZxZlBkWTZZVG1tdWlDeVkxN21sU00tWFYxaDQtLUo5N1JnQkZucjV5c0x0U0R6LTQ1UFhWQk05TjVvcFIwRHl1X1YzZDJaSFpLVzVVTnk2alU?oc=5",
-      "published": "2026-12-11T17:36:00+09:00",
-      "date": "2026-12-11",
-      "query": "신도시 착공"
-    },
-    {
-      "id": "e3e53f2b1441",
-      "title": "(수정)“경기도 주요 3기 신도시 교통대책 93% 착공 전… ‘선교통·후입주’ 위한 제도개선 필요”",
-      "source": "경기도뉴스포털",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZU5rNkgxbFZTV0NyYkJGTHZiU0ZLT0Y5anlieWpHUXcwYWZCMEJQeGMyem0zUG5jOW56ZnUyTFpHT0RQUDJUOWUtN3ZUMzh4N0dNbmZLV0pncTJnRk9wSC11U3NiLTdGWHR4NExDZTZ6TnRfZzFwNFRVdnRsOGN5YnJ5ek0?oc=5",
-      "published": "2026-12-11T13:25:31+09:00",
-      "date": "2026-12-11",
+      "id": "a8540f546448",
+      "title": "3기 신도시 입주 코앞인데 교통대책 93% 미착공…‘베드타운’ 우려",
+      "source": "보건환경신문",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBucFYtMGFxZFFSblNSSGkyS3NfSDczdG5FZXMtQkZfMHFULVpLRkFEYlhMUWZQTjBpTlRDc1pHdGR4a3dHTE9OamhIR3ZFamV4Q1pJLUtuSEhmakdMWV9NUk1fV01DcDdNMlpJ0gFuQVVfeXFMT2FmOU5Uc21MWlAwa3VzLTVadnFuc0hSWGRCeE1zaGZaR213YVhyQXFka1haa2ZPc1BxeHk5NlBHNXVabkZvcEYtWHFDNm1sSTVPaVZRc0UyUlNmVnpFNDJIZmNsQ0FXcnpQdDFaSGc?oc=5",
+      "published": "2026-12-14T05:02:32+09:00",
+      "date": "2026-12-14",
       "query": "신도시 착공"
     }
   ]

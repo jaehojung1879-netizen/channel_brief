@@ -1,20 +1,32 @@
 {
-  "updated_at": "2026-12-16T00:37:48.011544+09:00",
+  "updated_at": "2026-12-16T18:36:11.587814+09:00",
   "headline": {
-    "id": "8a1a8e67c670",
-    "title": "5대 은행, 내년 2월까지 영업점 37곳 통폐합…우리은행 19곳 최다 By 알파경제 alphabiz",
-    "source": "Investing.com 한국어",
-    "summary": "5대 은행, 내년 2월까지 영업점 37곳 통폐합…우리은행 19곳 최다 By 알파경제 alphabiz Investing.com 한국어",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80dEpzZ3NJZlFXcFB0RHFpXzg4VGdtRE95cjNtNlYydHROREd3aEtTWUpIdUtKcVQ3RHUzdlAtT09QSTV5TGFVN3JnUGVfQWtfVVdZUGFhZHZDNENmWDZXRndGeW1nZk81Nkc1cU9zU3k?oc=5",
-    "published": "2026-12-15T20:13:00+09:00",
+    "id": "ddf4cceb54d7",
+    "title": "연말부터 은행 지점 37곳 사라진다…해외점포까지 '다이어트'",
+    "source": "연합인포맥스",
+    "summary": "연말부터 은행 지점 37곳 사라진다…해외점포까지 '다이어트' 연합인포맥스",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9YSHpvcGMtNHFWeFRyZUpJel82d1ZiWnNhdF85SFlKVHhzSWprZDVIeXFGd0tBME1uRzl5aWMyanUzMUlUSkczUzFYSTRmWFJwVDRvek1xNjg1Uzd3RHVmakp1d016dzROQnBPTERJbGE?oc=5",
+    "published": "2026-12-13T08:10:14+09:00",
     "query": "은행 점포",
     "engine": "google",
-    "rank": 2,
-    "_score": 26.0,
+    "rank": 1,
+    "_score": 21.0,
     "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
   },
   "categories": {
     "branch_news": [
+      {
+        "id": "8a1a8e67c670",
+        "title": "5대 은행, 내년 2월까지 영업점 37곳 통폐합…우리은행 19곳 최다 By 알파경제 alphabiz",
+        "source": "Investing.com 한국어",
+        "summary": "5대 은행, 내년 2월까지 영업점 37곳 통폐합…우리은행 19곳 최다 By 알파경제 alphabiz Investing.com 한국어",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80dEpzZ3NJZlFXcFB0RHFpXzg4VGdtRE95cjNtNlYydHROREd3aEtTWUpIdUtKcVQ3RHUzdlAtT09QSTV5TGFVN3JnUGVfQWtfVVdZUGFhZHZDNENmWDZXRndGeW1nZk81Nkc1cU9zU3k?oc=5",
+        "published": "2026-12-15T20:13:00+09:00",
+        "query": "은행 점포",
+        "engine": "google",
+        "rank": 3,
+        "ai_summary": ""
+      },
       {
         "id": "2f6a4d319c38",
         "title": "점포 없는 은행 10년…인터넷은행 대면영업·기업대출 규제 손보나",
@@ -24,7 +36,7 @@
         "published": "2026-12-15T17:37:15+09:00",
         "query": "은행 점포",
         "engine": "google",
-        "rank": 4,
+        "rank": 8,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
@@ -36,8 +48,8 @@
         "published": "2026-12-15T16:37:35+09:00",
         "query": "은행 점포",
         "engine": "google",
-        "rank": 1,
-        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+        "rank": 6,
+        "ai_summary": ""
       },
       {
         "id": "8c965c7cb9dd",
@@ -48,7 +60,7 @@
         "published": "2026-12-15T16:18:50+09:00",
         "query": "은행 점포",
         "engine": "google",
-        "rank": 3,
+        "rank": 5,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
@@ -60,7 +72,7 @@
         "published": "2026-12-15T15:16:10+09:00",
         "query": "은행 점포",
         "engine": "google",
-        "rank": 6,
+        "rank": 9,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
@@ -84,43 +96,7 @@
         "published": "2026-12-14T10:59:24+09:00",
         "query": "은행 점포",
         "engine": "google",
-        "rank": 8,
-        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-      },
-      {
-        "id": "5a22ca4d0003",
-        "title": "KB금융, 스타트업과 기술 실증 31건 진행…“영업점 입지 분석부터 AI 신탁까지 사업화 검증”",
-        "source": "헤럴드경제 미주판",
-        "summary": "KB금융, 스타트업과 기술 실증 31건 진행…“영업점 입지 분석부터 AI 신탁까지 사업화 검증” 헤럴드경제 미주판",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tY3BNSmNXUjBiM1ZwNmwxSHV3cHMtdDVVbTh5cXN3SkF3M2d5TUdaS1JsOFpQX04tVWUtbHZqeGNRTjdYdjJPUDlKbjlqT1Y3SjduZkFMcVViMnFsVHBudA?oc=5",
-        "published": "2026-12-13T16:20:00+09:00",
-        "query": "은행 영업점",
-        "engine": "google",
-        "rank": 14,
-        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-      },
-      {
-        "id": "ddf4cceb54d7",
-        "title": "연말부터 은행 지점 37곳 사라진다…해외점포까지 '다이어트'",
-        "source": "연합인포맥스",
-        "summary": "연말부터 은행 지점 37곳 사라진다…해외점포까지 '다이어트' 연합인포맥스",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9YSHpvcGMtNHFWeFRyZUpJel82d1ZiWnNhdF85SFlKVHhzSWprZDVIeXFGd0tBME1uRzl5aWMyanUzMUlUSkczUzFYSTRmWFJwVDRvek1xNjg1Uzd3RHVmakp1d016dzROQnBPTERJbGE?oc=5",
-        "published": "2026-12-13T08:10:14+09:00",
-        "query": "은행 점포",
-        "engine": "google",
-        "rank": 5,
-        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-      },
-      {
-        "id": "9375c5a56498",
-        "title": "[이슈] 은행 영업점·ATM 감소···오프라인 금융망 축소 현실화",
-        "source": "데이터솜",
-        "summary": "[이슈] 은행 영업점·ATM 감소···오프라인 금융망 축소 현실화 데이터솜",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxWmZwelVCc2UzdXFPV3AweEwzME1JR0RkSTBRMEdBTGlBNENxTXloR1pMM3pwX3BIUjJOalFLalFaOG0tcG5JVlFueVRFQkV2WTlDZnpuTXBCQXNlSFZtc2JmQmNjZUhaaGFoU9IBcEFVX3lxTE9DVnVCNHpzTTZuREpxSXc3bXZwSEExTXJSN1hscDY5SGpCaVYyQlZfZHNBdmpaV21EbW1Pbm9iczRWb3FMWUR3VG1DZEZUTW5pM0UxTWE5ei1USWtfSzEwWElnMm5FMW9FSFpOOEJ3ME4?oc=5",
-        "published": "2026-12-11T07:59:00+09:00",
-        "query": "은행 점포",
-        "engine": "google",
-        "rank": 9,
+        "rank": 2,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       }
     ],
@@ -139,15 +115,15 @@
     ],
     "shinhan_news": [
       {
-        "id": "a145ed65ae5f",
-        "title": "은행 순익 10% 늘 때 해외법인은 '주춤'…신한은행, 우즈벡서 돌파구 찾는다",
-        "source": "위키리크스한국",
-        "summary": "은행 순익 10% 늘 때 해외법인은 '주춤'…신한은행, 우즈벡서 돌파구 찾는다 위키리크스한국",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzSWQycU81cTFZVFpjTktOV0lZZmd0dXNKcWFZUUQ2aGRyMzdoZldXNWk1cVhqcVAwcFZEUmdRelNzeWxfWTZnNmc0Y2xNSUpzU0VaUmkyTjlVWHR5VFFNcnp0TnZ5eWdPcnJhelN4RzU?oc=5",
-        "published": "2026-12-15T17:45:00+09:00",
-        "query": "신한은행 점포",
+        "id": "20e3a2b5ecde",
+        "title": "신한은행, ‘도전 연금벨’ 개최…퇴직연금 전문성 강화",
+        "source": "아시아투데이",
+        "summary": "신한은행, ‘도전 연금벨’ 개최…퇴직연금 전문성 강화 아시아투데이",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9IU3JfQmhOYmxzWmNKU25lYkNjVDkxMC1zZWo0MXhsYkR3NzJPeFFqR05xQXg4eEZuVHhHR3I4a2FSSENLRi12c2pmU19SSnBRNUJleUREQXlJdTFQV3BrTWw3cnViMGxuaHVXdG53?oc=5",
+        "published": "2026-12-16T10:47:20+09:00",
+        "query": "신한은행 지점",
         "engine": "google",
-        "rank": 3,
+        "rank": 2,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
@@ -194,7 +170,7 @@
         "published": "2026-12-10T16:30:23+09:00",
         "query": "신한은행 영업점",
         "engine": "google",
-        "rank": 7,
+        "rank": 10,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
