@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-12-16T18:37:37.224065+09:00",
+  "updated_at": "2026-12-17T10:55:30.282551+09:00",
   "items": [
+    {
+      "id": "395c3f4b203a",
+      "title": "성남시, 은행2 도시재생활성화지역 해제 추진…22일 주민공청회",
+      "source": "산경일보",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93MFM2cXUzRHNxMVRqM3RMYWNFYU9PZnl2eVUySWZiWEtVM2ZTekFkQkhld3ZtMXBDOXhKeUNNWExMMXd3RWEyNWNnczU2RnRzcWFyd2llRUg5WGRzcW1sYjA4TGdDNWl1TmgzblpubVg?oc=5",
+      "published": "2026-12-17T10:07:12+09:00",
+      "date": "2026-12-17",
+      "query": "도시재생 활성화계획"
+    },
+    {
+      "id": "4cc531c3cb2d",
+      "title": "성남시, 은행2 도시재생활성화지역 해제 위한 전략계획 변경 추진",
+      "source": "매일일보",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tTUZhM0pSOXhIYTB3OGE5emxsWFNmOTFoaGYyS25SZnNIUExieHpGVzlOZzFkZ0YtYWRHNDFkOTEzTkxKa2FJQnp6UjIwUmd6amQtUHQycEFWNFBWUWdOMkd2djY?oc=5",
+      "published": "2026-12-17T09:00:00+09:00",
+      "date": "2026-12-17",
+      "query": "도시재생 활성화계획"
+    },
+    {
+      "id": "da20cce41b06",
+      "title": "호남 반도체 국가산단 75% 확대…예타 면제도 추진",
+      "source": "Tbc.co.kr",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZXdPQ0xTdmpvcENMWExxcHVtcW1JWFpGMU8wQWh1elFxZ3Y0QWkxSkpJVEpQaVQ5cHJzclNmNGZhRGFVQmlUa0M2LWxmcktBUUdvaGhZRWlsWnk1WXA0YlZzMG5hWFhKUzZDVjNFQmI2SU56S0d0eWN2MW1ybWEwRzRhUHlKdw?oc=5",
+      "published": "2026-12-17T08:44:20+09:00",
+      "date": "2026-12-17",
+      "query": "반도체 국가산단"
+    },
+    {
+      "id": "478b33e80d3c",
+      "title": "LH, 강서 국회대로 인근 5973가구 도심복합사업 지구지정 추진",
+      "source": "서울경제TV",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9vUmdBM09YUkllc3MyT1JPQ203R0MwaWdhbEIyZkUzZ3QzZzJUclRzbmE0cEJfNW00bnBQOHBsUmUteFEwbUNpWG5ZREItUnBTdUlxTWZzUlNMVlFlYk5MVmt5RWc?oc=5",
+      "published": "2026-12-17T08:42:34+09:00",
+      "date": "2026-12-17",
+      "query": "LH 지구지정"
+    },
+    {
+      "id": "bb9dcc0a8cd2",
+      "title": "철도망 확충부터 반도체 국가산단 착공까지…용인시 ‘올해의 뉴스’ 뽑는다",
+      "source": "데일리엔뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJN0d3V3Zibm0zLVhONkFURTZVMW1wS3VEUFNidUcydHN3NUtBTVZoMEItdHVGNnl2dUdoRGJnRURXRVp4bG53NzBCMkhlRV95Q0hxY0pNaGdBQQ?oc=5",
+      "published": "2026-12-17T08:17:45+09:00",
+      "date": "2026-12-17",
+      "query": "반도체 국가산단"
+    },
+    {
+      "id": "eb7db54eab98",
+      "title": "“골목 정비론 한계” 성남시 은행2동, 도시재생 접고 재개발 길 연다",
+      "source": "아시아경제",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5EU21BZGlSVlAtVFhNR3dTR1RRMmVXc2lZRFg5a2cxdlE0em5DR0lWM01Ha25rZllDRDZzUEV3RllIQ282RUNLOXFQVzFzR1RVeHpsWkZjUVRLMEFDVG1XOQ?oc=5",
+      "published": "2026-12-17T07:16:41+09:00",
+      "date": "2026-12-17",
+      "query": "도시재생 활성화계획"
+    },
     {
       "id": "0e9f0648c8a5",
       "title": "\"용인 반도체 산단에만 10GW\"…12차 전기본 지연에 전력망 확충 촉구",
@@ -20,29 +74,20 @@
       "query": "반도체 국가산단"
     },
     {
-      "id": "0deb8fe58f75",
-      "title": "서울 강서 화곡동에 5973가구 공급…LH, 도심복합사업 지구지정 막바지",
-      "source": "이투데이",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBuVklQTjJ6VDBreWxmcEh3NDJlNGh0WktQdXRXa1d3Nkl3SmhNNjJQMnh3VXhwS2NmWUNjSnNTNHJGNkk5YTBLMGNTY0c4MnV4QnBucQ?oc=5",
-      "published": "2026-12-16T12:25:00+09:00",
+      "id": "be8038819cc6",
+      "title": "호남 반도체 국가산단 438만평으로 확대…국무회의 의결",
+      "source": "에너지경제신문",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GamNoM3pxSll5YnlqSWdULTNfbjlHRXdBX2JuNUl2TGt1MTlyMnVsVFhVOFg4YWhSOTYzX3lybTJNX0ROc1pXWGNyaDVTU3VpQ2dtQVlVSEREV2s?oc=5",
+      "published": "2026-12-16T12:53:48+09:00",
       "date": "2026-12-16",
-      "query": "LH 지구지정"
+      "query": "반도체 국가산단"
     },
     {
-      "id": "1da93bbbff9f",
-      "title": "안암동 캠퍼스타운, 창업에서 지역 정착까지…서울시, 청년 창업·주거공간 확충",
-      "source": "고령자주택신문",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1KNnJRUzUxbVhwZENMQm5DanFLamdSeTV2c2xLQTlqblN1OC1zLTBIbThEQlFWNm5Gc0d6ZmV4TkpEbU54Z1VNdWhnejdMVVlGOFVndTU4SFdJd1BBbnV2MVYtZUl6X19Ga2laUkw5aXJLUQ?oc=5",
-      "published": "2026-12-16T11:30:56+09:00",
-      "date": "2026-12-16",
-      "query": "도시재생 활성화계획"
-    },
-    {
-      "id": "25cc2cbd7120",
-      "title": "까치산역 인근에 6000가구 공급… LH \"지구지정 마지막 절차\"",
-      "source": "머니투데이",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1MVVdlU0pYczUyM0xjUEhLMlVpNDY1dXNTTHFBR1l3dEN1WjdoLVF4REZEdHk5STlmMVhsaE9sRGF4Q1hTeWZMV3BfRUlWemR0a3BERUtwUEFnT2ZRVFBKaUluek1BWmxRN3fSAW9BVV95cUxNblRlOGNySFVoM0tzN3AyU18xbHBLQXlvUU9pdUd3ZFNvNTFzdmRzNnhXVGtPdkpDWmZvTXZ0aEdsdTV1ZjFzSll2TVQ1Yi1aa2M2OV9KYlBXUDYwVy1HdzB1MEpJWFQ5bk0wTVVxRVE?oc=5",
-      "published": "2026-12-16T10:38:33+09:00",
+      "id": "91b34dff7299",
+      "title": "강서 국회대로 인근 도심복합사업 지구지정 앞둬…LH, 막바지 절차 속도",
+      "source": "매일일보",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBSNm5BTTZJdWRNbERSSzZ1WkxxS01PRl9jRXpOUE02RFRfVWFzN2RoWGVINnpxZGRqN05ZTGxNMW83RFBnUC11YnlVeUVxRFlJTDV0R0x3UzUyYnl6ZzRjd1RBYzg?oc=5",
+      "published": "2026-12-16T12:38:37+09:00",
       "date": "2026-12-16",
       "query": "LH 지구지정"
     },
@@ -65,15 +110,6 @@
       "query": "LH 지구지정"
     },
     {
-      "id": "666c39386875",
-      "title": "호남권 반도체 국가산단 438만 평 규모로 확대… 국무회의 조성안 의결",
-      "source": "매일일보",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CSGFuZmE1aGRfUWI3ZlE5dUVyUkQyTlJYb1NPVVJQWE8tR29wRVh5Rk0wOGJ1XzdmTmlEeG1Xbmc2LUk1NTk1Yk9xclJXUElTVHlaMVdSTDFxZWJqTGNUTi02d2s?oc=5",
-      "published": "2026-12-16T10:00:17+09:00",
-      "date": "2026-12-16",
-      "query": "반도체 국가산단"
-    },
-    {
       "id": "89d7a08df3ec",
       "title": "'강서 국회대로' 도심복합사업 지구지정 임박…LH, 막바지 속도",
       "source": "한국경제",
@@ -81,24 +117,6 @@
       "published": "2026-12-16T09:10:00+09:00",
       "date": "2026-12-16",
       "query": "LH 지구지정"
-    },
-    {
-      "id": "a0b5ad5f0696",
-      "title": "확 커진 ‘호남반도체 국가산단’....1.7배 더 늘어나",
-      "source": "남해안신문",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9lMHVIdU0xNmw3ZVk1SUN5UUlqZmdLTFZhOXE4VkVzUWF4eGtERXdKd0FCYXhDTjVIbDFxeTFvZUkyWG5MWnlxM09rM2Rmc015YlBkb0pNdElETFpsVXBnNVFFR18wRTVr?oc=5",
-      "published": "2026-12-16T07:27:42+09:00",
-      "date": "2026-12-16",
-      "query": "반도체 국가산단"
-    },
-    {
-      "id": "d3e05b437827",
-      "title": "호남 반도체 국가산단 438만평으로 확대…예타 면제 추진",
-      "source": "전자신문",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1SWjk0ZmR3NnJCY2pvWFpqN3hnR3hZMzd3T1NISHQtVmI5WWdLaHJSQUNPZEUzalR0a21keWV5MFluS3V0OTNhLWZ5a2ZSUQ?oc=5",
-      "published": "2026-12-15T19:09:44+09:00",
-      "date": "2026-12-15",
-      "query": "반도체 국가산단"
     },
     {
       "id": "eee56cc2bd75",
@@ -117,24 +135,6 @@
       "published": "2026-12-15T15:12:30+09:00",
       "date": "2026-12-15",
       "query": "도시재생 활성화계획"
-    },
-    {
-      "id": "5977271b54ff",
-      "title": "안암 캠퍼스타운, 창업공간 늘리고 '스타트업 하우징' 2027년 입주",
-      "source": "어반톡",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9QajBvQnZscUFIY0IwRHFnY2lMMG9jNHVRNUx6Q0dYMGkyM1A2UGgyN2dYY1N2VTN1N3VRcUxaTWEyZW5hWEk5ZWhKYTFWeFAxRllEdWJ3?oc=5",
-      "published": "2026-12-14T11:10:38+09:00",
-      "date": "2026-12-14",
-      "query": "도시재생 활성화계획"
-    },
-    {
-      "id": "a8540f546448",
-      "title": "3기 신도시 입주 코앞인데 교통대책 93% 미착공…‘베드타운’ 우려",
-      "source": "보건환경신문",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBucFYtMGFxZFFSblNSSGkyS3NfSDczdG5FZXMtQkZfMHFULVpLRkFEYlhMUWZQTjBpTlRDc1pHdGR4a3dHTE9OamhIR3ZFamV4Q1pJLUtuSEhmakdMWV9NUk1fV01DcDdNMlpJ0gFuQVVfeXFMT2FmOU5Uc21MWlAwa3VzLTVadnFuc0hSWGRCeE1zaGZaR213YVhyQXFka1haa2ZPc1BxeHk5NlBHNXVabkZvcEYtWHFDNm1sSTVPaVZRc0UyUlNmVnpFNDJIZmNsQ0FXcnpQdDFaSGc?oc=5",
-      "published": "2026-12-14T05:02:32+09:00",
-      "date": "2026-12-14",
-      "query": "신도시 착공"
     }
   ]
 }
