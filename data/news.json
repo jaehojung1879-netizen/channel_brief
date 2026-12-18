@@ -1,20 +1,56 @@
 {
-  "updated_at": "2026-12-17T10:54:15.399836+09:00",
+  "updated_at": "2026-12-18T09:57:02.879611+09:00",
   "headline": {
-    "id": "9190baa392fb",
-    "title": "새해에도 은행 점포 줄줄이 문 닫는다…5대 은행 37곳 통폐합",
-    "source": "뉴시스",
-    "summary": "새해에도 은행 점포 줄줄이 문 닫는다…5대 은행 37곳 통폐합 뉴시스",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXemtaZjhnM2NadmlDWWdJUFBaNHY4N2tLWG51WTJEa0xTWWJMSTZJQzgwVkFZSGlhcVFsVGp4aGdWR2dVazNaVENuZGlfV2RYb3pSZ2k2eTNvWm40THRXS9IBeEFVX3lxTFBlU3dVLVFRT0VSTnZTUUREaTQ2clhoYk5MVjlROFRGcmMyUW9ZUXd4WDdOWmJfSjRFOXYzVFRkaFZFN1NrbEU3ZHFLOWRrTUt2YS0xMkJBWi12MWlBSzZHY0Y1T0ZGR2NjLXJObk9ibkZpYkREN2F5Uw?oc=5",
-    "published": "2026-12-14T10:59:24+09:00",
+    "id": "14e38ae337e5",
+    "title": "은행권, 점포 '디지털 리모델링' 경쟁 심화…영업점 IT 투자 확대",
+    "source": "전자신문",
+    "summary": "은행권, 점포 '디지털 리모델링' 경쟁 심화…영업점 IT 투자 확대 전자신문",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9KVUFyYUxOUHQwU2lIbS1TVk9rLXgwbVcxMjREYl90VGF2T2ozOGtXdUFOYmwtZHJCQTNacFlKOTJ4QWlOTklIMXIxckZTdw?oc=5",
+    "published": "2026-12-17T13:23:56+09:00",
     "query": "은행 점포",
     "engine": "google",
-    "rank": 3,
-    "_score": 22.0,
+    "rank": 2,
+    "_score": 21.0,
     "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
   },
   "categories": {
     "branch_news": [
+      {
+        "id": "2269ec07a86e",
+        "title": "‘점포 감축’ 넘어 ‘AI 세대교체’로…은행권 희망퇴직, 달라진 풍경은",
+        "source": "이코노미스트",
+        "summary": "‘점포 감축’ 넘어 ‘AI 세대교체’로…은행권 희망퇴직, 달라진 풍경은 이코노미스트",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5kS08xazVWYUp6aWJrSnBtRmNrTnVhZnowOWE0UFVHaWRfd0Nrby1wY0M3OXltLXBjdEdnS3JxbVVhTC1JdUlJaG9kalNLRnFWbS1NOGFMSFFlSGk4b0lVOHBB?oc=5",
+        "published": "2026-12-17T16:03:00+09:00",
+        "query": "은행 점포",
+        "engine": "google",
+        "rank": 3,
+        "ai_summary": ""
+      },
+      {
+        "id": "a0ed7bc2ef7e",
+        "title": "은행권, 직원 줄고 점포 닫아도 관리비 늘어…고정비 감축 '과제'",
+        "source": "데일리한국",
+        "summary": "은행권, 직원 줄고 점포 닫아도 관리비 늘어…고정비 감축 '과제' 데일리한국",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBydm9YcjNkUVZvVzFUVnRqUzJZYkFXTWdrcHFELWxCRTZIV0d5TkZETUh5ZjdpX2lIRkw5emdfOTZWanNSLXhsdEVoR1NtWEUtOF9UV1FGNU5jTkpZZzBGSUY3R2xGMnlyU0NvZlFya9IBc0FVX3lxTE0tTmFHSGFWNVl6elJEcjYzWG91c2pId3c5akxNVjJaWW5Id1QtbVJ4UXY0TnFzVXR5dUNwdERUckdLRFRjZjczQzdxbGplTGNWRVh3T1JpUHJNMzhrRThablE4aENXN0lENzZFNzE0RTlROVk?oc=5",
+        "published": "2026-12-17T15:29:31+09:00",
+        "query": "은행 점포",
+        "engine": "google",
+        "rank": 7,
+        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+      },
+      {
+        "id": "59ab5e12efc3",
+        "title": "영업점 인력·신입 채용 동시 축소…은행권 희망퇴직 본격화",
+        "source": "매일일보",
+        "summary": "영업점 인력·신입 채용 동시 축소…은행권 희망퇴직 본격화 매일일보",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5SSV9NcUhsNWFYUWFJSWFWNmxFckd6MWhTeFFBUDI2VHpVMmxLeHdHLXVad05lWllEVTJLWnRxSmpyN3BPb09pb1dUN3NkLS0wMm9VYlRXM3BIT1NhclJXemVhdFI?oc=5",
+        "published": "2026-12-17T13:38:20+09:00",
+        "query": "은행 영업점",
+        "engine": "google",
+        "rank": 3,
+        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+      },
       {
         "id": "8a1a8e67c670",
         "title": "5대 은행, 내년 2월까지 영업점 37곳 통폐합…우리은행 19곳 최다 By 알파경제 alphabiz",
@@ -36,8 +72,8 @@
         "published": "2026-12-15T17:37:15+09:00",
         "query": "은행 점포",
         "engine": "google",
-        "rank": 6,
-        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+        "rank": 9,
+        "ai_summary": ""
       },
       {
         "id": "2d04cde80a3c",
@@ -48,7 +84,7 @@
         "published": "2026-12-15T16:37:35+09:00",
         "query": "은행 점포",
         "engine": "google",
-        "rank": 2,
+        "rank": 4,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
@@ -60,20 +96,8 @@
         "published": "2026-12-15T16:18:50+09:00",
         "query": "은행 점포",
         "engine": "google",
-        "rank": 4,
-        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-      },
-      {
-        "id": "ed2fd7e1d7a0",
-        "title": "\"해외법인 직접 감독체계 없다\"…은행 동남아 점포 AML 감독, 지적 1년째 제자리",
-        "source": "녹색경제신문",
-        "summary": "\"해외법인 직접 감독체계 없다\"…은행 동남아 점포 AML 감독, 지적 1년째 제자리 녹색경제신문",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qclVlU0pIMWlHenZRZGlzTk40QWVwMmc4ZDlJQkNvTzhQMi1XdUVPUzVPaTE0QWVhNkhOSUlSSzFMQXFmUzR4bm1ORFktZU05QTJya01wRFRsY0VmenJYa19MT01fMGxS?oc=5",
-        "published": "2026-12-15T15:16:10+09:00",
-        "query": "은행 점포",
-        "engine": "google",
-        "rank": 8,
-        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+        "rank": 6,
+        "ai_summary": ""
       },
       {
         "id": "d40316e88112",
@@ -84,72 +108,24 @@
         "published": "2026-12-15T11:19:54+09:00",
         "query": "은행 점포",
         "engine": "google",
-        "rank": 9,
+        "rank": 11,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
-        "id": "ddf4cceb54d7",
-        "title": "연말부터 은행 지점 37곳 사라진다…해외점포까지 '다이어트'",
-        "source": "연합인포맥스",
-        "summary": "연말부터 은행 지점 37곳 사라진다…해외점포까지 '다이어트' 연합인포맥스",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9YSHpvcGMtNHFWeFRyZUpJel82d1ZiWnNhdF85SFlKVHhzSWprZDVIeXFGd0tBME1uRzl5aWMyanUzMUlUSkczUzFYSTRmWFJwVDRvek1xNjg1Uzd3RHVmakp1d016dzROQnBPTERJbGE?oc=5",
-        "published": "2026-12-13T08:10:14+09:00",
+        "id": "9190baa392fb",
+        "title": "새해에도 은행 점포 줄줄이 문 닫는다…5대 은행 37곳 통폐합",
+        "source": "뉴시스",
+        "summary": "새해에도 은행 점포 줄줄이 문 닫는다…5대 은행 37곳 통폐합 뉴시스",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXemtaZjhnM2NadmlDWWdJUFBaNHY4N2tLWG51WTJEa0xTWWJMSTZJQzgwVkFZSGlhcVFsVGp4aGdWR2dVazNaVENuZGlfV2RYb3pSZ2k2eTNvWm40THRXS9IBeEFVX3lxTFBlU3dVLVFRT0VSTnZTUUREaTQ2clhoYk5MVjlROFRGcmMyUW9ZUXd4WDdOWmJfSjRFOXYzVFRkaFZFN1NrbEU3ZHFLOWRrTUt2YS0xMkJBWi12MWlBSzZHY0Y1T0ZGR2NjLXJObk9ibkZpYkREN2F5Uw?oc=5",
+        "published": "2026-12-14T10:59:24+09:00",
         "query": "은행 점포",
         "engine": "google",
-        "rank": 1,
+        "rank": 8,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       }
     ],
-    "policy_news": [
-      {
-        "id": "ed2fd7e1d7a0",
-        "title": "\"해외법인 직접 감독체계 없다\"…은행 동남아 점포 AML 감독, 지적 1년째 제자리",
-        "source": "녹색경제신문",
-        "summary": "\"해외법인 직접 감독체계 없다\"…은행 동남아 점포 AML 감독, 지적 1년째 제자리 녹색경제신문",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qclVlU0pIMWlHenZRZGlzTk40QWVwMmc4ZDlJQkNvTzhQMi1XdUVPUzVPaTE0QWVhNkhOSUlSSzFMQXFmUzR4bm1ORFktZU05QTJya01wRFRsY0VmenJYa19MT01fMGxS?oc=5",
-        "published": "2026-12-15T15:16:10+09:00",
-        "query": "금감원 점포",
-        "engine": "google",
-        "rank": 1
-      }
-    ],
+    "policy_news": [],
     "shinhan_news": [
-      {
-        "id": "5ba73e4da1d7",
-        "title": "신한은행 '연금벨' 퀴즈대회…직원 4500여명 참여",
-        "source": "코리아리포트",
-        "summary": "신한은행 '연금벨' 퀴즈대회…직원 4500여명 참여 코리아리포트",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBNcDdMbmtBWkFGY2IxVHh2NXVHcmZndVBmNXphUHcwSnh4eTlIQlpaNU5PWnU2dDlZUlFkZHRlNktTT2JCNXloMkFKQUJVWVFzTjJuUEhfOTR6WkNTcE9mT01RWHNGdFZjaTFlUW1IS0E?oc=5",
-        "published": "2026-12-17T00:00:43+09:00",
-        "query": "신한은행 영업점",
-        "engine": "google",
-        "rank": 3,
-        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-      },
-      {
-        "id": "20e3a2b5ecde",
-        "title": "신한은행, ‘도전 연금벨’ 개최…퇴직연금 전문성 강화",
-        "source": "아시아투데이",
-        "summary": "신한은행, ‘도전 연금벨’ 개최…퇴직연금 전문성 강화 아시아투데이",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9IU3JfQmhOYmxzWmNKU25lYkNjVDkxMC1zZWo0MXhsYkR3NzJPeFFqR05xQXg4eEZuVHhHR3I4a2FSSENLRi12c2pmU19SSnBRNUJleUREQXlJdTFQV3BrTWw3cnViMGxuaHVXdG53?oc=5",
-        "published": "2026-12-16T10:47:20+09:00",
-        "query": "신한은행 지점",
-        "engine": "google",
-        "rank": 6,
-        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-      },
-      {
-        "id": "a145ed65ae5f",
-        "title": "은행 순익 10% 늘 때 해외법인은 '주춤'…신한은행, 우즈벡서 돌파구 찾는다",
-        "source": "위키리크스한국",
-        "summary": "은행 순익 10% 늘 때 해외법인은 '주춤'…신한은행, 우즈벡서 돌파구 찾는다 위키리크스한국",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzSWQycU81cTFZVFpjTktOV0lZZmd0dXNKcWFZUUQ2aGRyMzdoZldXNWk1cVhqcVAwcFZEUmdRelNzeWxfWTZnNmc0Y2xNSUpzU0VaUmkyTjlVWHR5VFFNcnp0TnZ5eWdPcnJhelN4RzU?oc=5",
-        "published": "2026-12-15T17:45:00+09:00",
-        "query": "신한은행 점포",
-        "engine": "google",
-        "rank": 9,
-        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-      },
       {
         "id": "8c965c7cb9dd",
         "title": "신한은행, 영업점 서비스 AI로 분석해 개선하고 확인",
@@ -160,18 +136,6 @@
         "query": "신한은행 영업점",
         "engine": "google",
         "rank": 1
-      },
-      {
-        "id": "63d9052f917b",
-        "title": "최우수 7곳→1곳 되는 지역재투자 평가…'양호' 신한은행 \"실적 늘어도 등급 안 오를 수 있다\"",
-        "source": "녹색경제신문",
-        "summary": "최우수 7곳→1곳 되는 지역재투자 평가…'양호' 신한은행 \"실적 늘어도 등급 안 오를 수 있다\" 녹색경제신문",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9xRjV6UU52V2swYndpcE5nWjJoeXNPSlU0WTZWLWhLT2kyc1RNWUhuNHN5MlIwLW1ldkEycW96ZkFFbm1qRGk3cVEzRlNyODZXRXJXOXVQRmx6THNLNVhtOFhfVkVsSDVa?oc=5",
-        "published": "2026-12-14T17:01:22+09:00",
-        "query": "신한은행 영업점",
-        "engine": "google",
-        "rank": 7,
-        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
         "id": "b196b4ebcdea",
@@ -183,18 +147,6 @@
         "query": "신한은행 영업점",
         "engine": "google",
         "rank": 2,
-        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-      },
-      {
-        "id": "2e665687aadf",
-        "title": "신한은행, 고금리 차주 이자 부담 100억 경감",
-        "source": "뉴스포스트",
-        "summary": "신한은행, 고금리 차주 이자 부담 100억 경감 뉴스포스트",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DRHI1OUx2V2xNenQyMXBuLXRxUFpXRDk3bWRnSUJmX1lhMjdpNjItWU4xNEIzOF8wWUZzeGF6UzBIN0xnNWNJSWRpUFZLQUEtS0ZfdE9zbjgxMXR1MFdqcFRyWDFkc1NvV1E?oc=5",
-        "published": "2026-12-10T16:30:23+09:00",
-        "query": "신한은행 영업점",
-        "engine": "google",
-        "rank": 12,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       }
     ]
