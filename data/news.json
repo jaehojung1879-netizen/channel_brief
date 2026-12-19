@@ -1,20 +1,68 @@
 {
-  "updated_at": "2026-12-18T09:57:02.879611+09:00",
+  "updated_at": "2026-12-19T09:51:35.232367+09:00",
   "headline": {
-    "id": "14e38ae337e5",
-    "title": "은행권, 점포 '디지털 리모델링' 경쟁 심화…영업점 IT 투자 확대",
-    "source": "전자신문",
-    "summary": "은행권, 점포 '디지털 리모델링' 경쟁 심화…영업점 IT 투자 확대 전자신문",
-    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9KVUFyYUxOUHQwU2lIbS1TVk9rLXgwbVcxMjREYl90VGF2T2ozOGtXdUFOYmwtZHJCQTNacFlKOTJ4QWlOTklIMXIxckZTdw?oc=5",
-    "published": "2026-12-17T13:23:56+09:00",
+    "id": "9190baa392fb",
+    "title": "새해에도 은행 점포 줄줄이 문 닫는다…5대 은행 37곳 통폐합",
+    "source": "뉴시스",
+    "summary": "새해에도 은행 점포 줄줄이 문 닫는다…5대 은행 37곳 통폐합 뉴시스",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXemtaZjhnM2NadmlDWWdJUFBaNHY4N2tLWG51WTJEa0xTWWJMSTZJQzgwVkFZSGlhcVFsVGp4aGdWR2dVazNaVENuZGlfV2RYb3pSZ2k2eTNvWm40THRXS9IBeEFVX3lxTFBlU3dVLVFRT0VSTnZTUUREaTQ2clhoYk5MVjlROFRGcmMyUW9ZUXd4WDdOWmJfSjRFOXYzVFRkaFZFN1NrbEU3ZHFLOWRrTUt2YS0xMkJBWi12MWlBSzZHY0Y1T0ZGR2NjLXJObk9ibkZpYkREN2F5Uw?oc=5",
+    "published": "2026-12-14T10:59:24+09:00",
     "query": "은행 점포",
     "engine": "google",
-    "rank": 2,
+    "rank": 10,
     "_score": 21.0,
     "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
   },
   "categories": {
     "branch_news": [
+      {
+        "id": "3ea4cb1f6f95",
+        "title": "‘3점포 4방 쾅!’ 하나은행에서 기회 잡은 허유정…“부족한 부분 더 보완할 것”",
+        "source": "점프볼",
+        "summary": "‘3점포 4방 쾅!’ 하나은행에서 기회 잡은 허유정…“부족한 부분 더 보완할 것” 점프볼",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5sbWNCZTVwZW5YNWRYU1F6Z2FPNGFMdDVJUmhwLXRMZUtuN2J1RnljYWJnZjZkcDhRZWdvdUhHRFJFNU9va0xfZ1NFa2FaU2IxbmF1eDVnZUE4NzRELUdVSDZFQ285Umh3Sjl5OUtZUTQ?oc=5",
+        "published": "2026-12-18T21:54:22+09:00",
+        "query": "은행 점포",
+        "engine": "google",
+        "rank": 2,
+        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+      },
+      {
+        "id": "8389b89b58dd",
+        "title": "[AI상보] '사키 극적 동점포' 하나은행, 연장 혈투 끝에 삼성생명 꺾고 시즌 첫 연승",
+        "source": "뉴스핌",
+        "summary": "[AI상보] '사키 극적 동점포' 하나은행, 연장 혈투 끝에 삼성생명 꺾고 시즌 첫 연승 뉴스핌",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5iVU82ZHZkTjhKYW5zZ0JSU2dIdm1CdkVqc2tKeFhSV1lxd0NTYU1odVY2c2RBc3NtNDkzMGtxNEVtNlNPbzZYamJtejdtT0s5NjVsaGFEM1ZMR3RS?oc=5",
+        "published": "2026-12-18T21:32:00+09:00",
+        "query": "은행 점포",
+        "engine": "google",
+        "rank": 3,
+        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+      },
+      {
+        "id": "1b4acf4361a7",
+        "title": "우리은행 점포 줄이고도 판매관리비 늘었다",
+        "source": "세이프머니",
+        "summary": "우리은행 점포 줄이고도 판매관리비 늘었다 세이프머니",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE84amN1Y2ZsdmdiUVdWamJsMlFtOTQtRFRBVzNyZWt3dS1fYVJvTFhKNVVDSy1SNENydzJwNWpHLTFDTzhwRU1mb2NaNHpuVEp5OGpOUmExUENXbVhUZ2EtYUdpM1JMeDZKRlUwRFRR?oc=5",
+        "published": "2026-12-18T17:03:46+09:00",
+        "query": "은행 점포",
+        "engine": "google",
+        "rank": 1,
+        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+      },
+      {
+        "id": "2893e1c72e29",
+        "title": "반도체 성과급이 바꾼 소비지도 … ‘반세권’ 백화점·은행 지점 특수",
+        "source": "매일경제",
+        "summary": "반도체 성과급이 바꾼 소비지도 … ‘반세권’ 백화점·은행 지점 특수 매일경제",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBVWRSUW1SWE9fa19UVFA3SUM5VHRSeUhWcHVqSEMzUm9tRUJHaHE0SVVsbkJMTTREWDN6Si1fTWhSSXBtYzBZbTVJdnMtX2xYRl92MXhR?oc=5",
+        "published": "2026-12-18T11:23:43+09:00",
+        "query": "은행 영업점",
+        "engine": "google",
+        "rank": 2,
+        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+      },
       {
         "id": "2269ec07a86e",
         "title": "‘점포 감축’ 넘어 ‘AI 세대교체’로…은행권 희망퇴직, 달라진 풍경은",
@@ -24,8 +72,8 @@
         "published": "2026-12-17T16:03:00+09:00",
         "query": "은행 점포",
         "engine": "google",
-        "rank": 3,
-        "ai_summary": ""
+        "rank": 8,
+        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
         "id": "a0ed7bc2ef7e",
@@ -36,19 +84,19 @@
         "published": "2026-12-17T15:29:31+09:00",
         "query": "은행 점포",
         "engine": "google",
-        "rank": 7,
+        "rank": 15,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
-        "id": "59ab5e12efc3",
-        "title": "영업점 인력·신입 채용 동시 축소…은행권 희망퇴직 본격화",
-        "source": "매일일보",
-        "summary": "영업점 인력·신입 채용 동시 축소…은행권 희망퇴직 본격화 매일일보",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5SSV9NcUhsNWFYUWFJSWFWNmxFckd6MWhTeFFBUDI2VHpVMmxLeHdHLXVad05lWllEVTJLWnRxSmpyN3BPb09pb1dUN3NkLS0wMm9VYlRXM3BIT1NhclJXemVhdFI?oc=5",
-        "published": "2026-12-17T13:38:20+09:00",
-        "query": "은행 영업점",
+        "id": "14e38ae337e5",
+        "title": "은행권, 점포 '디지털 리모델링' 경쟁 심화…영업점 IT 투자 확대",
+        "source": "전자신문",
+        "summary": "은행권, 점포 '디지털 리모델링' 경쟁 심화…영업점 IT 투자 확대 전자신문",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9KVUFyYUxOUHQwU2lIbS1TVk9rLXgwbVcxMjREYl90VGF2T2ozOGtXdUFOYmwtZHJCQTNacFlKOTJ4QWlOTklIMXIxckZTdw?oc=5",
+        "published": "2026-12-17T13:23:56+09:00",
+        "query": "은행 점포",
         "engine": "google",
-        "rank": 3,
+        "rank": 5,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
@@ -60,20 +108,8 @@
         "published": "2026-12-15T20:13:00+09:00",
         "query": "은행 점포",
         "engine": "google",
-        "rank": 5,
+        "rank": 7,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-      },
-      {
-        "id": "2f6a4d319c38",
-        "title": "점포 없는 은행 10년…인터넷은행 대면영업·기업대출 규제 손보나",
-        "source": "뉴스웍스",
-        "summary": "점포 없는 은행 10년…인터넷은행 대면영업·기업대출 규제 손보나 뉴스웍스",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBfMmhTenFQMnBwaE85T0sxR3B1LTdFajE1bWd1SGd1NWkzZUNyWUdBRkxhazJLUkM3QzNaMVRSZndMWG5aNWtRckVkNDFEV0pIUjIxb0o4UjJIalIwaVhKVkZHQ2o1dVhXaDhjVGZtTdIBc0FVX3lxTE1FZmRFTEN3NHNxaVItX3pKSl8tbHFSV1VkMTZ3WXd1eXlqMFppVm5PejhTTGZBSnNGTEZKSVBvdHdZUU9HZEpQcTE1LXFwTnFCNkdzSDhrd00zNVhTcXMwWHVtSGhiUGVJODVxQnhUUWlfY2M?oc=5",
-        "published": "2026-12-15T17:37:15+09:00",
-        "query": "은행 점포",
-        "engine": "google",
-        "rank": 9,
-        "ai_summary": ""
       },
       {
         "id": "2d04cde80a3c",
@@ -84,7 +120,7 @@
         "published": "2026-12-15T16:37:35+09:00",
         "query": "은행 점포",
         "engine": "google",
-        "rank": 4,
+        "rank": 6,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
@@ -96,36 +132,48 @@
         "published": "2026-12-15T16:18:50+09:00",
         "query": "은행 점포",
         "engine": "google",
-        "rank": 6,
-        "ai_summary": ""
-      },
+        "rank": 9
+      }
+    ],
+    "policy_news": [
       {
-        "id": "d40316e88112",
-        "title": "점포 통폐합은 멈췄는데 희망퇴직 늘었다 … 창구 인력만 줄이는 은행",
-        "source": "뉴데일리 경제",
-        "summary": "점포 통폐합은 멈췄는데 희망퇴직 늘었다 … 창구 인력만 줄이는 은행 뉴데일리 경제",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1QYjliOGthb3ZLR3A4NVFlZ3dtMTBRZi1Rci11Qmhad29pN21LWXYtQ01NY3FmMnZLOUgwUXpyTmxocUw1WVg4R2U1ZlRlZVpYMHZmb25BZVFqaVVyRkJpOWJpVXRwY1otaWpLXzNOZzhwa01WOFhaZUl4MNIBgAFBVV95cUxOSmdJaHNoYWl3M2l4TExoVWxpdEtYNDNDNmY3RnYtQWRRSTNKUVlpWU5FSEVFWG1Ma1VKOW5SRzhXeGhDU3pVcFRfMFczNXViSHBmNXJzUUNRcEVWT2ZoeTliVXpXTVhEdGx6dklKeDJoQzNIUTRCaXZreEJDRFhuOQ?oc=5",
-        "published": "2026-12-15T11:19:54+09:00",
-        "query": "은행 점포",
+        "id": "fa2a9d4d01f0",
+        "title": "[보도참고] 은행, 대체점포 없이 점포폐쇄 안 된다.",
+        "source": "서울Pn",
+        "summary": "[보도참고] 은행, 대체점포 없이 점포폐쇄 안 된다. 서울Pn",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBHSGJUdjJyLWhKQkVqREJucXkwTFhaTUVRTUMyeV9IMjRIak16OV9TX3h0YVlkeGEtZVpJalhjV0hod1dUaG4yZHVhS0p5azhzQlFvSjVPbDZuSi1YaTJSQzRIMWh0bGFMMElNVkxJLXdLZjdVNFNMSTU2UQ?oc=5",
+        "published": "2026-12-18T11:02:08+09:00",
+        "query": "은행 점포폐쇄 내실화",
         "engine": "google",
-        "rank": 11,
+        "rank": 1,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
-        "id": "9190baa392fb",
-        "title": "새해에도 은행 점포 줄줄이 문 닫는다…5대 은행 37곳 통폐합",
-        "source": "뉴시스",
-        "summary": "새해에도 은행 점포 줄줄이 문 닫는다…5대 은행 37곳 통폐합 뉴시스",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXemtaZjhnM2NadmlDWWdJUFBaNHY4N2tLWG51WTJEa0xTWWJMSTZJQzgwVkFZSGlhcVFsVGp4aGdWR2dVazNaVENuZGlfV2RYb3pSZ2k2eTNvWm40THRXS9IBeEFVX3lxTFBlU3dVLVFRT0VSTnZTUUREaTQ2clhoYk5MVjlROFRGcmMyUW9ZUXd4WDdOWmJfSjRFOXYzVFRkaFZFN1NrbEU3ZHFLOWRrTUt2YS0xMkJBWi12MWlBSzZHY0Y1T0ZGR2NjLXJObk9ibkZpYkREN2F5Uw?oc=5",
-        "published": "2026-12-14T10:59:24+09:00",
-        "query": "은행 점포",
+        "id": "ed2fd7e1d7a0",
+        "title": "\"해외법인 직접 감독체계 없다\"…은행 동남아 점포 AML 감독, 지적 1년째 제자리",
+        "source": "녹색경제신문",
+        "summary": "\"해외법인 직접 감독체계 없다\"…은행 동남아 점포 AML 감독, 지적 1년째 제자리 녹색경제신문",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qclVlU0pIMWlHenZRZGlzTk40QWVwMmc4ZDlJQkNvTzhQMi1XdUVPUzVPaTE0QWVhNkhOSUlSSzFMQXFmUzR4bm1ORFktZU05QTJya01wRFRsY0VmenJYa19MT01fMGxS?oc=5",
+        "published": "2026-12-15T15:16:10+09:00",
+        "query": "금감원 점포",
         "engine": "google",
-        "rank": 8,
+        "rank": 1,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       }
     ],
-    "policy_news": [],
     "shinhan_news": [
+      {
+        "id": "a145ed65ae5f",
+        "title": "은행 순익 10% 늘 때 해외법인은 '주춤'…신한은행, 우즈벡서 돌파구 찾는다",
+        "source": "위키리크스한국",
+        "summary": "은행 순익 10% 늘 때 해외법인은 '주춤'…신한은행, 우즈벡서 돌파구 찾는다 위키리크스한국",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzSWQycU81cTFZVFpjTktOV0lZZmd0dXNKcWFZUUQ2aGRyMzdoZldXNWk1cVhqcVAwcFZEUmdRelNzeWxfWTZnNmc0Y2xNSUpzU0VaUmkyTjlVWHR5VFFNcnp0TnZ5eWdPcnJhelN4RzU?oc=5",
+        "published": "2026-12-15T17:45:00+09:00",
+        "query": "신한은행 점포",
+        "engine": "google",
+        "rank": 9,
+        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+      },
       {
         "id": "8c965c7cb9dd",
         "title": "신한은행, 영업점 서비스 AI로 분석해 개선하고 확인",
@@ -135,7 +183,20 @@
         "published": "2026-12-15T16:18:50+09:00",
         "query": "신한은행 영업점",
         "engine": "google",
-        "rank": 1
+        "rank": 1,
+        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+      },
+      {
+        "id": "94d2c2bbbc74",
+        "title": "(단독)기업·신한은행 외주업체, 카톡으로 대직 뽑고 개인정보 노출",
+        "source": "뉴스통",
+        "summary": "(단독)기업·신한은행 외주업체, 카톡으로 대직 뽑고 개인정보 노출 뉴스통",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMEtKUXppcGpGc2tGSk5TWWJlREExeTlib01TZ3ZSaHQ0bXRoSC1IRFRhTWdiNEt3bTVkOWlONjdybXFHVXZjdnpyS2x6MVZrTUo1N0VPZGlBMXpJVDZMWVdyaVJwdFgxcWowNHhodVJXcDZzXzBpelc3ZnlnYk80bnZra2Q1Y0lNbV8wZmJ6LVF3TUF4d1N4SEk0LXRrMkZCVXNpSEdES0dSb1RKMUJRUDFjd0xueW9YN0ZF?oc=5",
+        "published": "2026-12-15T12:08:50+09:00",
+        "query": "신한은행 영업점",
+        "engine": "google",
+        "rank": 5,
+        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
         "id": "b196b4ebcdea",
