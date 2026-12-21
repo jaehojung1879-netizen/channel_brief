@@ -1,20 +1,56 @@
 {
-  "updated_at": "2026-12-20T08:58:58.648339+09:00",
+  "updated_at": "2026-12-21T09:39:35.294158+09:00",
   "headline": {
-    "id": "b67d2db60623",
-    "title": "점포 줄고 AI 확산… 은행권, 희망퇴직 문턱 낮추고 보상 확대",
-    "source": "Chosunbiz",
-    "summary": "점포 줄고 AI 확산… 은행권, 희망퇴직 문턱 낮추고 보상 확대 Chosunbiz",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTVdYWnJvcXhZTnlFVVdRM0tEMnQ3WUsyc0F6Ulh5Z3YzanozZFZreXp4bkdhQWJzel9zaWRFMlhaX3JuU1BCeFotY1J1dWFlYzJvTW5aaDU3RnlGMHl3UmI1LThsTE9pN1RCRWVPLS1Yd25CSmNnZXdHanE1QzZHMdIBlAFBVV95cUxOMGc4V3I2SEtsWGdlclNQeV9mYUt2eTJ6SWNyZUh4TmJ1cDB3UDdTcS1vbVhMNXNvSjFCUlpDVl9ad1dMU0dIS0I2SThpOUp5dmQ3Q0hIWHB4ZnNReGlnSU1SV29xRjhHeFVZbHBEdklTUUpUci1zSlNseUNXcU5hbEZpVm5pNDctUVpyY3hLMzRHSzlX?oc=5",
-    "published": "2026-12-20T06:06:28+09:00",
+    "id": "f67a2105d60d",
+    "title": "점포 유지 약속에도…5대 은행, 내년 2월까지 37곳 통폐합",
+    "source": "파이낸셜포스트",
+    "summary": "점포 유지 약속에도…5대 은행, 내년 2월까지 37곳 통폐합 파이낸셜포스트",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE82SVpycFFYZG1LY2RpMUpGRFRHemtNQlh3eGtsM0lEWTgtN3k4cVVzbWhudXZlWF9ST2dkV2JRS3l1Zll2TUtoOC16UkpaZUtXd19TVDFFOWd4dzR2MU43WWdybGIza1NNYmVmQnEwOVR5QVRs?oc=5",
+    "published": "2026-12-21T09:07:05+09:00",
     "query": "은행 점포",
     "engine": "google",
-    "rank": 1,
-    "_score": 22.0,
+    "rank": 3,
+    "_score": 28.0,
     "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
   },
   "categories": {
     "branch_news": [
+      {
+        "id": "1e694256c4f5",
+        "title": "[이슈&논란] 푸둥 문 닫고 난징·선양도 벌금…하나은행 중국, 제재가 점포마다 번졌다",
+        "source": "뉴스스페이스",
+        "summary": "[이슈&논란] 푸둥 문 닫고 난징·선양도 벌금…하나은행 중국, 제재가 점포마다 번졌다 뉴스스페이스",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBRcDNvX284NF9zY2ZUamhGSkhxdDVTa3NGeGRQV2lHU1FkZk45MlVSM1NRa1RXUjdUZ2l4cjZSQVYySVctS09mcjVscGZ4eEdoYTRSU0hsbVc5VmVhd2U4Zw?oc=5",
+        "published": "2026-12-21T09:30:25+09:00",
+        "query": "은행 점포",
+        "engine": "google",
+        "rank": 4,
+        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+      },
+      {
+        "id": "eb7877ccccb7",
+        "title": "\"취약지역 점포 유지\" 약속에도…5대 은행, 영업점 37곳 문 닫는다",
+        "source": "뉴스1",
+        "summary": "\"취약지역 점포 유지\" 약속에도…5대 은행, 영업점 37곳 문 닫는다 뉴스1",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wRHRnaE5lOHpXdUxjTzRpV1NxQUpaTm1QNXhfSUlKWmh0Y2lRMmhrQjdwS3ByX1I3NVBPcnhtdGRPdTFJSENJbTFXRnhkeE5VMXZ2S3AyTmpPOWFiWlJBNXVB?oc=5",
+        "published": "2026-12-21T06:55:00+09:00",
+        "query": "은행 점포",
+        "engine": "google",
+        "rank": 2,
+        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+      },
+      {
+        "id": "0f351777e6b0",
+        "title": "삼성생명, 우리은행 꺾고 3연패 탈출…이해란 22득점·모모나 막판 3점포",
+        "source": "메디컬투데이",
+        "summary": "삼성생명, 우리은행 꺾고 3연패 탈출…이해란 22득점·모모나 막판 3점포 메디컬투데이",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HYU9YN3J0bTVmTWtRNHc2bXY2RDBqYjc4UERVbHY2ZEtyZWw4ckcyQk92anp3ZTh2NEVsWEt3TnRhQ2RiQ3VEVUR2clBFZkVNQkIxN3ZNSEo4VVF5VmNNVFNYbnJlWlVBb01SMA?oc=5",
+        "published": "2026-12-20T19:53:31+09:00",
+        "query": "은행 점포",
+        "engine": "google",
+        "rank": 8,
+        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+      },
       {
         "id": "3ea4cb1f6f95",
         "title": "‘3점포 4방 쾅!’ 하나은행에서 기회 잡은 허유정…“부족한 부분 더 보완할 것”",
@@ -24,7 +60,7 @@
         "published": "2026-12-18T21:54:22+09:00",
         "query": "은행 점포",
         "engine": "google",
-        "rank": 5,
+        "rank": 9,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
@@ -36,7 +72,7 @@
         "published": "2026-12-18T21:32:00+09:00",
         "query": "은행 점포",
         "engine": "google",
-        "rank": 6,
+        "rank": 10,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
@@ -48,7 +84,7 @@
         "published": "2026-12-18T17:03:46+09:00",
         "query": "은행 점포",
         "engine": "google",
-        "rank": 2,
+        "rank": 5,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
@@ -58,9 +94,9 @@
         "summary": "반도체 성과급이 바꾼 소비지도 … ‘반세권’ 백화점·은행 지점 특수 매일경제",
         "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBVWRSUW1SWE9fa19UVFA3SUM5VHRSeUhWcHVqSEMzUm9tRUJHaHE0SVVsbkJMTTREWDN6Si1fTWhSSXBtYzBZbTVJdnMtX2xYRl92MXhR?oc=5",
         "published": "2026-12-18T11:23:43+09:00",
-        "query": "은행 점포",
+        "query": "은행 영업점",
         "engine": "google",
-        "rank": 12,
+        "rank": 8,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
@@ -72,31 +108,7 @@
         "published": "2026-12-17T16:03:00+09:00",
         "query": "은행 점포",
         "engine": "google",
-        "rank": 7,
-        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-      },
-      {
-        "id": "2d04cde80a3c",
-        "title": "‘안 그래도 집 주변 은행 없는데’…주요 은행들 “지점 37곳 더 없앤다”",
-        "source": "문화일보",
-        "summary": "‘안 그래도 집 주변 은행 없는데’…주요 은행들 “지점 37곳 더 없앤다” 문화일보",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Gb0N1ZTRyTkhOVW10MV8wQ2VWNFU3RzduT0d4WFdtdnkxUnZDajNOdnNkb0RsWmRLd1NHRUdrTHQwSmxoN05fbVlib3U3Z25r?oc=5",
-        "published": "2026-12-15T16:37:35+09:00",
-        "query": "은행 점포",
-        "engine": "google",
-        "rank": 8,
-        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-      },
-      {
-        "id": "8c965c7cb9dd",
-        "title": "신한은행, 영업점 서비스 AI로 분석해 개선하고 확인",
-        "source": "한국경제",
-        "summary": "신한은행, 영업점 서비스 AI로 분석해 개선하고 확인 한국경제",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE91MEdrMVNFRG1HdmJ0dFgwUnNyVlRiM2VNT3dCeHd6UHdqZTZ1NUxQNkZoTVJtZnZ2YzNiRjRDTlhVdHVMVHpZMFEtbUQtaXNTMFdEa3BsS3FpQQ?oc=5",
-        "published": "2026-12-15T16:18:50+09:00",
-        "query": "은행 점포",
-        "engine": "google",
-        "rank": 10,
+        "rank": 11,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       }
     ],
@@ -112,21 +124,21 @@
         "engine": "google",
         "rank": 1,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-      },
-      {
-        "id": "ed2fd7e1d7a0",
-        "title": "\"해외법인 직접 감독체계 없다\"…은행 동남아 점포 AML 감독, 지적 1년째 제자리",
-        "source": "녹색경제신문",
-        "summary": "\"해외법인 직접 감독체계 없다\"…은행 동남아 점포 AML 감독, 지적 1년째 제자리 녹색경제신문",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qclVlU0pIMWlHenZRZGlzTk40QWVwMmc4ZDlJQkNvTzhQMi1XdUVPUzVPaTE0QWVhNkhOSUlSSzFMQXFmUzR4bm1ORFktZU05QTJya01wRFRsY0VmenJYa19MT01fMGxS?oc=5",
-        "published": "2026-12-15T15:16:10+09:00",
-        "query": "금감원 점포",
-        "engine": "google",
-        "rank": 1,
-        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       }
     ],
     "shinhan_news": [
+      {
+        "id": "89b53c10a750",
+        "title": "서울 자치구 금고 ‘단독입찰’ 반복…KB국민·신한·우리은행 ‘구역 나눠먹기’ 담합 의혹",
+        "source": "경기신문",
+        "summary": "서울 자치구 금고 ‘단독입찰’ 반복…KB국민·신한·우리은행 ‘구역 나눠먹기’ 담합 의혹 경기신문",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5PdlFHUUdYZDAxMjNZeF9saE5XakVuOEFtU2pLN2xsT2wwVGFmY3pwVHlJV3I2VWlwWkkxM1RLLXdvOWo0T0EtdGRZaWJaRjRFUmlhdUw2MVU2OV80bGpRRmh3?oc=5",
+        "published": "2026-12-20T14:23:05+09:00",
+        "query": "신한은행 지점",
+        "engine": "google",
+        "rank": 4,
+        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+      },
       {
         "id": "8c965c7cb9dd",
         "title": "신한은행, 영업점 서비스 AI로 분석해 개선하고 확인",
@@ -136,30 +148,7 @@
         "published": "2026-12-15T16:18:50+09:00",
         "query": "신한은행 영업점",
         "engine": "google",
-        "rank": 1
-      },
-      {
-        "id": "94d2c2bbbc74",
-        "title": "(단독)기업·신한은행 외주업체, 카톡으로 대직 뽑고 개인정보 노출",
-        "source": "뉴스통",
-        "summary": "(단독)기업·신한은행 외주업체, 카톡으로 대직 뽑고 개인정보 노출 뉴스통",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMEtKUXppcGpGc2tGSk5TWWJlREExeTlib01TZ3ZSaHQ0bXRoSC1IRFRhTWdiNEt3bTVkOWlONjdybXFHVXZjdnpyS2x6MVZrTUo1N0VPZGlBMXpJVDZMWVdyaVJwdFgxcWowNHhodVJXcDZzXzBpelc3ZnlnYk80bnZra2Q1Y0lNbV8wZmJ6LVF3TUF4d1N4SEk0LXRrMkZCVXNpSEdES0dSb1RKMUJRUDFjd0xueW9YN0ZF?oc=5",
-        "published": "2026-12-15T12:08:50+09:00",
-        "query": "신한은행 지점",
-        "engine": "google",
-        "rank": 3,
-        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-      },
-      {
-        "id": "63d9052f917b",
-        "title": "최우수 7곳→1곳 되는 지역재투자 평가…'양호' 신한은행 \"실적 늘어도 등급 안 오를 수 있다\"",
-        "source": "녹색경제신문",
-        "summary": "최우수 7곳→1곳 되는 지역재투자 평가…'양호' 신한은행 \"실적 늘어도 등급 안 오를 수 있다\" 녹색경제신문",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9xRjV6UU52V2swYndpcE5nWjJoeXNPSlU0WTZWLWhLT2kyc1RNWUhuNHN5MlIwLW1ldkEycW96ZkFFbm1qRGk3cVEzRlNyODZXRXJXOXVQRmx6THNLNVhtOFhfVkVsSDVa?oc=5",
-        "published": "2026-12-14T17:01:22+09:00",
-        "query": "신한은행 영업점",
-        "engine": "google",
-        "rank": 9,
+        "rank": 2,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
@@ -171,7 +160,7 @@
         "published": "2026-12-14T13:47:58+09:00",
         "query": "신한은행 영업점",
         "engine": "google",
-        "rank": 3,
+        "rank": 4,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       }
     ]
