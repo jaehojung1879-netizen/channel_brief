@@ -1,30 +1,54 @@
 {
-  "updated_at": "2026-12-21T09:39:35.294158+09:00",
+  "updated_at": "2026-12-22T11:50:40.841908+09:00",
   "headline": {
-    "id": "f67a2105d60d",
-    "title": "점포 유지 약속에도…5대 은행, 내년 2월까지 37곳 통폐합",
-    "source": "파이낸셜포스트",
-    "summary": "점포 유지 약속에도…5대 은행, 내년 2월까지 37곳 통폐합 파이낸셜포스트",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE82SVpycFFYZG1LY2RpMUpGRFRHemtNQlh3eGtsM0lEWTgtN3k4cVVzbWhudXZlWF9ST2dkV2JRS3l1Zll2TUtoOC16UkpaZUtXd19TVDFFOWd4dzR2MU43WWdybGIza1NNYmVmQnEwOVR5QVRs?oc=5",
-    "published": "2026-12-21T09:07:05+09:00",
+    "id": "a80ef7116a9f",
+    "title": "점포 폐쇄 문턱 높였지만…5대 은행, 내년 2월까지 37곳 통폐합",
+    "source": "FETV",
+    "summary": "점포 폐쇄 문턱 높였지만…5대 은행, 내년 2월까지 37곳 통폐합 FETV",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkdkU0OFB6eVB5WHAxZmtaY0h2MjdfMUtLdkl0ZTFEb0FCM1dIQzkwQTBLalZ5UzBuVG1tZDNBTV9iUkpEWFJuY3JnVTAxY1B0MEZoNmdwTGNQd2dBZHdvQXM4SFYzT3VQ?oc=5",
+    "published": "2026-12-22T11:10:48+09:00",
     "query": "은행 점포",
     "engine": "google",
-    "rank": 3,
-    "_score": 28.0,
+    "rank": 1,
+    "_score": 31.0,
     "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
   },
   "categories": {
     "branch_news": [
       {
-        "id": "1e694256c4f5",
-        "title": "[이슈&논란] 푸둥 문 닫고 난징·선양도 벌금…하나은행 중국, 제재가 점포마다 번졌다",
-        "source": "뉴스스페이스",
-        "summary": "[이슈&논란] 푸둥 문 닫고 난징·선양도 벌금…하나은행 중국, 제재가 점포마다 번졌다 뉴스스페이스",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBRcDNvX284NF9zY2ZUamhGSkhxdDVTa3NGeGRQV2lHU1FkZk45MlVSM1NRa1RXUjdUZ2l4cjZSQVYySVctS09mcjVscGZ4eEdoYTRSU0hsbVc5VmVhd2U4Zw?oc=5",
-        "published": "2026-12-21T09:30:25+09:00",
+        "id": "2148d088510f",
+        "title": "5년 새 대출 고객 125만명 늘었는데…저축은행 점포는 71곳 줄었다",
+        "source": "프라임경제",
+        "summary": "5년 새 대출 고객 125만명 늘었는데…저축은행 점포는 71곳 줄었다 프라임경제",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB1WEZqQzdLeUQ2Q2RyV1NuWkR2bDNWSkxCTzFxb01pcFVJcEtJWnNxeFpjY3hFRlp6Uk1ic0x5NU95UWhRMFBKUnI4ejRTQmI2eXlmVWlCSWM2QmZNUGdfMmh3SkExcWdnOE5PN2IxVDk4dw?oc=5",
+        "published": "2026-12-21T15:53:33+09:00",
         "query": "은행 점포",
         "engine": "google",
-        "rank": 4,
+        "rank": 2,
+        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+      },
+      {
+        "id": "eca9f9f237f4",
+        "title": "5대 은행, 내년 2월까지 점포 37곳 통폐합…대면 창구 축소",
+        "source": "컨슈머타임스",
+        "summary": "5대 은행, 내년 2월까지 점포 37곳 통폐합…대면 창구 축소 컨슈머타임스",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4NzhLNmdoUzZzZzBTYktpVjVNXzZuWTFxV2J6Ylo5bzNEVW9fT241WEdjWUwyZHN4V3cyNF83S1R5ZnBNZFVWY3Axbmw0ZmwzZ2I0azBFSk4tdUxnSXRlM0M3QTk1NHo5X3c?oc=5",
+        "published": "2026-12-21T15:52:00+09:00",
+        "query": "은행 점포",
+        "engine": "google",
+        "rank": 9,
+        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+      },
+      {
+        "id": "b42a054fae7a",
+        "title": "갈수록 멀어지는 은행 창구…5대 은행, 37개 점포 통폐합",
+        "source": "시사저널",
+        "summary": "갈수록 멀어지는 은행 창구…5대 은행, 37개 점포 통폐합 시사저널",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE04U3oyT2l4RFlXTm9yNDZhVVVnYkRaUlBET1NJQnZISXY5T0QtVlRiN2ZXOVNPNXlsZmZuUEUwTkpTZ3RyNlkzYXo5NVVIdTBGdlp6dkZpa2treWM0ek03S2ZuV0ZpLWFISVB6NUltb9IBc0FVX3lxTE45NWRrQXVvUU9fT2lTSFIzVTJRTFR3SHliYkM0SXdsWEM3UUt1R1RrMUVQOElUVWYwNl9VS0stTEdBRExEX0IxdzB5Q0VxQmVmQ29laXVVWHZ2NHV3Nk50SWxmWFJQOE1HS005Qmg3SUx2QWc?oc=5",
+        "published": "2026-12-21T11:06:01+09:00",
+        "query": "은행 점포",
+        "engine": "google",
+        "rank": 3,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
@@ -36,19 +60,7 @@
         "published": "2026-12-21T06:55:00+09:00",
         "query": "은행 점포",
         "engine": "google",
-        "rank": 2,
-        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-      },
-      {
-        "id": "0f351777e6b0",
-        "title": "삼성생명, 우리은행 꺾고 3연패 탈출…이해란 22득점·모모나 막판 3점포",
-        "source": "메디컬투데이",
-        "summary": "삼성생명, 우리은행 꺾고 3연패 탈출…이해란 22득점·모모나 막판 3점포 메디컬투데이",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HYU9YN3J0bTVmTWtRNHc2bXY2RDBqYjc4UERVbHY2ZEtyZWw4ckcyQk92anp3ZTh2NEVsWEt3TnRhQ2RiQ3VEVUR2clBFZkVNQkIxN3ZNSEo4VVF5VmNNVFNYbnJlWlVBb01SMA?oc=5",
-        "published": "2026-12-20T19:53:31+09:00",
-        "query": "은행 점포",
-        "engine": "google",
-        "rank": 8,
+        "rank": 6,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
@@ -60,19 +72,7 @@
         "published": "2026-12-18T21:54:22+09:00",
         "query": "은행 점포",
         "engine": "google",
-        "rank": 9,
-        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-      },
-      {
-        "id": "8389b89b58dd",
-        "title": "[AI상보] '사키 극적 동점포' 하나은행, 연장 혈투 끝에 삼성생명 꺾고 시즌 첫 연승",
-        "source": "뉴스핌",
-        "summary": "[AI상보] '사키 극적 동점포' 하나은행, 연장 혈투 끝에 삼성생명 꺾고 시즌 첫 연승 뉴스핌",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5iVU82ZHZkTjhKYW5zZ0JSU2dIdm1CdkVqc2tKeFhSV1lxd0NTYU1odVY2c2RBc3NtNDkzMGtxNEVtNlNPbzZYamJtejdtT0s5NjVsaGFEM1ZMR3RS?oc=5",
-        "published": "2026-12-18T21:32:00+09:00",
-        "query": "은행 점포",
-        "engine": "google",
-        "rank": 10,
+        "rank": 12,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
@@ -84,19 +84,7 @@
         "published": "2026-12-18T17:03:46+09:00",
         "query": "은행 점포",
         "engine": "google",
-        "rank": 5,
-        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-      },
-      {
-        "id": "2893e1c72e29",
-        "title": "반도체 성과급이 바꾼 소비지도 … ‘반세권’ 백화점·은행 지점 특수",
-        "source": "매일경제",
-        "summary": "반도체 성과급이 바꾼 소비지도 … ‘반세권’ 백화점·은행 지점 특수 매일경제",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBVWRSUW1SWE9fa19UVFA3SUM5VHRSeUhWcHVqSEMzUm9tRUJHaHE0SVVsbkJMTTREWDN6Si1fTWhSSXBtYzBZbTVJdnMtX2xYRl92MXhR?oc=5",
-        "published": "2026-12-18T11:23:43+09:00",
-        "query": "은행 영업점",
-        "engine": "google",
-        "rank": 8,
+        "rank": 7,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
@@ -108,7 +96,7 @@
         "published": "2026-12-17T16:03:00+09:00",
         "query": "은행 점포",
         "engine": "google",
-        "rank": 11,
+        "rank": 15,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       }
     ],
@@ -128,15 +116,27 @@
     ],
     "shinhan_news": [
       {
-        "id": "89b53c10a750",
-        "title": "서울 자치구 금고 ‘단독입찰’ 반복…KB국민·신한·우리은행 ‘구역 나눠먹기’ 담합 의혹",
-        "source": "경기신문",
-        "summary": "서울 자치구 금고 ‘단독입찰’ 반복…KB국민·신한·우리은행 ‘구역 나눠먹기’ 담합 의혹 경기신문",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5PdlFHUUdYZDAxMjNZeF9saE5XakVuOEFtU2pLN2xsT2wwVGFmY3pwVHlJV3I2VWlwWkkxM1RLLXdvOWo0T0EtdGRZaWJaRjRFUmlhdUw2MVU2OV80bGpRRmh3?oc=5",
-        "published": "2026-12-20T14:23:05+09:00",
-        "query": "신한은행 지점",
+        "id": "78b1667c37b5",
+        "title": "LG 유기상 결정적 3점포, 마레이 트리블더블, 5연승 질주, 신한은행 두 자릿수 점수 4명 앞세워 단독선두, 하나은행 25점차 대파, 델라로사 데뷔전",
+        "source": "마이데일리",
+        "summary": "LG 유기상 결정적 3점포, 마레이 트리블더블, 5연승 질주, 신한은행 두 자릿수 점수 4명 앞세워 단독선두, 하나은행 25점차 대파, 델라로사 데뷔전 마이데일리",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE81clZCcWd4VndFNVoySlBneGhESDI5RU5ydVREZFRsODNtZzhYSUNWeTdEbkpabU80WllURm1xdnhHSFVxRmlGeW5pMzlHNXN0QU5GRXQ0Z05BbHVwb0ZhWUpJdEZudw?oc=5",
+        "published": "2026-12-22T10:16:14+09:00",
+        "query": "신한은행 점포",
         "engine": "google",
-        "rank": 4,
+        "rank": 6,
+        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+      },
+      {
+        "id": "35357fa550c6",
+        "title": "[BK 리뷰] ‘필리핀 특급 델라로사 데뷔+김지영 더블더블’ 신한은행, 단독 선두 탈환",
+        "source": "바스켓코리아",
+        "summary": "[BK 리뷰] ‘필리핀 특급 델라로사 데뷔+김지영 더블더블’ 신한은행, 단독 선두 탈환 바스켓코리아",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9KYmM1OXJPRWhqOENDdG14b0xNOGU3WkpyOFF0SlBuRjNqZk5nSlI2bWZONjI5OXVGbjJNSkdCT0ZIVXRCNkRxY2Z0aVR0Z3NIb2lwTkVxWTlMYWhVZVVDQTRaRHB2NWxNWXBscW0yTVozZw?oc=5",
+        "published": "2026-12-21T20:39:17+09:00",
+        "query": "신한은행 점포",
+        "engine": "google",
+        "rank": 5,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
@@ -149,18 +149,6 @@
         "query": "신한은행 영업점",
         "engine": "google",
         "rank": 2,
-        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-      },
-      {
-        "id": "b196b4ebcdea",
-        "title": "신한은행 정상혁의 신한투자증권行...공동 자산관리 넓힌다",
-        "source": "PRESS9",
-        "summary": "신한은행 정상혁의 신한투자증권行...공동 자산관리 넓힌다 PRESS9",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBRZEttaDM4cFJCeW13N2pXdk5kVGZ1QUVqYzBXT0lKNWM4M1lsZlpucVRkMmw1aV9hUXFURDlvZWpyaHRIYmpfN2dvLTB3Rmh3aTNmYjJRc1Rjem1KeXZLeC01S19zQQ?oc=5",
-        "published": "2026-12-14T13:47:58+09:00",
-        "query": "신한은행 영업점",
-        "engine": "google",
-        "rank": 4,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       }
     ]
