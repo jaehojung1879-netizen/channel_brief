@@ -1,20 +1,68 @@
 {
-  "updated_at": "2026-12-24T10:45:57.874284+09:00",
+  "updated_at": "2026-12-25T10:40:46.451350+09:00",
   "headline": {
-    "id": "a80ef7116a9f",
-    "title": "점포 폐쇄 문턱 높였지만…5대 은행, 내년 2월까지 37곳 통폐합",
-    "source": "FETV",
-    "summary": "점포 폐쇄 문턱 높였지만…5대 은행, 내년 2월까지 37곳 통폐합 FETV",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkdkU0OFB6eVB5WHAxZmtaY0h2MjdfMUtLdkl0ZTFEb0FCM1dIQzkwQTBLalZ5UzBuVG1tZDNBTV9iUkpEWFJuY3JnVTAxY1B0MEZoNmdwTGNQd2dBZHdvQXM4SFYzT3VQ?oc=5",
-    "published": "2026-12-22T11:10:48+09:00",
+    "id": "eb7877ccccb7",
+    "title": "\"취약지역 점포 유지\" 약속에도…5대 은행, 영업점 37곳 문 닫는다",
+    "source": "뉴스1",
+    "summary": "\"취약지역 점포 유지\" 약속에도…5대 은행, 영업점 37곳 문 닫는다 뉴스1",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wRHRnaE5lOHpXdUxjTzRpV1NxQUpaTm1QNXhfSUlKWmh0Y2lRMmhrQjdwS3ByX1I3NVBPcnhtdGRPdTFJSENJbTFXRnhkeE5VMXZ2S3AyTmpPOWFiWlJBNXVB?oc=5",
+    "published": "2026-12-21T06:55:00+09:00",
     "query": "은행 점포",
     "engine": "google",
-    "rank": 2,
-    "_score": 22.0,
+    "rank": 8,
+    "_score": 16.0,
     "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
   },
   "categories": {
     "branch_news": [
+      {
+        "id": "08376d4daa85",
+        "title": "우리금융, 본부 부서장부터 영업점장까지 인사 단행…지주·은행 새 진용",
+        "source": "베타뉴스",
+        "summary": "우리금융, 본부 부서장부터 영업점장까지 인사 단행…지주·은행 새 진용 베타뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE81TkhnbEhsRWU4Vmh4Y3VJVXhkallPdEFzN1FYQU1UQTVjbnlXOHgzc0FrN0EzU0VMaUZSVU0tLTQxQkNxY2UxalFrazJmd3NXVGJsQlM5N285X0RqdEVPaG15OUM?oc=5",
+        "published": "2026-12-24T21:12:09+09:00",
+        "query": "은행 영업점",
+        "engine": "google",
+        "rank": 2,
+        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+      },
+      {
+        "id": "78108fa3640c",
+        "title": "점포 92곳 줄어도 서민대출은 2년 연속 1위…우리은행 새희망홀씨, 올해 목표는 126%",
+        "source": "녹색경제신문",
+        "summary": "점포 92곳 줄어도 서민대출은 2년 연속 1위…우리은행 새희망홀씨, 올해 목표는 126% 녹색경제신문",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5hOG5uUzFjNWRqTW55ZjdBRkdzRlM1Rl9JYUU1VVRNbS0xXzdhRm9nbHZYamlYX1BGaldsRjAzMXNocGJ1bXJ2VkRMWXVhX0UwczVSMWFVbWkxTjduSVhJRVpobG1fcmV1?oc=5",
+        "published": "2026-12-24T16:08:00+09:00",
+        "query": "은행 점포",
+        "engine": "google",
+        "rank": 4,
+        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+      },
+      {
+        "id": "ff81c7f9e6a7",
+        "title": "은행 점포 주는데…새마을금고, 취약계층 전용창구 전국 확대 추진",
+        "source": "폴리뉴스 Polinews",
+        "summary": "은행 점포 주는데…새마을금고, 취약계층 전용창구 전국 확대 추진 폴리뉴스 Polinews",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBKeGJpaXQ1RjB3Qm5FdWl3QjF4bXdPUERJOFF4Z0tJUVhMb2Q1N2JoTHZhRHRkLVRVSXNjZVhwYlJTSjNHdFc5UDFZa0JibThoUElXZk5Ic2c0cWZOX0pVTmpyMzZ6ZUlqVUpQU1dn?oc=5",
+        "published": "2026-12-24T12:49:46+09:00",
+        "query": "은행 점포",
+        "engine": "google",
+        "rank": 1,
+        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+      },
+      {
+        "id": "2b09efda8336",
+        "title": "NH농협은행 삼문동지점 이전 개점…고객 편의 높여",
+        "source": "농수축산신문",
+        "summary": "NH농협은행 삼문동지점 이전 개점…고객 편의 높여 농수축산신문",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vbmVmeU1RdTlVNkdyTXpUSzQxYzZuVXdfRXNBMEtXWTh0S2kyMWlmWjF1ZW00bjJyX1RLUXBvelZoWTRmdVg5Y29HM3F1ZDM2ejVxajBWYzJ5TWhVbU5FUFZwN2lqYTcxTDc3VQ?oc=5",
+        "published": "2026-12-24T11:42:20+09:00",
+        "query": "은행 점포",
+        "engine": "google",
+        "rank": 14,
+        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+      },
       {
         "id": "0646b37c2b0b",
         "title": "하나은행, 부행장 4명 승진…신규 임원 절반 이상 영업점장 출신",
@@ -24,19 +72,7 @@
         "published": "2026-12-23T21:06:39+09:00",
         "query": "은행 영업점",
         "engine": "google",
-        "rank": 1,
-        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-      },
-      {
-        "id": "ff0e2d3d17aa",
-        "title": "NH농협은행 밀양 삼문동지점 이전 개점",
-        "source": "신아일보",
-        "summary": "NH농협은행 밀양 삼문동지점 이전 개점 신아일보",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9CR2JsOW1HVzZaQnIwZVBRMjJCOElRUGVObm0wOGhFRjhVLU1YajE4YngtYXdURWtIQmszdmtDa1JMcDN3ZlNQd0xMQnZjYnk1YnpyN2R1QV9oV05lMTdidGpncDlabGt4NUhaYVJXZU0?oc=5",
-        "published": "2026-12-23T08:19:46+09:00",
-        "query": "은행 점포",
-        "engine": "google",
-        "rank": 13,
+        "rank": 5,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
@@ -48,8 +84,20 @@
         "published": "2026-12-22T14:31:00+09:00",
         "query": "은행 점포",
         "engine": "google",
-        "rank": 7,
-        "ai_summary": ""
+        "rank": 9,
+        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+      },
+      {
+        "id": "a80ef7116a9f",
+        "title": "점포 폐쇄 문턱 높였지만…5대 은행, 내년 2월까지 37곳 통폐합",
+        "source": "FETV",
+        "summary": "점포 폐쇄 문턱 높였지만…5대 은행, 내년 2월까지 37곳 통폐합 FETV",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkdkU0OFB6eVB5WHAxZmtaY0h2MjdfMUtLdkl0ZTFEb0FCM1dIQzkwQTBLalZ5UzBuVG1tZDNBTV9iUkpEWFJuY3JnVTAxY1B0MEZoNmdwTGNQd2dBZHdvQXM4SFYzT3VQ?oc=5",
+        "published": "2026-12-22T11:10:48+09:00",
+        "query": "은행 점포",
+        "engine": "google",
+        "rank": 3,
+        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
         "id": "2148d088510f",
@@ -60,7 +108,7 @@
         "published": "2026-12-21T15:53:33+09:00",
         "query": "은행 점포",
         "engine": "google",
-        "rank": 1,
+        "rank": 2,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
@@ -70,18 +118,6 @@
         "summary": "갈수록 멀어지는 은행 창구…5대 은행, 37개 점포 통폐합 시사저널",
         "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE04U3oyT2l4RFlXTm9yNDZhVVVnYkRaUlBET1NJQnZISXY5T0QtVlRiN2ZXOVNPNXlsZmZuUEUwTkpTZ3RyNlkzYXo5NVVIdTBGdlp6dkZpa2treWM0ek03S2ZuV0ZpLWFISVB6NUltb9IBc0FVX3lxTE45NWRrQXVvUU9fT2lTSFIzVTJRTFR3SHliYkM0SXdsWEM3UUt1R1RrMUVQOElUVWYwNl9VS0stTEdBRExEX0IxdzB5Q0VxQmVmQ29laXVVWHZ2NHV3Nk50SWxmWFJQOE1HS005Qmg3SUx2QWc?oc=5",
         "published": "2026-12-21T11:06:01+09:00",
-        "query": "은행 점포",
-        "engine": "google",
-        "rank": 4,
-        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-      },
-      {
-        "id": "eb7877ccccb7",
-        "title": "\"취약지역 점포 유지\" 약속에도…5대 은행, 영업점 37곳 문 닫는다",
-        "source": "뉴스1",
-        "summary": "\"취약지역 점포 유지\" 약속에도…5대 은행, 영업점 37곳 문 닫는다 뉴스1",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wRHRnaE5lOHpXdUxjTzRpV1NxQUpaTm1QNXhfSUlKWmh0Y2lRMmhrQjdwS3ByX1I3NVBPcnhtdGRPdTFJSENJbTFXRnhkeE5VMXZ2S3AyTmpPOWFiWlJBNXVB?oc=5",
-        "published": "2026-12-21T06:55:00+09:00",
         "query": "은행 점포",
         "engine": "google",
         "rank": 6,
@@ -96,8 +132,7 @@
         "published": "2026-12-20T19:23:13+09:00",
         "query": "은행 폐쇄",
         "engine": "google",
-        "rank": 4,
-        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+        "rank": 8
       }
     ],
     "policy_news": [],
@@ -111,19 +146,7 @@
         "published": "2026-12-24T07:15:00+09:00",
         "query": "신한은행 영업점",
         "engine": "google",
-        "rank": 1,
-        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-      },
-      {
-        "id": "7b6cb0a5906f",
-        "title": "[프로필] 이재규 신한금융 부사장…자산관리솔루션그룹장 출신",
-        "source": "자본시장뉴스",
-        "summary": "[프로필] 이재규 신한금융 부사장…자산관리솔루션그룹장 출신 자본시장뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rSGM1bURiWVdVVDhGd0RBZU9jY1lMNHBkV1FsUF80TTAtWTdTdy1LV0R6bU9aa1VMZ2ctTUo2d1QwcmY3QjZhUjdjRDJWdzVGcmJvQXIycnd4Vnd0V0xmYTRKM19lS1Et?oc=5",
-        "published": "2026-12-24T06:40:00+09:00",
-        "query": "신한은행 영업점",
-        "engine": "google",
-        "rank": 7,
+        "rank": 4,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
@@ -135,19 +158,7 @@
         "published": "2026-12-23T19:46:45+09:00",
         "query": "신한은행 지점",
         "engine": "google",
-        "rank": 12,
-        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-      },
-      {
-        "id": "eeb1443df1ec",
-        "title": "[프로필] '기업영업 전문가' 김찬수 신한은행 부행장",
-        "source": "서울파이낸스",
-        "summary": "[프로필] '기업영업 전문가' 김찬수 신한은행 부행장 서울파이낸스",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ZYkZudGdQZERLSDMyV1ZmLVJlT2RNaVVKT3BOYWxpWmFPOElwcnY3QkRDdG91TWZfVGFEQmtldjZ0RTVmeFBkQkNCaHJyVHVmeW1FQjJsUTFzUmxhTThlNmlMU0FLYm1SbEE?oc=5",
-        "published": "2026-12-23T19:45:18+09:00",
-        "query": "신한은행 지점",
-        "engine": "google",
-        "rank": 14,
+        "rank": 7,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
@@ -160,18 +171,6 @@
         "query": "신한은행 점포",
         "engine": "google",
         "rank": 13,
-        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-      },
-      {
-        "id": "89b53c10a750",
-        "title": "서울 자치구 금고 ‘단독입찰’ 반복…KB국민·신한·우리은행 ‘구역 나눠먹기’ 담합 의혹",
-        "source": "경기신문",
-        "summary": "서울 자치구 금고 ‘단독입찰’ 반복…KB국민·신한·우리은행 ‘구역 나눠먹기’ 담합 의혹 경기신문",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5PdlFHUUdYZDAxMjNZeF9saE5XakVuOEFtU2pLN2xsT2wwVGFmY3pwVHlJV3I2VWlwWkkxM1RLLXdvOWo0T0EtdGRZaWJaRjRFUmlhdUw2MVU2OV80bGpRRmh3?oc=5",
-        "published": "2026-12-20T14:23:05+09:00",
-        "query": "신한은행 지점",
-        "engine": "google",
-        "rank": 9,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       }
     ]
