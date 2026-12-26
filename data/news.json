@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-25T10:40:46.451350+09:00",
+  "updated_at": "2026-12-26T10:34:04.967738+09:00",
   "headline": {
-    "id": "eb7877ccccb7",
-    "title": "\"취약지역 점포 유지\" 약속에도…5대 은행, 영업점 37곳 문 닫는다",
-    "source": "뉴스1",
-    "summary": "\"취약지역 점포 유지\" 약속에도…5대 은행, 영업점 37곳 문 닫는다 뉴스1",
-    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wRHRnaE5lOHpXdUxjTzRpV1NxQUpaTm1QNXhfSUlKWmh0Y2lRMmhrQjdwS3ByX1I3NVBPcnhtdGRPdTFJSENJbTFXRnhkeE5VMXZ2S3AyTmpPOWFiWlJBNXVB?oc=5",
-    "published": "2026-12-21T06:55:00+09:00",
+    "id": "a80ef7116a9f",
+    "title": "점포 폐쇄 문턱 높였지만…5대 은행, 내년 2월까지 37곳 통폐합",
+    "source": "FETV",
+    "summary": "점포 폐쇄 문턱 높였지만…5대 은행, 내년 2월까지 37곳 통폐합 FETV",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkdkU0OFB6eVB5WHAxZmtaY0h2MjdfMUtLdkl0ZTFEb0FCM1dIQzkwQTBLalZ5UzBuVG1tZDNBTV9iUkpEWFJuY3JnVTAxY1B0MEZoNmdwTGNQd2dBZHdvQXM4SFYzT3VQ?oc=5",
+    "published": "2026-12-22T11:10:48+09:00",
     "query": "은행 점포",
     "engine": "google",
-    "rank": 8,
-    "_score": 16.0,
+    "rank": 3,
+    "_score": 20.0,
     "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
   },
   "categories": {
@@ -24,7 +24,7 @@
         "published": "2026-12-24T21:12:09+09:00",
         "query": "은행 영업점",
         "engine": "google",
-        "rank": 2,
+        "rank": 4,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
@@ -36,7 +36,7 @@
         "published": "2026-12-24T16:08:00+09:00",
         "query": "은행 점포",
         "engine": "google",
-        "rank": 4,
+        "rank": 7,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
@@ -52,18 +52,6 @@
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
-        "id": "2b09efda8336",
-        "title": "NH농협은행 삼문동지점 이전 개점…고객 편의 높여",
-        "source": "농수축산신문",
-        "summary": "NH농협은행 삼문동지점 이전 개점…고객 편의 높여 농수축산신문",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vbmVmeU1RdTlVNkdyTXpUSzQxYzZuVXdfRXNBMEtXWTh0S2kyMWlmWjF1ZW00bjJyX1RLUXBvelZoWTRmdVg5Y29HM3F1ZDM2ejVxajBWYzJ5TWhVbU5FUFZwN2lqYTcxTDc3VQ?oc=5",
-        "published": "2026-12-24T11:42:20+09:00",
-        "query": "은행 점포",
-        "engine": "google",
-        "rank": 14,
-        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-      },
-      {
         "id": "0646b37c2b0b",
         "title": "하나은행, 부행장 4명 승진…신규 임원 절반 이상 영업점장 출신",
         "source": "PRESS9",
@@ -72,7 +60,7 @@
         "published": "2026-12-23T21:06:39+09:00",
         "query": "은행 영업점",
         "engine": "google",
-        "rank": 5,
+        "rank": 2,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
@@ -84,19 +72,7 @@
         "published": "2026-12-22T14:31:00+09:00",
         "query": "은행 점포",
         "engine": "google",
-        "rank": 9,
-        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-      },
-      {
-        "id": "a80ef7116a9f",
-        "title": "점포 폐쇄 문턱 높였지만…5대 은행, 내년 2월까지 37곳 통폐합",
-        "source": "FETV",
-        "summary": "점포 폐쇄 문턱 높였지만…5대 은행, 내년 2월까지 37곳 통폐합 FETV",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkdkU0OFB6eVB5WHAxZmtaY0h2MjdfMUtLdkl0ZTFEb0FCM1dIQzkwQTBLalZ5UzBuVG1tZDNBTV9iUkpEWFJuY3JnVTAxY1B0MEZoNmdwTGNQd2dBZHdvQXM4SFYzT3VQ?oc=5",
-        "published": "2026-12-22T11:10:48+09:00",
-        "query": "은행 점포",
-        "engine": "google",
-        "rank": 3,
+        "rank": 8,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
@@ -120,19 +96,8 @@
         "published": "2026-12-21T11:06:01+09:00",
         "query": "은행 점포",
         "engine": "google",
-        "rank": 6,
+        "rank": 5,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-      },
-      {
-        "id": "0655cecec602",
-        "title": "하나은행, 상하이 푸둥지점 폐쇄 이어 난징·선양지점도 제재",
-        "source": "엠투데이",
-        "summary": "하나은행, 상하이 푸둥지점 폐쇄 이어 난징·선양지점도 제재 엠투데이",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE41WjBWeW1VUkhXTFVFZHV6WTFGaHN4b3N4RUFoNlF4TkpvcURfT1FMZmYtR1N1MDRsNDhmNjlBb2lrN3lZdEFDa011ME5hQkV1WGtJaXVfSklqMGx0dUgyblZiaG1yTENOQUUyMDJJRQ?oc=5",
-        "published": "2026-12-20T19:23:13+09:00",
-        "query": "은행 폐쇄",
-        "engine": "google",
-        "rank": 8
       }
     ],
     "policy_news": [],
@@ -146,7 +111,7 @@
         "published": "2026-12-24T07:15:00+09:00",
         "query": "신한은행 영업점",
         "engine": "google",
-        "rank": 4,
+        "rank": 3,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
@@ -170,7 +135,7 @@
         "published": "2026-12-21T20:39:17+09:00",
         "query": "신한은행 점포",
         "engine": "google",
-        "rank": 13,
+        "rank": 12,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       }
     ]

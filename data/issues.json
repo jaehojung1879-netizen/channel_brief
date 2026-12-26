@@ -1,32 +1,59 @@
 {
-  "updated_at": "2026-12-25T10:42:37.869361+09:00",
+  "updated_at": "2026-12-26T10:36:10.386134+09:00",
   "social_finance": [
+    {
+      "id": "c80261a52958",
+      "title": "“신용점수는 낮은 게 좋은 겁니까”…고신용자가 이자 더 내는 카드론",
+      "source": "매일경제",
+      "summary": "“신용점수는 낮은 게 좋은 겁니까”…고신용자가 이자 더 내는 카드론&nbsp;&nbsp;매일경제",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9xc01TNE4xbmVKTWxZVG5GZVBXQ2xJZ1lWWkkzQWJ1dGU5SHpEYk4tNDRPZmZtUTktVTVZMFZTNTNWbjFnVVZQeWFuVXZZTzBsOGZibA?oc=5",
+      "published": "2026-12-26T06:22:21+09:00",
+      "query": "포용금융"
+    },
+    {
+      "id": "6f9ff0eeb7ae",
+      "title": "[인뱅 출범 10년] 은행권 판 바꾼 인뱅…포용금융 '성과', 기업금융 '한계' : 네이버 블로그",
+      "source": "Naver Blog",
+      "summary": "[인뱅 출범 10년] 은행권 판 바꾼 인뱅…포용금융 '성과', 기업금융 '한계' : 네이버 블로그&nbsp;&nbsp;Naver Blog",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQakszMmRwT0VnYllueVpnOGh3YXh3bFNreWdlOWJPNm9BejRUaHZhQ2EzeGNsazgyU1Q1YXl0a2ZHM1VRaEhuRmdxanNwTl84UmFVVnRHSEN0OS16dlJrRUgyejlfN2xycF9yMEtQTlR0N0w2TjdWWFhWUTBJVlZOaVJhd0ZoM3hMY04tY0NxOA?oc=5",
+      "published": "2026-12-26T06:00:35+09:00",
+      "query": "포용금융"
+    },
+    {
+      "id": "78ed0b51539a",
+      "title": "부평구의회 도시환경위, 소상공인 금융지원 확대",
+      "source": "시정일보",
+      "summary": "부평구의회 도시환경위, 소상공인 금융지원 확대&nbsp;&nbsp;시정일보",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBGTjBzQ0lPNzNBdGdkWU9HbzNrbFhMZEk3LUt1RmZFM29kM0pWWm9vaUNmRF9JXzBfNEdDcmR5TmI0WEJncWlEWEl0WU1UVkJZZDl6M2RIZ0xNM0VQX3JGRXJiM011RUhOdDVV?oc=5",
+      "published": "2026-12-25T13:50:00+09:00",
+      "query": "소상공인 금융지원"
+    },
+    {
+      "id": "c0c7341f36f0",
+      "title": "충남신보 대통령 표창…소상공인 금융지원 성과 인정",
+      "source": "천안아산신문",
+      "summary": "충남신보 대통령 표창…소상공인 금융지원 성과 인정&nbsp;&nbsp;천안아산신문",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5QZ05BUjQ2bDRrSzJ4dlJHUjJyVFdfdzRzLWhlRjVFR084cWpaVnVLNjREWk5yd1o3TEU3MXgzZG4tX0I3Nldydm5uS2thRG1uelZTeEt0c2xUZWhXblFOVGFsS2g?oc=5",
+      "published": "2026-12-25T13:41:01+09:00",
+      "query": "소상공인 금융지원"
+    },
+    {
+      "id": "953a91b2798e",
+      "title": "교보생명, 포용금융 앞장…금융권 연말 나눔 행보 이어져",
+      "source": "뉴시스",
+      "summary": "교보생명, 포용금융 앞장…금융권 연말 나눔 행보 이어져&nbsp;&nbsp;뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tVFdOQzhFR0xzV2NwTTg0c1Ayd0tDQ2lNN19qSklSRmlxajJyRFVQU3FLOXo4TE1JeHFleXpHUkhHdHEyY1RJLXJjd2hWZVlwWV9Zd1ZPWVhXNHZRVDc0c9IBeEFVX3lxTE80SnVQeGdHWVRQS2lwd2NJTlNzNFpaT3NFUldvelExVVNxOUFCdnBLTWQ4V3FON3BLTExxa3lNNlpIbnlRd0pTcWZ1N2pHdzhqMDhpY3IwaVFRYXg4SXcyUk5yMkowcmZ0MFM0alBlcFZhOEwyeXF4ag?oc=5",
+      "published": "2026-12-25T10:00:00+09:00",
+      "query": "포용금융"
+    },
     {
       "id": "e92c2fae9cbd",
       "title": "4대 금융지주 내년 조직개편 화두는…포용금융·AI 보안 강화",
       "source": "연합뉴스",
-      "summary": "4대 금융지주 내년 조직개편 화두는…포용금융·AI 보안 강화&nbsp;&nbsp;연합뉴스",
+      "summary": "4대 금융지주 내년 조직개편 화두는…포용금융·AI 보안 강화&nbsp;&nbsp;연합뉴스4대 금융지주 연말 조직개편…포용금융·AI 보안 강화&nbsp;&nbsp;전자신문KB금융, 포용금융 조직 강화…보안 전문 인력도 확충&nbsp;&nbsp;동아일보",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0U1oyWXFGaGFEZ0ViWU5xWS1SLTg4ZXdGRWticEJWNEJWVmR3QTFleEowNEl5clBUTFVPQ1EtYU5ZZ0dFaTR3cDB3MUNmTmkxNmNKeVVNU0JMQVnSAWBBVV95cUxOQS1aYzRjNFlic2xoeElnaGFOcmxFUVlWdkZBYUVJMDNJWWw1aVl3NFlnT21LNmpvRkZheXNzRGJxdU1NNDlTMm10VHdIbTY3T3Y0VzhZdUpmanVRRHViOHA?oc=5",
       "published": "2026-12-25T08:00:01+09:00",
       "query": "포용금융"
-    },
-    {
-      "id": "9007845248b3",
-      "title": "돈 빌리기 어려운 곳에 손 내밀었다…SK·포스코, '실질적 상생' 금융지원 확대",
-      "source": "뉴시스",
-      "summary": "돈 빌리기 어려운 곳에 손 내밀었다…SK·포스코, '실질적 상생' 금융지원 확대&nbsp;&nbsp;뉴시스",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5nNkNiUjktbW1wN1dXUExZd25mcjN3ZGQ4dlJaOU5fYVU0azMycjhqRG9rRGVJY0luaG9IYkNObUdXVmtaTk5jSEdwdmVEWjA4YldldjJJclBOb0k3WDM2M9IBeEFVX3lxTFBsOWk2bUcxQjBZTV8tTVpoWFlxV2FuQVdxbXdEdEtCSm8ySHplWDlMb1BtMzJkYlhUWDNoV2otRm5oYjFwal9Za2hCTDR3QjZSeThHcXBwVEVLd3U5NXpRWnJZbFp6b3RNVER6Q3gybkZqS042WENmRQ?oc=5",
-      "published": "2026-12-25T05:00:00+09:00",
-      "query": "상생금융"
-    },
-    {
-      "id": "62fe66956090",
-      "title": "브리지스톤 타이어 코리아, 우리금융캐피탈과 화물차주 상생 금융지원 업무협약 체결",
-      "source": "다나와 자동차",
-      "summary": "브리지스톤 타이어 코리아, 우리금융캐피탈과 화물차주 상생 금융지원 업무협약 체결&nbsp;&nbsp;다나와 자동차",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAwN2ZWYXVIMWUwdWxlbVJISHJNMURpbDhWcjZHYUxpLTlWaE1sSExJaXY2OUd0ZEFsbEVfWTFBUjA4a1V0aDgxaHJtcXpEOVVLT2Q0SGxIZnJRNFNoVWxTdDFR?oc=5",
-      "published": "2026-12-25T00:04:41+09:00",
-      "query": "상생금융"
     },
     {
       "id": "902ab82b4967",
@@ -38,114 +65,87 @@
       "query": "상생금융"
     },
     {
-      "id": "40cba5862a37",
-      "title": "KB금융, 포용금융 조직 강화…보안 전문 인력도 확충",
-      "source": "동아일보",
-      "summary": "KB금융, 포용금융 조직 강화…보안 전문 인력도 확충&nbsp;&nbsp;동아일보",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBhSGxHRXZMQVA1cG9vbVNwQUtILXUtMzl4X3dHU2JKRGtKQVVSZENFMVFGOUV4bW9RNkNvUG1XWDMtVG1vWG9NblpUejdMeThUQ2w5bDhFc3lJRDM0akpHemRFSDM2YXZQRTdvNy1zMUU2RVZ4Y3fSAWZBVV95cUxQSS15bzZOLVhwMUFWOXA0WmRhU3g4bVVDZmFoV2hqVW9RTDhHSUphODlkekZUT2Z3YWZxT0RiNDBDcnZvbDJVbkJwS2VJLUJ4VHlPeDN3S29LZ1NHdTB3bEFYZVNkNVE?oc=5",
-      "published": "2026-12-24T18:42:21+09:00",
-      "query": "포용금융"
-    },
-    {
-      "id": "571f087c6fa4",
-      "title": "KB금융, 조직개편 실시…포용금융·정보보호·AI 전환에 방점",
-      "source": "전자신문",
-      "summary": "KB금융, 조직개편 실시…포용금융·정보보호·AI 전환에 방점&nbsp;&nbsp;전자신문",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1xSUJyUDhzTUxyNUkzdlVwREd5WXFhYjR5MnY4UTEtUC1BVVpleXl0Y3lfc2tyNXJkQ0g5Q0FLRUF0a2c2c1VDMUM3OGU2dw?oc=5",
-      "published": "2026-12-24T17:21:48+09:00",
-      "query": "포용금융"
-    },
-    {
-      "id": "6019c8e0eb1f",
-      "title": "제주은행의 크리스마스 사회공헌, 산타원정대",
-      "source": "제주매일",
-      "summary": "제주은행의 크리스마스 사회공헌, 산타원정대&nbsp;&nbsp;제주매일",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE50ZVZ6MjF1QWNKa090TnRwMHhpYXFyR21zMUU0anRqREZ3S011MlNXcVVhcmFLZ1R5aW1uZzFZYWY4cUNJamtUTU1xQUdmSmFZSElFblNTRHc2ak55WnctSkJkNm1oM2hDa3JEWQ?oc=5",
-      "published": "2026-12-24T17:12:20+09:00",
-      "query": "은행 사회공헌"
-    },
-    {
-      "id": "4a321cb9fe11",
-      "title": "“천천히, 쉽게 설명해 드립니다”…새마을금고, 금융취약계층 전용창구 운영",
-      "source": "디지털데일리",
-      "summary": "“천천히, 쉽게 설명해 드립니다”…새마을금고, 금융취약계층 전용창구 운영&nbsp;&nbsp;디지털데일리",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9OWTBXNWVoM0htTnp2c0loUmo5Z2xVNXkxV0NBUnFFaExOZlRiMk1YODctWkFwYWdQUmRCR01RSWNuQkVJUVZfWlJ0MXFxbG5BLXM2OEkxcUc3Wmh1VHNsX1Y0MEg?oc=5",
-      "published": "2026-12-24T16:51:47+09:00",
-      "query": "취약계층 금융"
+      "id": "3e1ecd83a842",
+      "title": "브리지스톤 타이어 코리아, 우리금융캐피탈과 화물차주 상생 금융지원 업무협약 체결",
+      "source": "다나와 자동차",
+      "summary": "브리지스톤 타이어 코리아, 우리금융캐피탈과 화물차주 상생 금융지원 업무협약 체결&nbsp;&nbsp;다나와 자동차",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1iVGZHSncteDdidHFabjBoY01lVG0zUHB1NjhYa3dHMEIweXZscDZWVk9MaHQ3WDFjSTZLYmgwc04yYzg3SEFsaXhpRUNyMm9Fb0ROYWs0TU1hLUpOcWc?oc=5",
+      "published": "2026-12-24T17:48:52+09:00",
+      "query": "상생금융"
     }
   ],
   "tech": [
     {
-      "id": "073a59d63302",
-      "title": "亞은행들, 성탄 연휴 노린 AI 해킹에 초비상…휴가도 반납",
-      "source": "이데일리",
-      "summary": "亞은행들, 성탄 연휴 노린 AI 해킹에 초비상…휴가도 반납&nbsp;&nbsp;이데일리",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQUJicXNLZm9OMWNsenVKVkNOc09BVjVaa1Fjbi1mcXhqS1d5Z2NpcmlMMVNDSWIzWDI3UjFSUTF3cXctZm14bmlOY1Qzcm9VVVNEd1JWTnVudGk5T1JWa0JNWWgweU1Sa3ZRWU1MdGlWWFAzYW9zQ2pUcUpTWEhxSQ?oc=5",
-      "published": "2026-12-24T17:26:04+09:00",
-      "query": "은행 AI"
+      "id": "38cf05d09fd3",
+      "title": "일본은행 임원 “디지털 금융 새 국면”…토큰화 결제 실험 끝냈지만 출시일은 미정",
+      "source": "위키트리",
+      "summary": "일본은행 임원 “디지털 금융 새 국면”…토큰화 결제 실험 끝냈지만 출시일은 미정&nbsp;&nbsp;위키트리",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ZZldLVVgwSTZ5QkpqTVlFbDRuMlFSM0g0NEZVN3QteDVVZmlkT2hfMThacmlEejAxWFA2R0lHM0FTb29pckJSWVQ3UHFIUVFwVDRVZ0p3?oc=5",
+      "published": "2026-12-26T03:04:00+09:00",
+      "query": "블록체인 은행"
     },
     {
-      "id": "7b7b93ea7d89",
-      "title": "자동발매기서 수어 상담까지…청각장애인 철도 이용 편의 높인다",
-      "source": "한국철도일보",
-      "summary": "자동발매기서 수어 상담까지…청각장애인 철도 이용 편의 높인다&nbsp;&nbsp;한국철도일보",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCcGNGbmEyZ1RUTkJOd1Z6WFQ2cnBtWHVMZk04RVhsbWZ2cTc2V1VWWm0yaXhjQ052WUk4T1Q2V0Z3RTd0dThHeF9SRWNZRkxseUpZdkNwbDB5bkZIbGhCOGJXMFlIRHhqY0xacFY3NFg?oc=5",
-      "published": "2026-12-24T11:59:05+09:00",
-      "query": "원격화상상담"
+      "id": "8305b4290d7a",
+      "title": "NHN이어 네이버클라우드까지...금융권 CSP 안전성평가 실효성 논란",
+      "source": "지디넷코리아",
+      "summary": "NHN이어 네이버클라우드까지...금융권 CSP 안전성평가 실효성 논란&nbsp;&nbsp;지디넷코리아",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5sY2F2NFZsRDk1MlBNZU9zX1ZZWnR3a1NIZ2FPRzJMTGt1ekVIOG5IV1ZCNk9ZWXFKdGl1WW5aTHQydGZsZnRjdDdkVW9CNTJsLWhJRWV3?oc=5",
+      "published": "2026-12-25T21:12:30+09:00",
+      "query": "은행 클라우드"
     },
     {
-      "id": "18716e0c07fe",
-      "title": "“은행이 발행한 원화 스테이블코인…비자 플랫폼 통해 글로벌 유통 지원” [人터뷰]",
-      "source": "헤럴드경제",
-      "summary": "“은행이 발행한 원화 스테이블코인…비자 플랫폼 통해 글로벌 유통 지원” [人터뷰]&nbsp;&nbsp;헤럴드경제",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE10LXdwVmk1UnVCeTIwM09vcHRDT0h1dUswcGRVMld4WFA2T0xsckVUN1lQYk0yTG5rN2VoYThBUDhJM044dk9WdjcxWHlfdGpoRzdab1FB?oc=5",
-      "published": "2026-12-24T09:28:09+09:00",
+      "id": "06c2d36e58bd",
+      "title": "한국 은행·증권사 70% 이상, 스테이블코인 거래 검토",
+      "source": "TradingView",
+      "summary": "한국 은행·증권사 70% 이상, 스테이블코인 거래 검토&nbsp;&nbsp;TradingView",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Tc0hkanhrYzR4Uk5BYklTR1ZXZWlhRHBlcWQ3OHdtUEYwcUsxd0lCSU5fbHNLdzlGYVJodF9RdVNwUDE0Y2NhWDA1dDRKWGZNRDlZY2NoV3VGQnFUMy1faE5zRGYzUnhuckxNTW1wbw?oc=5",
+      "published": "2026-12-25T20:32:39+09:00",
       "query": "스테이블코인 은행"
     },
     {
-      "id": "0773982505e9",
-      "title": "'예금토큰', 국고보조금 넘어 서울·경북 지역화폐로",
-      "source": "데이터뉴스",
-      "summary": "'예금토큰', 국고보조금 넘어 서울·경북 지역화폐로&nbsp;&nbsp;데이터뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE84TXRTV2s1RUR1Z2g2SjZaN1ZBSmV4R25FdkVyXzF1bGJxeV9aaDR4dGZnakRCcFpXRWhlOUpVei1lZ1pCZmN0OVhqOVhuSHhOOTh0cE5VOHF2ZEJqeVNz?oc=5",
-      "published": "2026-12-24T09:05:10+09:00",
-      "query": "예금토큰"
-    },
-    {
-      "id": "b1f80f19f452",
-      "title": "우리은행, ‘AI가 일하는 은행’ 전환 본격화",
-      "source": "주간동아",
-      "summary": "우리은행, ‘AI가 일하는 은행’ 전환 본격화&nbsp;&nbsp;주간동아대출 필요한 기업, 은행 AI가 먼저 찾는다&nbsp;&nbsp;한국경제“지난달 거래 상위 10개 보여줘”… AI가 알아서 신탁·펀드별로 한눈에[은행, AI 전환의 최전선]&nbsp;&nbsp;문화일보",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GOFpnM09MUUpGZUwzNnRWWURGd0NNVTR0X05DLU1kYXpTLTdjZ1F4UXI4eEQ5RkNJMzZ3SWE5RDZDbzZ1T2tidVBYcWQtYmJRMHo4RHpkRDhfZUxudHVCMzFJbElEUGlJ?oc=5",
-      "published": "2026-12-24T07:00:01+09:00",
+      "id": "2e44b1f2656d",
+      "title": "\"은행·증권 시너지 높이고 AI·보안 강화\"",
+      "source": "매일경제",
+      "summary": "\"은행·증권 시너지 높이고 AI·보안 강화\"&nbsp;&nbsp;매일경제",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE91VHdCbTMzRHJMdndKTnBoaHBaY3g3U2c2SWppN2t6eUVLM2RhaWtyOGM0UmU2UG8za29iNXl4ZFFjbkNybmZiSzg3SzU5RnVsYU9JWA?oc=5",
+      "published": "2026-12-25T17:15:30+09:00",
       "query": "은행 AI"
     },
     {
-      "id": "0b7528c233d6",
-      "title": "전북은행, 글로벌 핀테크 기업 리플(Ripple) 제휴 해외송금 ‘JB 글로벌 쏙송금’ 출시",
-      "source": "전북중앙",
-      "summary": "전북은행, 글로벌 핀테크 기업 리플(Ripple) 제휴 해외송금 ‘JB 글로벌 쏙송금’ 출시&nbsp;&nbsp;전북중앙",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE84QWJUNDhqU0xNUXFrUUtIZVNVLXdBZDBqUmpNUzluS0s3dHdZc0xBb0MyRjJpWkVtZnZfT25tZzZpX0FqTEFLamVkQmM1eWZCTWZabEJ1VjJ5b3ZJWEllc094c2s5OHfSAWtBVV95cUxPREZCV1NQQXBpeV9MZlotUnpzVXBKRUEwMWhmdnd0anRXSnBlcDZwWW4xOXlXNkJiaWxONjJTalJqNkZ1dGllMzJxMVRrQUU1UTkzRm9NdDZQU0VhUXhud2JMdUpHSHpWaTBGRQ?oc=5",
-      "published": "2026-12-23T19:15:15+09:00",
-      "query": "핀테크 제휴"
+      "id": "33a548bb9297",
+      "title": "카드뉴스 - 홍보자료 - 알림마당",
+      "source": "금융위원회",
+      "summary": "카드뉴스 - 홍보자료 - 알림마당&nbsp;&nbsp;금융위원회",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQV2dsTGhHMFp4eXZzb3NSb0NJRl96eE1fVVJFQlVBMHliUjRLenA5ZzFBTWgwYlRDUVRBVEhSMzNtdmNPMGVwZ1JoUTFsZWNiVDh3TDdTUy1xYnA2RjFadE5neV8xQmlXdHVqem9tU0ZBWFB6NTd0WVo5bGJscHBwYkhRSWhib2NLT0lz?oc=5",
+      "published": "2026-12-25T12:54:27+09:00",
+      "query": "오픈뱅킹"
     },
     {
-      "id": "a42e9259d9f3",
-      "title": "AI에 수익만 좇게 했더니…멀쩡한 은행도 ‘뱅크런’ 위기",
-      "source": "서울경제",
-      "summary": "AI에 수익만 좇게 했더니…멀쩡한 은행도 ‘뱅크런’ 위기&nbsp;&nbsp;서울경제",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9GdHVKR3NPNVp5Vk5LMEhwZHpScjQ5c1lWc0hwTHdwM3BDRF9INzJmTVYtd0ZrVTRWd2pmVG5kNmMtYXA5STAtSHF1UWw4RUpWTnfSAVNBVV95cUxQc1BNUnJab2ctUWNRX0xOc0ltMTB3UnlESnpsc2pjTWExaWNtelFjcVYzWER3VGg1TDlSc29hT3UydVlScE45VlNzY1g2WWhJU1Btdw?oc=5",
-      "published": "2026-12-23T17:36:56+09:00",
+      "id": "577c8b63ded8",
+      "title": "‘AI 중앙은행’ 엔비디아, 올해 최소 93兆 투자",
+      "source": "아시아경제",
+      "summary": "‘AI 중앙은행’ 엔비디아, 올해 최소 93兆 투자&nbsp;&nbsp;아시아경제",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBWamZkTFdDWEJqZ1JOeHBXTVNCczNfN0otSFFEdVZ3dDZndUwxY2F4eE1uNjE0Mkd4TF9oQ2NIZVpsYkJPVUFlbzZkSXJNUDJ5alJIbld3Z211WHhrMHhnUTJR?oc=5",
+      "published": "2026-12-25T11:58:45+09:00",
       "query": "은행 AI"
     },
     {
-      "id": "95b61b0dbaf8",
-      "title": "'AI 중앙은행' 엔비디아, 올해 94조원 투자…내년엔 속도 조절하나",
-      "source": "뉴시스",
-      "summary": "'AI 중앙은행' 엔비디아, 올해 94조원 투자…내년엔 속도 조절하나&nbsp;&nbsp;뉴시스",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5QSFR0NU4wLWdBTHlLWkhMeENuQmdLS0JWeHBrbVlrd2hFX0VvSFNicVNKcHJyV3dzOGFXYlBpTXg2UGJQbGotMzR0THVBdm9jWS1UUHdmNTVIdkVKUzVud3BRNWFQM0NNWEx5Mzc3WThDVkVPSmlwSNIBeEFVX3lxTE5QSFR0NU4wLWdBTHlLWkhMeENuQmdLS0JWeHBrbVlrd2hFX0VvSFNicVNKcHJyV3dzOGFXYlBpTXg2UGJQbGotMzR0THVBdm9jWS1UUHdmNTVIdkVKUzVud3BRNWFQM0NNWEx5Mzc3WThDVkVPSmlwSA?oc=5",
-      "published": "2026-12-23T17:15:57+09:00",
-      "query": "은행 클라우드"
+      "id": "e846bc52a84a",
+      "title": "AI 해킹 4개월 새 91배 폭증…韓 은행 노린 '아르텍스' 공포",
+      "source": "이데일리",
+      "summary": "AI 해킹 4개월 새 91배 폭증…韓 은행 노린 '아르텍스' 공포&nbsp;&nbsp;이데일리",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcmppYzJJY3lUVnBJM1BXSUR4cFZNdXpxM0MwbkFIeVN4VWJLOGxZYjAxVmRCQVhuSTlZdzlSRUZWeW1yNm1LeEdVcU05R05LemZGdzNUakRfdWQ3U05YSXM0R3ZORjVDYUYyVnpudERMd0I3MHFTNkFFcUZoNTc4dA?oc=5",
+      "published": "2026-12-25T09:53:36+09:00",
+      "query": "은행 AI"
+    },
+    {
+      "id": "930e7ed278c4",
+      "title": "일본은행, 블록체인 결제·CBDC 실용화 시험",
+      "source": "토큰포스트",
+      "summary": "일본은행, 블록체인 결제·CBDC 실용화 시험&nbsp;&nbsp;토큰포스트",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZUnROa0l0YzVrbzduWnpubUQxZzJYWHlLMmw5TnBSWVdfZW1YdVUybXduTWdqNXd4bUdueWpwVzZLQnpGRDFxV2ZzSm8tVnVkZTZLNXBQdHVVN0XSAWBBVV95cUxOZ09CZGY5N29FRXZyYWZ4SERuYWEzVUZSSXVvVTlHaXRZM2FsZXBNSzZsV2VxOThXS0RNSFZmd3c5UHpIVFFuOG9NRXVBVUUtTmtMZmNzbzdSQVJSM0Z3eEk?oc=5",
+      "published": "2026-12-24T15:00:46+09:00",
+      "query": "CBDC 은행"
     }
   ]
 }
