@@ -1,78 +1,90 @@
 {
-  "updated_at": "2026-12-27T10:00:25.523132+09:00",
+  "updated_at": "2026-12-28T10:33:55.652421+09:00",
   "headline": {
-    "id": "41d6391a487e",
-    "title": "10년 새 50곳 사라진 인천 은행 점포…내년에도 2곳 통폐합 예고",
-    "source": "경기일보",
-    "summary": "10년 새 50곳 사라진 인천 은행 점포…내년에도 2곳 통폐합 예고 경기일보",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9IRVpBN0JoYm5ITkpRbXBmYllPN0NLaXRfTTlQTFhVVmEyZVNURTE0UGRXeFlvSGpod3lVSVBfcERLOXhXTkU2cExHb2cwUjB0enAzNkNjUl9yNFU?oc=5",
-    "published": "2026-12-27T06:30:00+09:00",
+    "id": "ea007ba0e7a9",
+    "title": "5대 은행 영업점 37곳 통폐합… 대면 금융 접근성 우려",
+    "source": "한국보험신문",
+    "summary": "5대 은행 영업점 37곳 통폐합… 대면 금융 접근성 우려 한국보험신문",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE55c1hzRmthN2w5Q0JtZGhRNmVHcHNsejl3RGZvSHBTOXZmMElpd2FxVDVzSDBwWUh6WVUtYjVmOVhvaHF2cUktbk1KbE5HZFhyMkI0RnRIYWtHN2xxODk3NTVzcXU0WUowZUtF0gFvQVVfeXFMUHE2NENtWklUamRkc0ZPdzVFT1FqVzdSRGVjTHZ6ODZJVUpERmhWY2hzSWJ6WkUtZEVFTGlpYmU3TGthTzJBOVdLV1lxX19TSTFvVk05QWNsbVZ3WHpOcHlsTC1aOGRKSTdTZmI3WjFj?oc=5",
+    "published": "2026-12-28T00:00:00+09:00",
     "query": "은행 점포",
     "engine": "google",
     "rank": 1,
-    "_score": 24.0,
+    "_score": 32.0,
     "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
   },
   "categories": {
     "branch_news": [
       {
-        "id": "e77a739ee751",
-        "title": "하나금융, 발달장애 청년 자립 돕는다…은행 지점에 카페 운영",
-        "source": "아이티비즈",
-        "summary": "하나금융, 발달장애 청년 자립 돕는다…은행 지점에 카페 운영 아이티비즈",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBCYmlRUTBSdFIzcEJCX0pOTDl0RjU5SXlHS0U1QklnemdQQTJWZ2ZJVFJYRDVHM3RjcWdDaEJsVGZTU19TLW80NDhqcDZmR2VTMWFsZVBZaVBjLUtGYXFkQ1BsSi1WMDg?oc=5",
-        "published": "2026-12-27T09:47:21+09:00",
-        "query": "은행 점포",
+        "id": "2d203e5563ca",
+        "title": "하나금융, 은행 영업점에 갤러리 카페 조성… 발달장애 청년 14명 일자리 마련",
+        "source": "비즈트리뷴",
+        "summary": "하나금융, 은행 영업점에 갤러리 카페 조성… 발달장애 청년 14명 일자리 마련 비즈트리뷴",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Ka3ZDWlJhVXgzSXVhNTRlSFR6MC10M0kwZFJkN2pfM2JfQVRRa0lLZkNuN082eXYyRDRPOTJLeGx2YkxiNzB3ZUlEb3FfOUtKbDc3b05YbjdiQnpMbTdWMVRwaWFCSVRtc0NOSWFGQ2Q?oc=5",
+        "published": "2026-12-27T23:54:07+09:00",
+        "query": "은행 영업점",
         "engine": "google",
         "rank": 3,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
-        "id": "fb83f4b1f4c7",
-        "title": "은행 영업점이 발달장애 청년 일터로…하나금융, 갤러리 카페 오픈",
-        "source": "세계비즈",
-        "summary": "은행 영업점이 발달장애 청년 일터로…하나금융, 갤러리 카페 오픈 세계비즈",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BcF9hOGlYWUljYkhjM2llbjJSN3RtS01wc3hzRHFKTmFMbjVpX2VrdFJRelFWeXhPdVkxM1JESjdTYkk3a1JQUzRBM2JheEIwTHE4MTVJTEFvQQ?oc=5",
-        "published": "2026-12-27T09:00:00+09:00",
+        "id": "3c590cb51aea",
+        "title": "하나금융, 은행 영업점에 장애인 일터 조성… 카페·갤러리 결합한 상생 공간",
+        "source": "Korea IT Times",
+        "summary": "하나금융, 은행 영업점에 장애인 일터 조성… 카페·갤러리 결합한 상생 공간 Korea IT Times",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1uYmRFaW90U1pGNVVscDhXcjZhMGg4LVVwNEpnOVlmQ3FMZFc3eTBGSVE0cENwdFVJUzZnWVhvWmdTaUh6N2FXSDhtbjRvYmtHNndlTWctNUdZTWJCcENuVndNUTJiWU8zNjhlLXd4ZUE?oc=5",
+        "published": "2026-12-27T13:34:52+09:00",
+        "query": "은행 영업점",
+        "engine": "google",
+        "rank": 8,
+        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+      },
+      {
+        "id": "15c918435e69",
+        "title": "하나금융, 은행 영업점에 ‘갤러리카페’ 공간 제공…발달장애인 일자리 창출",
+        "source": "경향신문",
+        "summary": "하나금융, 은행 영업점에 ‘갤러리카페’ 공간 제공…발달장애인 일자리 창출 경향신문",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pX2FwOXZPTkxYbWgyMDc0cjh6WDU2Ym51RHc5NXdqM2JJSjRKNTFKRzFWSlcwRHhPRTBFRTI4NUh1Q19OaGUxc0JBZmNCMDhweHBoMWw5WkpuZ9IBX0FVX3lxTE1uSDV1OWxIaHNQaExGbFpna0psVTlQbUExMnJvS1ZIUHBFVENHTHJ3RHdDdExaSlA1RlliTDRfRTdDRnBVc3JtR1cwMGJaNUVQb2FXRHFLdzFCMmQtUDZF?oc=5",
+        "published": "2026-12-27T13:32:00+09:00",
+        "query": "은행 영업점",
+        "engine": "google",
+        "rank": 2,
+        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+      },
+      {
+        "id": "6b1536326d5e",
+        "title": "하나금융, 은행 지점에 '갤러리 카페' 조성… \"발달 장애인 자립 지원\"",
+        "source": "한국일보",
+        "summary": "하나금융, 은행 지점에 '갤러리 카페' 조성… \"발달 장애인 자립 지원\" 한국일보",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB4MjIwTDRUeDljSUdHU3JFeWV5czZwcUp0QWZNalhiOVU2eHpoX050RUxIZGdiVDg4elFQWXZhQ0JmaXhuekhubk9aY2ZNOVVvNFVJUlFjNF9XRFlUWE05RnJ4M3pUZFhmc0wyN2NuMVAzQTDSAXNBVV95cUxQeDIyMEw0VHg5Y0lHR1NyRXlleXM2cHFKdEFmTWpYYjlVNnh6aF9OdEVMSGRnYlQ4OHpRUFl2YUNCZml4bnpIbm5PWmNmTTlVbzRVSVJRYzRfV0RZVFhNOUZyeDN6VGRYZnNMMjdjbjFQM0Ew?oc=5",
+        "published": "2026-12-27T12:10:00+09:00",
+        "query": "은행 영업점",
+        "engine": "google",
+        "rank": 14,
+        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+      },
+      {
+        "id": "5bbe276e84a3",
+        "title": "[심층분석] 하나금융, 은행 영업점의 사회적 가치 실험…발달장애인 고용·예술·금융공간 결합한 ‘사랑하나 Gallery Cafe’",
+        "source": "뉴스밸류",
+        "summary": "[심층분석] 하나금융, 은행 영업점의 사회적 가치 실험…발달장애인 고용·예술·금융공간 결합한 ‘사랑하나 Gallery Cafe’ 뉴스밸류",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6NjhrQXM0dzdVc0I1Tm1aYVRiNEt4ekxiQ09ENXBQd0t1SUhSZDN5cEZmd0NpSU92d0l2YTVfMjNJR2ZWSVR4b09ia29iMkh5clh0MmRscHlpUHdSdUlTbEZ4c3JaamhhWEE?oc=5",
+        "published": "2026-12-27T08:30:00+09:00",
         "query": "은행 점포",
         "engine": "google",
         "rank": 5,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
-        "id": "5e7e14cba132",
-        "title": "하나금융, 은행 지점에 갤러리 카페⋯발달장애인 일자리 창출",
-        "source": "이투데이",
-        "summary": "하나금융, 은행 지점에 갤러리 카페⋯발달장애인 일자리 창출 이투데이",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBlU2JuTjBXRkVjVzNOZjlrNlNWOENBV1dQbW42cHcwdDYtVlJjczdVdWN1MnN0ajl1dmlCdDBCYkVTME02aUlCWHF5eExaaE81Qml4Mw?oc=5",
-        "published": "2026-12-27T08:51:00+09:00",
-        "query": "은행 영업점",
+        "id": "41d6391a487e",
+        "title": "10년 새 50곳 사라진 인천 은행 점포…내년에도 2곳 통폐합 예고",
+        "source": "경기일보",
+        "summary": "10년 새 50곳 사라진 인천 은행 점포…내년에도 2곳 통폐합 예고 경기일보",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9IRVpBN0JoYm5ITkpRbXBmYllPN0NLaXRfTTlQTFhVVmEyZVNURTE0UGRXeFlvSGpod3lVSVBfcERLOXhXTkU2cExHb2cwUjB0enAzNkNjUl9yNFU?oc=5",
+        "published": "2026-12-27T06:30:00+09:00",
+        "query": "은행 점포",
         "engine": "google",
-        "rank": 10,
-        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-      },
-      {
-        "id": "c078b2965af4",
-        "title": "하나금융, 영업점에 '사랑하나 갤러리 카페' 개소…발달장애인 14명 근무",
-        "source": "전자신문",
-        "summary": "하나금융, 영업점에 '사랑하나 갤러리 카페' 개소…발달장애인 14명 근무 전자신문",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAxVHFsUGdNOWlld1NSTzB2Y3FlQzRaTVByVGM0Z2thTmEyaUlHTjVXWEtRRllJQm1aeFBzZmNhT3ZiSzMzeUxlbFQ0amxCUQ?oc=5",
-        "published": "2026-12-27T08:47:47+09:00",
-        "query": "은행 영업점",
-        "engine": "google",
-        "rank": 4,
-        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-      },
-      {
-        "id": "08376d4daa85",
-        "title": "우리금융, 본부 부서장부터 영업점장까지 인사 단행…지주·은행 새 진용",
-        "source": "베타뉴스",
-        "summary": "우리금융, 본부 부서장부터 영업점장까지 인사 단행…지주·은행 새 진용 베타뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE81TkhnbEhsRWU4Vmh4Y3VJVXhkallPdEFzN1FYQU1UQTVjbnlXOHgzc0FrN0EzU0VMaUZSVU0tLTQxQkNxY2UxalFrazJmd3NXVGJsQlM5N285X0RqdEVPaG15OUM?oc=5",
-        "published": "2026-12-24T21:12:09+09:00",
-        "query": "은행 영업점",
-        "engine": "google",
-        "rank": 12,
+        "rank": 2,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
@@ -84,7 +96,19 @@
         "published": "2026-12-24T17:00:00+09:00",
         "query": "은행 영업점",
         "engine": "google",
-        "rank": 9,
+        "rank": 16,
+        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+      },
+      {
+        "id": "78108fa3640c",
+        "title": "점포 92곳 줄어도 서민대출은 2년 연속 1위…우리은행 새희망홀씨, 올해 목표는 126%",
+        "source": "녹색경제신문",
+        "summary": "점포 92곳 줄어도 서민대출은 2년 연속 1위…우리은행 새희망홀씨, 올해 목표는 126% 녹색경제신문",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5hOG5uUzFjNWRqTW55ZjdBRkdzRlM1Rl9JYUU1VVRNbS0xXzdhRm9nbHZYamlYX1BGaldsRjAzMXNocGJ1bXJ2VkRMWXVhX0UwczVSMWFVbWkxTjduSVhJRVpobG1fcmV1?oc=5",
+        "published": "2026-12-24T16:08:00+09:00",
+        "query": "은행 점포",
+        "engine": "google",
+        "rank": 10,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
@@ -96,36 +120,24 @@
         "published": "2026-12-24T12:49:46+09:00",
         "query": "은행 점포",
         "engine": "google",
-        "rank": 4,
-        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-      },
-      {
-        "id": "314604e8711a",
-        "title": "은행 점포 줄어드는데…신협, 전남광주서 영업망 확장 왜?",
-        "source": "남도일보",
-        "summary": "은행 점포 줄어드는데…신협, 전남광주서 영업망 확장 왜? 남도일보",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qZ3NEVll5WE04eUpKLUdWTEE0VXdmR0t5UjVDYjVHZ1kwMHBTNVpsOGx1WXRrQlVtR1dCQnNrWkpyZkRJNm9nRHk5RFE2bWFhLXNIV3VBWFBNOHB3TE5FdnFLSE9iNjFPZTNqLdIBcEFVX3lxTE1WYUlKUE9zNXlMS015M0lZbDhCb0otRHFEY0RpSWdjejN5RFlhVTJmcHRUbFAtakpYU19XQXNKY3JiclEzS3A0OE52X1pCRndDd2dzd3dWcTA1SHNocjJveVIzNWJ2ZW15T0VfVkZaUDQ?oc=5",
-        "published": "2026-12-22T14:31:00+09:00",
-        "query": "은행 점포",
-        "engine": "google",
-        "rank": 11,
-        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-      },
-      {
-        "id": "a80ef7116a9f",
-        "title": "점포 폐쇄 문턱 높였지만…5대 은행, 내년 2월까지 37곳 통폐합",
-        "source": "fetv.co.kr",
-        "summary": "점포 폐쇄 문턱 높였지만…5대 은행, 내년 2월까지 37곳 통폐합 fetv.co.kr",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkdkU0OFB6eVB5WHAxZmtaY0h2MjdfMUtLdkl0ZTFEb0FCM1dIQzkwQTBLalZ5UzBuVG1tZDNBTV9iUkpEWFJuY3JnVTAxY1B0MEZoNmdwTGNQd2dBZHdvQXM4SFYzT3VQ?oc=5",
-        "published": "2026-12-22T11:10:48+09:00",
-        "query": "은행 점포",
-        "engine": "google",
-        "rank": 7,
+        "rank": 3,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       }
     ],
     "policy_news": [],
     "shinhan_news": [
+      {
+        "id": "bb5d1a65f185",
+        "title": "'박지수 맹위' KB, 신한은행 꺾고 시즌 10승 선착…단독 선두 등극",
+        "source": "뉴시스",
+        "summary": "'박지수 맹위' KB, 신한은행 꺾고 시즌 10승 선착…단독 선두 등극 뉴시스",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1lc2NCUE00WS1URkpxem1JWnNqOGU3WUpoUUlMeDJocVdoOG5kZEE1NlA4Q1JpUHBQYVFFb1gzTmN4N2g1VkNDa012RWphYmUxaGo3bFliT1ZwTGMzYjZmddIBeEFVX3lxTE9fMk12YzZaY01OdUFpc3h5bm5hY3kwYXRKMVB6NzV1VW9qQUpKdkZRSHpTSEQ4T2xybV90Uk9QYU1MUEJVMEpOZVB3RGF6MzdLbEczNkI4Yk80QXBZbGNIZk9NMHFsYVB6V2NpWWFJYVpXMkhLYmlGbg?oc=5",
+        "published": "2026-12-27T18:14:01+09:00",
+        "query": "신한은행 점포",
+        "engine": "google",
+        "rank": 4,
+        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+      },
       {
         "id": "8c9021e2a7e8",
         "title": "대출 세 배 늘었는데 합계는 제자리… 신한은행 인도 공시 633억원 불일치 논란",
@@ -135,7 +147,7 @@
         "published": "2026-12-26T17:52:13+09:00",
         "query": "신한은행 영업점",
         "engine": "google",
-        "rank": 1,
+        "rank": 3,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
@@ -159,7 +171,7 @@
         "published": "2026-12-24T07:15:00+09:00",
         "query": "신한은행 영업점",
         "engine": "google",
-        "rank": 3,
+        "rank": 4,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
@@ -171,7 +183,19 @@
         "published": "2026-12-23T19:46:45+09:00",
         "query": "신한은행 지점",
         "engine": "google",
-        "rank": 7,
+        "rank": 8,
+        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+      },
+      {
+        "id": "eeb1443df1ec",
+        "title": "[프로필] '기업영업 전문가' 김찬수 신한은행 부행장",
+        "source": "서울파이낸스",
+        "summary": "[프로필] '기업영업 전문가' 김찬수 신한은행 부행장 서울파이낸스",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ZYkZudGdQZERLSDMyV1ZmLVJlT2RNaVVKT3BOYWxpWmFPOElwcnY3QkRDdG91TWZfVGFEQmtldjZ0RTVmeFBkQkNCaHJyVHVmeW1FQjJsUTFzUmxhTThlNmlMU0FLYm1SbEE?oc=5",
+        "published": "2026-12-23T19:45:18+09:00",
+        "query": "신한은행 지점",
+        "engine": "google",
+        "rank": 14,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       }
     ]

@@ -1,77 +1,41 @@
 {
-  "updated_at": "2026-12-27T10:01:51.629313+09:00",
+  "updated_at": "2026-12-28T10:35:17.231245+09:00",
   "items": [
     {
-      "id": "e58cf1c9bfef",
-      "title": "창동·상계(3단계) 택지개발지구 지구단위계획 도시․건축공동위원회 ‘수정가결’",
-      "source": "국민기자뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9HTkNKeUJQemc0UzF0UDF0TUQ0UnpSX3R5WUdiTkpTNkI1c0NNWnhLNWNEV1U1NFd4Zm1sQUhhdHJjN2FGTzBfZktJX0M2ZHlyT2dsMXZ4NGUxRnhONFdhRlVqRdIBZ0FVX3lxTFB1TFFZV2lkdy1GTlVSRTZESUljaTAyTUh6NE5IMnMwaS1wbkQ4akJOcnlWMXZfX3NQNDdSV3Z5VXZoZ0cwbzBSN2RET3B1LTY5ZUdCT0djd1l2U0FhX0ozZGZLVFR5V1U?oc=5",
-      "published": "2026-12-26T10:00:00+09:00",
-      "date": "2026-12-26",
-      "query": "복합개발 지구단위계획"
+      "id": "75cefeaf7bc8",
+      "title": "용인시 올해 최고 뉴스는 ‘철도망 확충’…반도체 국가산단 착공은 6위",
+      "source": "데일리엔뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2Vk1CZ3E0MjA4X1lKY0tFa0oyczJ0Y2pXM2Q0WXlHaGJuSkh0Tm1WVGJCel9BZk9LU3E2cXd4Z1k0VmM3RmFZa2Vua0REZHYwN081YnU4QTY3UQ?oc=5",
+      "published": "2026-12-28T07:47:29+09:00",
+      "date": "2026-12-28",
+      "query": "반도체 국가산단"
     },
     {
-      "id": "10524d04b700",
-      "title": "광주대, 호남권 반도체 국가산단 조성 앞두고 반도체 안전·품질공학과 석사과정 신설",
-      "source": "파이낸셜뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrRTkyUUlWYVozT1o0OHZLeEt5OGtoOHdtQjd0Z2gtN0czVGR0eHRNSXltTmtpdHVRVHJnaWtFVy1BWEtGbkpOZnF5bFozSVc4eFpwME5SM3E2Zw?oc=5",
-      "published": "2026-12-24T14:55:08+09:00",
+      "id": "eb644e7c776a",
+      "title": "‘호남권 반도체 첨단국가산업단지 조성안’ 국무회의 의결 전남광주통합특별시, “부지 확장·예타면제 대상 포함…환영”",
+      "source": "더코리아",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE94S3dRZ2NPMzMzVWhBdWI4am41RUlDR0xTMmxsMzVOb3MtVXlXMnE4QzM2WkprR1FhX1dWSHE3OV9sU0M5a3pndWtEWQ?oc=5",
+      "published": "2026-12-27T19:30:25+09:00",
+      "date": "2026-12-27",
+      "query": "반도체 국가산단"
+    },
+    {
+      "id": "2460961af277",
+      "title": "호남반도체 첨단국가산단 조성 탄력… 일대 토지거래허가구역 94% 축소",
+      "source": "기계신문",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5JRjJSMDQyZEpNcEJmM2tkVVlfcU9SUFRIS1kzdXBQbE80eEFNVHlvNG9EMnRnME41T2FUTlBaZ3hRQkpfemJ3QndJeGRmaUZTeklDSUo1ZVUyczk3aTVCRmJqckpUcHc?oc=5",
+      "published": "2026-12-24T16:18:52+09:00",
       "date": "2026-12-24",
       "query": "반도체 국가산단"
     },
     {
-      "id": "f525833beeb3",
-      "title": "창동역 일대 지구단위계획구역 결정안 수정가결",
-      "source": "한국주택경제신문",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1aZXI4ZWtSSWxiVUttWHV5clVGT09sSmFEVWVOWXUwTVV5QURzUm1EVmo1LUg2c0xUdWdsMU1NVUEyazc4UmVpamEzc2djWGVmRFZWb2o4VmRNQUEtUlp1UzhzRjMtUG9t?oc=5",
-      "published": "2026-12-24T14:39:50+09:00",
-      "date": "2026-12-24",
-      "query": "복합개발 지구단위계획"
-    },
-    {
-      "id": "969c04043a8b",
-      "title": "호남 반도체 산단 토지거래허가구역 94% 해제 공고(종합)",
-      "source": "연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BSDlManRlcjZWQS1UVktLSTRqNFRVS1RDSldzRHpEQXNtREY1NWFnclBaNG9GZDBpTGI0MjlvbEtSRHliR1cyQjVrMTBZNU5XOUxnbjl6Tk5NUFnSAWBBVV95cUxQMmFxWm95NWtBVUdVd1V0YkgybzRBN1dPNHdwWXpNM0hKbWJ2LTFWTk94SURKUGtGYkpCWmVjbFhxWEpkc3NXQVZUTzl0aXEzSUVMUmhaZVUtQ0pFSUV1NGQ?oc=5",
-      "published": "2026-12-24T14:15:06+09:00",
+      "id": "75fa2555fc0c",
+      "title": "호남반도체 국가산단 토지거래허가구역 364㎢→21㎢ 조정 공고",
+      "source": "KBC광주방송",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lRHI2c2o5ZTZHLUNQdmxXRW42SlJzSThMYmdzRUVGV1QyZl9YMlYwNVVYOW5YRUlxUVB2dG5hM21mNkRkcVBKdU9fdWIyNXBvVjlsUVVJVDRzVE5JZ3VHRQ?oc=5",
+      "published": "2026-12-24T14:55:27+09:00",
       "date": "2026-12-24",
       "query": "반도체 국가산단"
-    },
-    {
-      "id": "32e22c016d7b",
-      "title": "호남반도체 국가산단 토지거래허가구역 364㎢→21㎢",
-      "source": "서울경제TV",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5KVmRGYjRtU2pFd1BVS01VREhDb2xPMmdOcVFBd2w5N0JkWW5ZQnlQWk5MNzQyYmtDVG9iR1dTUjBWU1c1VklFdU42cUQxdGV3TUFEd2o0dzRmU1lxdUw3eXdoNm0?oc=5",
-      "published": "2026-12-24T13:11:58+09:00",
-      "date": "2026-12-24",
-      "query": "반도체 국가산단"
-    },
-    {
-      "id": "471c54f08536",
-      "title": "호남반도체 국가산단 토지거래허가구역 364㎢→21㎢ 조정…규제 94% 축소",
-      "source": "전자신문",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9rcVo0RXRLekpYN21DSzJPcS0yYzh2SzE4WTQzSjVYSW5Mcm14SkhvNmxRVXVMNGFEeXZqM1lhY0owRWFRZEhVSmxwNWVWUQ?oc=5",
-      "published": "2026-12-24T12:55:08+09:00",
-      "date": "2026-12-24",
-      "query": "반도체 국가산단"
-    },
-    {
-      "id": "008e1a9ea366",
-      "title": "창동·상계 택지지구, 고밀 복합개발…창동역 특화구역 용적률·높이 1.3배 완화",
-      "source": "Chosunbiz",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNX2hVMDZTWWplV0g0TzZFcGQ3bjlPVHZqQ25sbkJlTnF1YUtGeVNXLTRMRnROdUk3UzdRVm9RN1p6cUxjQ0tMTmlsQ1kxdjBRcm9pTUFxTGVvc01qYnpEMWdHMnpmRHpqUmNCSmZ1ZlFVaGFtWXYtc0JMVmxldncweTktRXQ4U0ZBem9PdW1sYlZ4cmtsNEhHSNIBrAFBVV95cUxPeWxIVm1zZ056NXF1ZGpWdTQ0T0tXaERCNFBlWDNWb2xHbFhKVnV2RXVJM3IwaDRGUFJ4bWl0RVY1R1ZNdVRSRWZzRnY2SU5kR25NdzlkVm8wTllzNmpPMTJtbGtVRGhLclFEM0dRZXFiSW9hWUtJcGV6MmN0akNaSkhqZXV3SGVkVmU2OFJiMXhQM1hwWXdTQzNnZW1SWW43U09ta3RGWVJOQlhj?oc=5",
-      "published": "2026-12-24T11:03:00+09:00",
-      "date": "2026-12-24",
-      "query": "복합개발 지구단위계획"
-    },
-    {
-      "id": "b2051bc9baba",
-      "title": "창동역·청량리전통시장·고속터미널역 등 지구단위계획구역 지정",
-      "source": "연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tRXlTX2lXcy0teVhNZldmR1NxSHlZaGJlQ2F4eFFLQThkOTVGeGR4WkN6ckpQZ29wN3RDNE13ZEJQV2F4OVd5clhiUlR2VVVQcERGYlZuSjFRM1XSAWBBVV95cUxPWDNyeUNZVmp5a3BYZmd2dENtaHhoMVgzZURLMjVZa0dNYi12QmJ0UkdvdW1mTy02Q045MUdGS1NnYVJNbFBZVExCNDdmY3RKc1VlNWt1MEp5M0puRDcxTjc?oc=5",
-      "published": "2026-12-24T10:00:03+09:00",
-      "date": "2026-12-24",
-      "query": "복합개발 지구단위계획"
     },
     {
       "id": "64dffcc8c157",
@@ -88,6 +52,15 @@
       "source": "매일일보",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zcTc1ZU1jdUZNUy1od1FjRDJDdTNaU29vV0dCZHZOZUFkLWdRMjRMc2NCU2xDMXFiTjVITnpUaU5jZ21TRlE0bnNPTjNJSFZQenhNUkdRcEszbGpoa3RUOVhzZm0?oc=5",
       "published": "2026-12-23T15:27:45+09:00",
+      "date": "2026-12-23",
+      "query": "도시재생 활성화계획"
+    },
+    {
+      "id": "0b623f3fc32d",
+      "title": "평택시, 「2035 도시재생 전략계획 수립」 주민설명회 개최:시대일보",
+      "source": "시대일보",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA3QWE3YlE3ZHBhbEZSRjAwcUhCdlIxR0s0WlVHSVRsOUQwUmdSc1YtWF9VRHpockgyUm53Ty1xNGszUE5vREM5RzB5Z2FOdzlnbmkyc3VUbDBhc0lhZGZPZTd30gFnQVVfeXFMT3lpMkVJd2puVjhfak9WRVREZWFwN29fM1A5MmtCSkRDSm4ydkpfYkpRUTZKdExubDhHamt3bllhdHdfcTdtdXQ1M2M5UVlLV05UX3hYVHV4UWhQcHhPZWplWTNqYmxmRQ?oc=5",
+      "published": "2026-12-23T14:44:00+09:00",
       "date": "2026-12-23",
       "query": "도시재생 활성화계획"
     },
