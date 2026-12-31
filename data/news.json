@@ -1,20 +1,56 @@
 {
-  "updated_at": "2026-12-30T11:07:10.066761+09:00",
+  "updated_at": "2026-12-31T10:53:11.400994+09:00",
   "headline": {
-    "id": "6b7b3edd8d0d",
-    "title": "남들 닫을 때 버티더니…기업은행도 점포 폐쇄 저울질",
-    "source": "SBS Biz",
-    "summary": "남들 닫을 때 버티더니…기업은행도 점포 폐쇄 저울질 SBS Biz",
-    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9OYkk5SjkyeHd1NzYzeXd5MHlWTVd5S0Uwb2ItMENjRC02a0F1aWZ4YTZaenltUW1FdktZNzJvS3ducTZsZzM1aW14WS1PMDJOVnM4MmdrbjPSAVhBVV95cUxPTmJJOUo5Mnh3dTc2M3l3eTB5Vk1XeUtFMG9iLTBDY0QtNmtBdWlmeGE2Wnp5bVFtRXZLWTcyb0t3bnE2bGczNWlteFktTzAyTlZzODJna24z?oc=5",
-    "published": "2026-12-29T11:23:00+09:00",
+    "id": "7066178a4497",
+    "title": "'AI·비대면' 은행 점포 통폐합 자산관리 중심 재편… 고령층 접근성 우려",
+    "source": "글로벌이코노믹",
+    "summary": "'AI·비대면' 은행 점포 통폐합 자산관리 중심 재편… 고령층 접근성 우려 글로벌이코노믹",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNmRBMzZUT0xBanFWOTl1ZHY0VXhtbHhwTlRXd1ZKSmlZSGh3UTJ6RERubG9Lb1dTbURqN0NLbHNoS211MDQ1NzR1cENnRU9lckV0RWxlckllMFdncVkwNlRLa3NxU3ZGaUV1aTQ0TFNnU3JQRWNuU3EtOHpXT2x1cThqTzY?oc=5",
+    "published": "2026-12-29T05:30:00+09:00",
     "query": "은행 점포",
     "engine": "google",
-    "rank": 6,
-    "_score": 21.0,
+    "rank": 1,
+    "_score": 18.0,
     "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
   },
   "categories": {
     "branch_news": [
+      {
+        "id": "0a83017c8bdb",
+        "title": "경찰, 우리은행 지점 압수수색... 前 투자금융본부장 부당 지원 의혹",
+        "source": "조선일보",
+        "summary": "경찰, 우리은행 지점 압수수색... 前 투자금융본부장 부당 지원 의혹 조선일보",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaXBxeFZiWlExcmJHQWpSRUQ0LVBrTm5PWV9YWEdMekx4TTJSR3dESkVFY1k0cktzUlJrTlFtVUF6d2Y5UnNzZmFhV2lzX2xrd0xPc3hVUThvTVBabHJKcXhLQlR6UzRCY28xRlVSUUdPTU1pYktQNnplZ2tYNG9EMEZ0UGtkTXp1X0psVGdBXzk?oc=5",
+        "published": "2026-12-30T22:20:00+09:00",
+        "query": "은행 점포",
+        "engine": "google",
+        "rank": 5,
+        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+      },
+      {
+        "id": "26d67f33c1d9",
+        "title": "IBK기업은행, 법인 인증서 영업점 방문 없이 발급",
+        "source": "글로벌이코노믹",
+        "summary": "IBK기업은행, 법인 인증서 영업점 방문 없이 발급 글로벌이코노믹",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNa3Y4SGFkNHJlYTAtcVB4Y2puSUZfQmdRb2J3REZFOXoyYXR3TjVWRFR3eG00YzJkbmVzUjhGVnZYVDlEZGpLRFR0R2VlZTh3VEsxY01XcmJDbGwzX2NXTzFtUWFRbE45RmlnQ3hRZG5hbTlOX2lST1VscXZneXRoSUN1MA?oc=5",
+        "published": "2026-12-30T16:02:52+09:00",
+        "query": "은행 영업점",
+        "engine": "google",
+        "rank": 2,
+        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+      },
+      {
+        "id": "0c8a0b536241",
+        "title": "[단독] 국민은행, 영업점서 홈플 뗀다…\"작전동홈플러스→작전역\"",
+        "source": "뉴스드림",
+        "summary": "[단독] 국민은행, 영업점서 홈플 뗀다…\"작전동홈플러스→작전역\" 뉴스드림",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9EYlN2YVlNTTMxYTdlcGhFem1tWjhCRFZScHpmTVItRVR6UWlLTHZKMk96amdfUlU5NU1rNVhrbjZKTTdvM090US1SNWxQVzlqSl9SMm16WmVBaEtwTVhzb0dOMExEZ0c0RENv?oc=5",
+        "published": "2026-12-30T14:08:24+09:00",
+        "query": "은행 점포",
+        "engine": "google",
+        "rank": 11,
+        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+      },
       {
         "id": "39007c152984",
         "title": "웰컴저축은행, 전국 영업점 8곳 ‘한파 쉼터’로 개방",
@@ -24,19 +60,7 @@
         "published": "2026-12-29T21:18:00+09:00",
         "query": "은행 영업점",
         "engine": "google",
-        "rank": 1,
-        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-      },
-      {
-        "id": "f5c3e626a8c6",
-        "title": "웰컴저축은행, 영업점서 추위 피하세요…무료 음료 제공 한파 쉼터 운영",
-        "source": "시사캐스트",
-        "summary": "웰컴저축은행, 영업점서 추위 피하세요…무료 음료 제공 한파 쉼터 운영 시사캐스트",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XaHJETERfY09zZ3R6MWpzWF9kaHFLMGFOdDJoOVZxTzVFNnB4S2IwelVXOGVickhoOHpjUlJVdXAxeFd4T1NsN05BUmNOcEhUOFRyeEpFS3RVbkJTMmpBRmYzUXg4NjRE?oc=5",
-        "published": "2026-12-29T18:26:32+09:00",
-        "query": "은행 영업점",
-        "engine": "google",
-        "rank": 6,
+        "rank": 15,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
@@ -48,19 +72,7 @@
         "published": "2026-12-29T17:25:00+09:00",
         "query": "은행 점포",
         "engine": "google",
-        "rank": 2,
-        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-      },
-      {
-        "id": "89998c4ed00f",
-        "title": "NH농협은행 국외점포 '사업본부'로 격상, 강태영 \"현지에 뿌리내려 수익 창출\"",
-        "source": "비즈니스포스트",
-        "summary": "NH농협은행 국외점포 '사업본부'로 격상, 강태영 \"현지에 뿌리내려 수익 창출\" 비즈니스포스트",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9GbmJoSUQtTVBWNzhqYUFVYkNnZHF1Z1hGWDh0al9EYi1POVVWRE1STFhSYm9reFk1X2F6dUR4UkYwcjBzQUJlaXBrakhLZ3gwMVpFQWIwSktkSkhqeFNEQkl3RXlLTkJEQnBFUlNlQmxYd3M?oc=5",
-        "published": "2026-12-29T16:39:38+09:00",
-        "query": "은행 점포",
-        "engine": "google",
-        "rank": 11,
+        "rank": 7,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
@@ -72,7 +84,7 @@
         "published": "2026-12-29T15:15:43+09:00",
         "query": "은행 영업점",
         "engine": "google",
-        "rank": 5,
+        "rank": 12,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
@@ -84,8 +96,32 @@
         "published": "2026-12-29T12:42:19+09:00",
         "query": "은행 점포",
         "engine": "google",
-        "rank": 5,
-        "ai_summary": ""
+        "rank": 8,
+        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+      },
+      {
+        "id": "76fe1f9332db",
+        "title": "“해외 점포를 ‘사업본부’로 격상”… NH농협은행, 글로벌 전략 연말로 앞당겼다",
+        "source": "스마트경제",
+        "summary": "“해외 점포를 ‘사업본부’로 격상”… NH농협은행, 글로벌 전략 연말로 앞당겼다 스마트경제",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9JeTdad0IzQzdoVXBTRTVseHBfWktYRjh4aGFiVExjRlgyMWdEQkZYLUdGN2VYdzlJcy1SdnIwMmFhV2U5Umt4SXRSbzA2ZkVDWkZkVlBfX2h1a05IOU1rMnNBYWNrVE1DbHA3eHk4bks?oc=5",
+        "published": "2026-12-29T11:46:42+09:00",
+        "query": "은행 점포",
+        "engine": "google",
+        "rank": 16,
+        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+      },
+      {
+        "id": "6b7b3edd8d0d",
+        "title": "남들 닫을 때 버티더니…기업은행도 점포 폐쇄 저울질",
+        "source": "SBS Biz",
+        "summary": "남들 닫을 때 버티더니…기업은행도 점포 폐쇄 저울질 SBS Biz",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9OYkk5SjkyeHd1NzYzeXd5MHlWTVd5S0Uwb2ItMENjRC02a0F1aWZ4YTZaenltUW1FdktZNzJvS3ducTZsZzM1aW14WS1PMDJOVnM4MmdrbjPSAVhBVV95cUxPTmJJOUo5Mnh3dTc2M3l3eTB5Vk1XeUtFMG9iLTBDY0QtNmtBdWlmeGE2Wnp5bVFtRXZLWTcyb0t3bnE2bGczNWlteFktTzAyTlZzODJna24z?oc=5",
+        "published": "2026-12-29T11:23:00+09:00",
+        "query": "은행 점포",
+        "engine": "google",
+        "rank": 6,
+        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
         "id": "d8cd2bca4d3d",
@@ -96,20 +132,7 @@
         "published": "2026-12-29T10:17:56+09:00",
         "query": "은행 영업점",
         "engine": "google",
-        "rank": 15,
-        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-      },
-      {
-        "id": "7066178a4497",
-        "title": "'AI·비대면' 은행 점포 통폐합 자산관리 중심 재편… 고령층 접근성 우려",
-        "source": "글로벌이코노믹",
-        "summary": "'AI·비대면' 은행 점포 통폐합 자산관리 중심 재편… 고령층 접근성 우려 글로벌이코노믹",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNmRBMzZUT0xBanFWOTl1ZHY0VXhtbHhwTlRXd1ZKSmlZSGh3UTJ6RERubG9Lb1dTbURqN0NLbHNoS211MDQ1NzR1cENnRU9lckV0RWxlckllMFdncVkwNlRLa3NxU3ZGaUV1aTQ0TFNnU3JQRWNuU3EtOHpXT2x1cThqTzY?oc=5",
-        "published": "2026-12-29T05:30:00+09:00",
-        "query": "은행 점포",
-        "engine": "google",
-        "rank": 1,
-        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+        "rank": 11
       },
       {
         "id": "296bf5e9f63b",
@@ -120,8 +143,7 @@
         "published": "2026-12-28T12:00:00+09:00",
         "query": "은행 점포",
         "engine": "google",
-        "rank": 9,
-        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+        "rank": 10
       },
       {
         "id": "15c918435e69",
@@ -132,7 +154,7 @@
         "published": "2026-12-27T13:32:00+09:00",
         "query": "은행 영업점",
         "engine": "google",
-        "rank": 7
+        "rank": 5
       },
       {
         "id": "7fdcbcc08496",
@@ -141,9 +163,9 @@
         "summary": "하나금융, 은행 영업점에 발달장애 청년들의 꿈 담는다 스트레이트뉴스",
         "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5wbjRxY2RISWxaa3hRaEdwZnNhNkdWZW5IOXpjNkFIM1lENjJDbGg1RzB5SDBQWEY1aEpPemcwek8wSUF2LUtkV2tPeTJud3k2X1czaXloTHJTVFV5SEVwRUd5V0M3X3ZHTkhOX2FfMGI0VVnSAXdBVV95cUxQcUhWaEVEVnNlck1tTTZIbm5sWG1rVV91bHRWUmhzVTBYNGQ0NEJpU1I1WFBqUzZfVGhwamZucW1fbmxhQXZYR0RIVjRhWmZGMEhhOWFTLVhpOGZVUUFURnZ0dnc2WFdkTnJJY0p0cTJxRVBXQkt0dw?oc=5",
         "published": "2026-12-27T09:53:43+09:00",
-        "query": "은행 점포",
+        "query": "은행 영업점",
         "engine": "google",
-        "rank": 16
+        "rank": 6
       },
       {
         "id": "5bbe276e84a3",
@@ -154,7 +176,7 @@
         "published": "2026-12-27T08:30:00+09:00",
         "query": "은행 영업점",
         "engine": "google",
-        "rank": 13
+        "rank": 8
       },
       {
         "id": "41d6391a487e",
@@ -165,7 +187,7 @@
         "published": "2026-12-27T06:30:00+09:00",
         "query": "은행 점포",
         "engine": "google",
-        "rank": 3
+        "rank": 2
       }
     ],
     "policy_news": [
@@ -184,15 +206,15 @@
     ],
     "shinhan_news": [
       {
-        "id": "8023b9f1ccfb",
-        "title": "신한은행 성과급 기본급 350%…최대 520%는 결산 뒤 결정",
-        "source": "재경일보",
-        "summary": "신한은행 성과급 기본급 350%…최대 520%는 결산 뒤 결정 재경일보",
-        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9kSkZfbk9Xa0RhQ01pSzNJYXJoVkpma2dDd3dlOTNVLS1CWUFmWENWd0Vib05XZkxibWt6X3d6QWxpbnZpVkE3Q01fdw?oc=5",
-        "published": "2026-12-30T01:22:00+09:00",
+        "id": "929d09352acc",
+        "title": "신한은행, 경영성과급 최대 520% 전망…내년 2분기부터 영업시간 단축",
+        "source": "폴리뉴스 Polinews",
+        "summary": "신한은행, 경영성과급 최대 520% 전망…내년 2분기부터 영업시간 단축 폴리뉴스 Polinews",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5uYVduQVJSd1dGbzBVN2x0dTV0TGlaTFh6VFF0dERfSk5DVDJ1RnBPeVRweFFCc1R6UG1BQzlhUV9ZMW1OTTZfRXByZElvSURRNUNrcHIzVXdyMlhGa1RaWjZadjZkQ2M3UmMwaXB3?oc=5",
+        "published": "2026-12-30T12:21:16+09:00",
         "query": "신한은행 영업점",
         "engine": "google",
-        "rank": 9,
+        "rank": 7,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
@@ -204,19 +226,7 @@
         "published": "2026-12-29T17:25:00+09:00",
         "query": "신한은행 영업점",
         "engine": "google",
-        "rank": 2
-      },
-      {
-        "id": "bb5d1a65f185",
-        "title": "'박지수 맹위' KB, 신한은행 꺾고 시즌 10승 선착…단독 선두 등극",
-        "source": "뉴시스",
-        "summary": "'박지수 맹위' KB, 신한은행 꺾고 시즌 10승 선착…단독 선두 등극 뉴시스",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1lc2NCUE00WS1URkpxem1JWnNqOGU3WUpoUUlMeDJocVdoOG5kZEE1NlA4Q1JpUHBQYVFFb1gzTmN4N2g1VkNDa012RWphYmUxaGo3bFliT1ZwTGMzYjZmddIBeEFVX3lxTE9fMk12YzZaY01OdUFpc3h5bm5hY3kwYXRKMVB6NzV1VW9qQUpKdkZRSHpTSEQ4T2xybV90Uk9QYU1MUEJVMEpOZVB3RGF6MzdLbEczNkI4Yk80QXBZbGNIZk9NMHFsYVB6V2NpWWFJYVpXMkhLYmlGbg?oc=5",
-        "published": "2026-12-27T18:14:01+09:00",
-        "query": "신한은행 점포",
-        "engine": "google",
-        "rank": 12,
-        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+        "rank": 4
       },
       {
         "id": "8c9021e2a7e8",
@@ -227,7 +237,7 @@
         "published": "2026-12-26T17:52:13+09:00",
         "query": "신한은행 영업점",
         "engine": "google",
-        "rank": 13,
+        "rank": 11,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       },
       {
@@ -239,19 +249,7 @@
         "published": "2026-12-25T20:41:17+09:00",
         "query": "신한은행 점포",
         "engine": "google",
-        "rank": 3,
-        "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-      },
-      {
-        "id": "038c5d2833fb",
-        "title": "[프로필] 남창신 신한은행 부행장…인천기관본부장 출신",
-        "source": "자본시장뉴스",
-        "summary": "[프로필] 남창신 신한은행 부행장…인천기관본부장 출신 자본시장뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5zdXZpek4tRnBqVWJIYm82c0J6dWtoRXMteE9VNTA3QXdPQmxiVUZ4enYxYVdaMlNCY0JuZ2kzbGJ6RDhETTZ0SF9KcEpnWnVnNmp6eG44LThXN05sVzI4M01ZRVliVVRu?oc=5",
-        "published": "2026-12-24T06:45:00+09:00",
-        "query": "신한은행 지점",
-        "engine": "google",
-        "rank": 8,
+        "rank": 2,
         "ai_summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
       }
     ]
